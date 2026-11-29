@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-11-29 | Total pages: 6545
+> Last updated: 2026-11-29 | Total pages: 6547
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -1640,6 +1640,7 @@
 - [[next-token-predictor-is-the-wrong-mental-model-for-llms.md]] “Next-token predictor” is the wrong mental model for LLMs `pillar:capabilities` `score:0.405`
 - [[next-wave-of-vcs-judging-startup-battlefield-200-contenders-at-techcrunch-disrup.md]] Next wave of VCs judging Startup Battlefield 200 contenders at TechCrunch Disrup `pillar:capabilities` `score:0.305`
 - [[nicolas-cage-says-he-wont-work-with-amazon-again-over-ai-dispute.md]] Nicolas Cage says he won't work with Amazon again over AI dispute `pillar:capabilities` `score:0.155`
+- [[nightmare-mode-simulating-disk-failures.md]] Nightmare mode: simulating disk failures `pillar:capabilities` `score:0.155`
 - [[nikon-photography-contest-winner-loses-title-after-scientists-spot-signs-of-ai.md]] Nikon photography contest winner loses title after scientists spot signs of AI `pillar:capabilities` `score:0.255`
 - [[nine-inch-snails.md]] Nine-Inch Snails `pillar:capabilities` `score:0.255`
 - [[ninlive-the-nine-inch-nails-live-archive.md]] NINLIVE: The Nine Inch Nails live archive `pillar:capabilities` `score:0.305`
@@ -2190,6 +2191,7 @@
 - [[show-hn-i-made-an-automated-day-by-day-itinerary-organizer-for-my-trip-to-spain.md]] Show HN: I made an automated day-by-day itinerary organizer for my trip to Spain `pillar:capabilities` `score:0.155`
 - [[show-hn-i-run-a-vision-model-on-every-screenshot-locally-on-a-4gb-gpu.md]] Show HN: I run a vision model on every screenshot, locally, on a 4GB GPU `pillar:capabilities` `score:0.33`
 - [[show-hn-i-simulated-closing-the-strait-of-hormuz-on-real-oil-trade-data.md]] Show HN: I simulated closing the Strait of Hormuz on real oil trade data `pillar:capabilities` `score:0.495`
+- [[show-hn-i-spent-715-on-fable-52-tokens-to-make-this-painting-from-code.md]] Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code `pillar:capabilities` `score:0.205`
 - [[show-hn-i-turned-doom-into-a-transformer.md]] Show HN: I Turned DOOM into a Transformer `pillar:capabilities` `score:0.305`
 - [[show-hn-i-wrote-a-c-ray-tracer-from-scratch-without-ai.md]] Show HN: I wrote a C++ ray tracer from scratch without AI `pillar:capabilities` `score:0.27`
 - [[show-hn-i-wrote-an-email-app-that-accepts-only-one-sender-per-inbox.md]] Show HN: I wrote an email app that accepts only one sender per inbox `pillar:capabilities` `score:0.205`

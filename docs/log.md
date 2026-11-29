@@ -6836,3 +6836,7 @@
 - create: show-hn-venndetta-daily-venn-diagram-puzzles-about-real-world-data.md
 - create: show-hn-pippin-message-your-agents-from-any-device.md
 - create: show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines.md
+
+## [2026-11-29 12:02] sync v3 | 2 new | pillars: {'capabilities': 2}
+- create: nightmare-mode-simulating-disk-failures.md
+- create: show-hn-i-spent-715-on-fable-52-tokens-to-make-this-painting-from-code.md

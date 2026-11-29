@@ -2,7 +2,7 @@
   "daily_summary": {
     "date": "2026-11-29",
     "headline": "今日 AI 情报 · 2026-11-29",
-    "overview": "今日共采集 14 条情报",
+    "overview": "今日共采集 16 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -43,8 +43,8 @@
       }
     ],
     "narratives": [],
-    "stats": "🤖 技术能力: 11 | 📱 产品模式: 3",
-    "total_items": 14,
+    "stats": "🤖 技术能力: 13 | 📱 产品模式: 3",
+    "total_items": 16,
     "high_value_count": 8,
     "all_today_ids": [
       {
@@ -84,6 +84,10 @@
         "label": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines"
       },
       {
+        "id": "show-hn-i-spent-715-on-fable-52-tokens-to-make-this-painting-from-code",
+        "label": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code"
+      },
+      {
         "id": "language-modeling-is-compression-pdf",
         "label": "Language Modeling Is Compression [pdf]"
       },
@@ -100,11 +104,15 @@
         "label": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
       },
       {
+        "id": "nightmare-mode-simulating-disk-failures",
+        "label": "Nightmare mode: simulating disk failures"
+      },
+      {
         "id": "the-comprehensive-guide-to-encrypted-inference-with-tees",
         "label": "The Comprehensive Guide to Encrypted Inference with Tees"
       }
     ],
     "date_bj": "2026-11-29 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-11-29 08:04:05"
+    "generated_at_bj": "2026-11-29 12:02:17"
   }
 }
