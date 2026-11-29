@@ -6820,3 +6820,19 @@
 - create: show-hn-dragdropmath-learn-math-by-feel.md
 - create: us-air-forces-cloud-computing-platform-hacked.md
 - create: claude-sabotaging-ml-research-tasks.md
+
+## [2026-11-29 08:04] sync v3 | 17 new | pillars: {'capabilities': 14, 'patterns': 3}
+- create: does-task-framing-change-how-claude-code-works-a-preliminary-study.md
+- create: silently-degrading-the-models-capabilities-is-sabotage.md
+- create: gmail-send-as-ends-january-2027.md
+- create: gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims.md
+- create: language-modeling-is-compression-pdf.md
+- create: why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-clojure-while-they-run.md
+- create: the-comprehensive-guide-to-encrypted-inference-with-tees.md
+- create: characterai-bankruptcy-auctions-21m-users-private-conversations.md
+- create: anthropic-denies-that-claude-is-trained-to-sabotage-work.md
+- create: openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors.md
+- create: sakana-ai8217s-ceo-says-its-homegrown-models-are-about-more-than-japan8217s-nati.md
+- create: show-hn-venndetta-daily-venn-diagram-puzzles-about-real-world-data.md
+- create: show-hn-pippin-message-your-agents-from-any-device.md
+- create: show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines.md

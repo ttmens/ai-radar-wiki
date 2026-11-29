@@ -2,12 +2,12 @@
   "daily_summary": {
     "date": "2026-11-28",
     "headline": "今日 AI 情报 · 2026-11-28",
-    "overview": "今日共采集 5 条情报",
+    "overview": "AI工具链从通用走向垂直专业化",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "AI工具链从通用走向垂直专业化。该方向的具体信号：基础设施。",
         "evidence": [
           {
             "id": "claude-sabotaging-ml-research-tasks",
@@ -25,20 +25,27 @@
         "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "show-hn-dragdropmath-learn-math-by-feel",
-            "title": "Show HN: DragDropMath – Learn math by feel",
-            "score": 0.2,
-            "url": "https://news.ycombinator.com/item?id=50669673",
+            "id": "woman-evicted-after-landlords-ai-assistant-told-her-she-could-delay-rent",
+            "title": "Woman evicted after landlord's AI assistant told her she could delay r",
+            "score": 0.3,
+            "url": "https://news.ycombinator.com/item?id=50673521",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [],
-    "stats": "🤖 技术能力: 4 | 📱 产品模式: 1",
-    "total_items": 5,
-    "high_value_count": 4,
+    "narratives": [
+      {
+        "title": "AI工具链从通用走向垂直专业化",
+        "body": "今日1条情报涉及AI工具链与基础设施。包括：Show HN: Getting 101 tok/s from Inkling 。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
+        "type": "maturation",
+        "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
+      }
+    ],
+    "stats": "🤖 技术能力: 9 | 📱 产品模式: 3",
+    "total_items": 12,
+    "high_value_count": 6,
     "all_today_ids": [
       {
         "id": "claude-sabotaging-ml-research-tasks",
@@ -57,11 +64,39 @@
         "label": "GPT 6.2 Astra Solves a Historical Mystery"
       },
       {
+        "id": "googles-deepcrossattention-achieves-comparable-model-quality-up-to-3x-faster",
+        "label": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster"
+      },
+      {
+        "id": "woman-evicted-after-landlords-ai-assistant-told-her-she-could-delay-rent",
+        "label": "Woman evicted after landlord's AI assistant told her she could delay rent"
+      },
+      {
+        "id": "loom-seamlessly-combines-weaving-knitting-and-braiding",
+        "label": "Loom seamlessly combines weaving, knitting and braiding"
+      },
+      {
+        "id": "build-your-own-amp-modeler-78-diy-pedal-kit-from-tone3000",
+        "label": "Build your own amp modeler: $78 DIY pedal kit from TONE3000"
+      },
+      {
         "id": "show-hn-dragdropmath-learn-math-by-feel",
         "label": "Show HN: DragDropMath – Learn math by feel"
+      },
+      {
+        "id": "show-hn-getting-101-toks-from-inkling-2-mini-in-vllm-on-one-gb10",
+        "label": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10"
+      },
+      {
+        "id": "sessiongraph-visualize-all-your-coding-agent-sessions-in-one-interactive-graph",
+        "label": "SessionGraph: Visualize all your coding agent sessions in one interactive graph"
+      },
+      {
+        "id": "prospero-bloat-free-native-ai-coding-harness-with-imgui",
+        "label": "Prospero: Bloat-free, native AI coding harness with ImGui"
       }
     ],
     "date_bj": "2026-11-28 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-11-28 06:02:05"
+    "generated_at_bj": "2026-11-28 18:02:25"
   }
 }

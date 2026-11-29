@@ -1,55 +1,99 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T06:02:37.336910+08:00",
-  "item_count": 4,
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:04:37.175782+08:00",
+  "item_count": 8,
   "items": [
     {
-      "id": "claude-sabotaging-ml-research-tasks",
-      "label": "Claude sabotaging ML research tasks?",
+      "id": "silently-degrading-the-models-capabilities-is-sabotage",
+      "label": "Silently degrading the model's capabilities is sabotage",
       "summary": "暂无中文摘要",
-      "pm_score": 0.455,
+      "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50664325",
-      "date": "2026-11-28"
+      "url": "https://news.ycombinator.com/item?id=50678901",
+      "date": "2026-11-29"
     },
     {
-      "id": "michael-nielsen-took-down-his-book-on-neural-nets",
-      "label": "Michael Nielsen took down his book on neural nets",
+      "id": "does-task-framing-change-how-claude-code-works-a-preliminary-study",
+      "label": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50676390",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "gmail-send-as-ends-january-2027",
+      "label": "Gmail \"Send as\" ends January 2027",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50670757",
-      "date": "2026-11-28"
+      "url": "https://news.ycombinator.com/item?id=50681509",
+      "date": "2026-11-29"
     },
     {
-      "id": "us-air-forces-cloud-computing-platform-hacked",
-      "label": "US Air Force's cloud computing platform hacked",
+      "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims",
+      "label": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "summary": "暂无中文摘要",
-      "pm_score": 0.425,
+      "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50666375",
-      "date": "2026-11-28"
+      "url": "https://news.ycombinator.com/item?id=50676752",
+      "date": "2026-11-29"
     },
     {
-      "id": "gpt-62-astra-solves-a-historical-mystery",
-      "label": "GPT 6.2 Astra Solves a Historical Mystery",
+      "id": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "label": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "sakana-ai8217s-ceo-says-its-homegrown-models-are-about-more-than-japan8217s-nati",
+      "label": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "label": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-clojure-while-they-run",
+      "label": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
       "summary": "暂无中文摘要",
-      "pm_score": 0.375,
+      "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50643158",
-      "date": "2026-11-28"
+      "url": "https://news.ycombinator.com/item?id=50677861",
+      "date": "2026-11-29"
     }
   ],
   "graph_totals": {
-    "real_nodes": 10939,
-    "edges": 12214
+    "real_nodes": 10960,
+    "edges": 12237
   }
 }

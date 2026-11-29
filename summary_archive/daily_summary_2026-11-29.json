@@ -1,0 +1,110 @@
+{
+  "daily_summary": {
+    "date": "2026-11-29",
+    "headline": "今日 AI 情报 · 2026-11-29",
+    "overview": "今日共采集 14 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "silently-degrading-the-models-capabilities-is-sabotage",
+            "title": "Silently degrading the model's capabilities is sabotage",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50678901",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines",
+            "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple",
+            "score": 0.2,
+            "url": "https://fleetlayer.ai/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "show-hn-pippin-message-your-agents-from-any-device",
+            "title": "Show HN: Pippin – Message your agents from any device",
+            "score": 0.15,
+            "url": "https://pippin.chat",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 11 | 📱 产品模式: 3",
+    "total_items": 14,
+    "high_value_count": 8,
+    "all_today_ids": [
+      {
+        "id": "silently-degrading-the-models-capabilities-is-sabotage",
+        "label": "Silently degrading the model's capabilities is sabotage"
+      },
+      {
+        "id": "does-task-framing-change-how-claude-code-works-a-preliminary-study",
+        "label": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
+      },
+      {
+        "id": "gmail-send-as-ends-january-2027",
+        "label": "Gmail \"Send as\" ends January 2027"
+      },
+      {
+        "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims",
+        "label": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
+      },
+      {
+        "id": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
+        "label": "Anthropic denies that Claude is ‘trained to sabotage work’"
+      },
+      {
+        "id": "sakana-ai8217s-ceo-says-its-homegrown-models-are-about-more-than-japan8217s-nati",
+        "label": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;"
+      },
+      {
+        "id": "openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+        "label": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
+      },
+      {
+        "id": "why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-clojure-while-they-run",
+        "label": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
+      },
+      {
+        "id": "show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines",
+        "label": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines"
+      },
+      {
+        "id": "language-modeling-is-compression-pdf",
+        "label": "Language Modeling Is Compression [pdf]"
+      },
+      {
+        "id": "characterai-bankruptcy-auctions-21m-users-private-conversations",
+        "label": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations"
+      },
+      {
+        "id": "show-hn-pippin-message-your-agents-from-any-device",
+        "label": "Show HN: Pippin – Message your agents from any device"
+      },
+      {
+        "id": "show-hn-venndetta-daily-venn-diagram-puzzles-about-real-world-data",
+        "label": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
+      },
+      {
+        "id": "the-comprehensive-guide-to-encrypted-inference-with-tees",
+        "label": "The Comprehensive Guide to Encrypted Inference with Tees"
+      }
+    ],
+    "date_bj": "2026-11-29 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-11-29 08:04:05"
+  }
+}
