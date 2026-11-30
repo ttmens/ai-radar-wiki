@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-11-30T08:04:04.930387+08:00",
-  "days_analyzed": 188,
+  "generated_at": "2026-12-01T00:06:42.844293+08:00",
+  "days_analyzed": 189,
   "pillar_trends": {
     "capabilities": {
+      "trend": "up",
+      "delta": 1,
+      "current": 2,
+      "previous": 1,
+      "has_data": true
+    },
+    "patterns": {
       "trend": "stable",
       "delta": 0,
       "current": 1,
       "previous": 1,
       "has_data": true
     },
-    "patterns": {
-      "trend": "down",
-      "delta": -2,
-      "current": 1,
-      "previous": 3,
-      "has_data": true
-    },
     "ecosystem": {
-      "trend": "stable",
-      "delta": 0,
-      "current": 0,
-      "previous": 0,
-      "has_data": false
-    },
-    "business": {
       "trend": "up",
       "delta": 1,
       "current": 1,
       "previous": 0,
+      "has_data": true
+    },
+    "business": {
+      "trend": "stable",
+      "delta": 0,
+      "current": 1,
+      "previous": 1,
       "has_data": true
     }
   },
@@ -124,7 +124,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-01"
       ],
       "instances": [
         {
@@ -2662,6 +2663,30 @@
               "pillar": "patterns"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "AI Agent 工具链与协作流程快速成熟",
+          "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Amazon launches AI-native Docs, Sheets, , COMPASS: Bridging Agentic Reasoning and , Bench the Weights: Can AI Agents Debug N。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+          "type": "paradigm_shift",
+          "evidence": [
+            {
+              "id": "compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fiel",
+              "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compile",
+              "score": 0.26,
+              "url": "http://arxiv.org/abs/2611.37941v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            },
+            {
+              "id": "bench-the-weights-can-ai-agents-debug-neural-networks",
+              "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+              "score": 0.26,
+              "url": "http://arxiv.org/abs/2611.37936v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -2750,7 +2775,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-01"
       ],
       "instances": [
         {
@@ -4225,6 +4251,22 @@
               "pillar": "business"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "AI商业动态：资本与市场持续升温",
+          "body": "今日2条情报涉及AI商业动态。包括：Next-gen CPU startup Nuvacore hits $2.2B, Sat3D-Bench: Benchmarking Large-Scale 3D。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+          "type": "validation",
+          "evidence": [
+            {
+              "id": "multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under",
+              "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Deleg",
+              "score": 0.26,
+              "url": "http://arxiv.org/abs/2611.37957v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "ecosystem"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -5462,5 +5504,5 @@
   ],
   "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-11-30**（188天），累计 **5386** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：💰 商业动态呈上升趋势"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-01**（189天），累计 **5412** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：🤖 技术能力呈上升趋势；🔧 工具生态呈上升趋势"
 }

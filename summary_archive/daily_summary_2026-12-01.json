@@ -1,0 +1,201 @@
+{
+  "daily_summary": {
+    "date": "2026-12-01",
+    "headline": "今日 AI 情报 · 2026-12-01",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：安全/漏洞, AI Agent。",
+        "evidence": [
+          {
+            "id": "compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fiel",
+            "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compile",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2611.37941v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "bench-the-weights-can-ai-agents-debug-neural-networks",
+            "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2611.37936v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "show-hn-symphony-sandboxed-coding-agents-you-manage-like-tickets",
+            "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+            "score": 0.15,
+            "url": "https://symphony.stavros.io",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
+          {
+            "id": "multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under",
+            "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Deleg",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2611.37957v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向的核心信号集中在融资/投资。",
+        "evidence": [
+          {
+            "id": "next-gen-cpu-startup-nuvacore-hits-22b-valuation",
+            "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Amazon launches AI-native Docs, Sheets, , COMPASS: Bridging Agentic Reasoning and , Bench the Weights: Can AI Agents Debug N。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日2条情报涉及AI商业动态。包括：Next-gen CPU startup Nuvacore hits $2.2B, Sat3D-Bench: Benchmarking Large-Scale 3D。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 20 | 📱 产品模式: 2 | 💰 商业趋势: 2 | 🔧 工具生态: 2",
+    "total_items": 26,
+    "high_value_count": 11,
+    "all_today_ids": [
+      {
+        "id": "anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis",
+        "label": "Anthropic has made a major breakthrough in theoretical cryptanalysis"
+      },
+      {
+        "id": "people-report-claude-sabotages-any-ml-related-projectstasks",
+        "label": "People report Claude sabotages any ML-related projects/tasks"
+      },
+      {
+        "id": "claude-and-i-found-a-dwarf-planet-candidate",
+        "label": "Claude and I found a dwarf planet candidate"
+      },
+      {
+        "id": "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code-97-of-bytes",
+        "label": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)"
+      },
+      {
+        "id": "lessons-from-charlie-mungers-harvard-school-commencement-speech",
+        "label": "Lessons from Charlie Munger's Harvard School Commencement Speech"
+      },
+      {
+        "id": "taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+        "label": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia"
+      },
+      {
+        "id": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-goog",
+        "label": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Go"
+      },
+      {
+        "id": "anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+        "label": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier"
+      },
+      {
+        "id": "next-gen-cpu-startup-nuvacore-hits-22b-valuation",
+        "label": "Next-gen CPU startup Nuvacore hits $2.2B valuation"
+      },
+      {
+        "id": "apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+        "label": "Apple strikes deals with news publishers to make Siri AI more useful"
+      },
+      {
+        "id": "this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+        "label": "This startup uses AI to predict building and bridge collapses from space"
+      },
+      {
+        "id": "looped-models-are-fast-multi-token-predictors",
+        "label": "Looped Models are Fast Multi-Token Predictors"
+      },
+      {
+        "id": "agnostic-online-learning-with-reliable-abstention",
+        "label": "Agnostic Online Learning with Reliable Abstention"
+      },
+      {
+        "id": "what-can-a-time-series-of-loss-weight-norm-or-neuron-activation-reveal-about-a-n",
+        "label": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a"
+      },
+      {
+        "id": "multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under",
+        "label": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation unde"
+      },
+      {
+        "id": "a-quantum-duality-for-grokking-transformers",
+        "label": "A Quantum Duality for Grokking Transformers"
+      },
+      {
+        "id": "compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fiel",
+        "label": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fie"
+      },
+      {
+        "id": "local-matters-calibration-requirements-in-online-conformal-forecasting",
+        "label": "Local Matters: Calibration Requirements in Online Conformal Forecasting"
+      },
+      {
+        "id": "sat3d-bench-benchmarking-large-scale-3d-scene-generation-from-a-single-satellite",
+        "label": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellit"
+      },
+      {
+        "id": "native-position-reindexing-for-sparse-attention",
+        "label": "Native Position Reindexing for Sparse Attention"
+      },
+      {
+        "id": "bench-the-weights-can-ai-agents-debug-neural-networks",
+        "label": "Bench the Weights: Can AI Agents Debug Neural Networks?"
+      },
+      {
+        "id": "pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509",
+        "label": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 50"
+      },
+      {
+        "id": "cogact2-pretraining-simple-vision-language-action-models-for-strong-and-generali",
+        "label": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and General"
+      },
+      {
+        "id": "grounded-in-imagination-belief-guided-embodied-task-planning-in-uncertain-dynami",
+        "label": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dyna"
+      },
+      {
+        "id": "alexnot-is-a-pure-symbolic-arc-agi-12-solver",
+        "label": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver"
+      },
+      {
+        "id": "show-hn-symphony-sandboxed-coding-agents-you-manage-like-tickets",
+        "label": "Show HN: Symphony – sandboxed coding agents you manage like tickets"
+      }
+    ],
+    "date_bj": "2026-12-01 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-01 00:06:06"
+  }
+}

@@ -6855,3 +6855,31 @@
 - create: whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates.md
 - create: rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down.md
 - create: show-hn-flat-fee-inference-limited-by-speed-not-tokens.md
+
+## [2026-12-01 00:06] sync v3 | 26 new | pillars: {'ecosystem': 2, 'capabilities': 20, 'business': 2, 'patterns': 2}
+- create: multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under.md
+- create: grounded-in-imagination-belief-guided-embodied-task-planning-in-uncertain-dynami.md
+- create: local-matters-calibration-requirements-in-online-conformal-forecasting.md
+- create: native-position-reindexing-for-sparse-attention.md
+- create: cogact2-pretraining-simple-vision-language-action-models-for-strong-and-generali.md
+- create: agnostic-online-learning-with-reliable-abstention.md
+- create: pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509.md
+- create: compass-bridging-agentic-reasoning-and-dexterous-policies-via-compiled-task-fiel.md
+- create: what-can-a-time-series-of-loss-weight-norm-or-neuron-activation-reveal-about-a-n.md
+- create: bench-the-weights-can-ai-agents-debug-neural-networks.md
+- create: a-quantum-duality-for-grokking-transformers.md
+- create: sat3d-bench-benchmarking-large-scale-3d-scene-generation-from-a-single-satellite.md
+- create: i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code-97-of-bytes.md
+- create: alexnot-is-a-pure-symbolic-arc-agi-12-solver.md
+- create: people-report-claude-sabotages-any-ml-related-projectstasks.md
+- create: claude-and-i-found-a-dwarf-planet-candidate.md
+- create: anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis.md
+- create: lessons-from-charlie-mungers-harvard-school-commencement-speech.md
+- create: looped-models-are-fast-multi-token-predictors.md
+- create: anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier.md
+- create: taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia.md
+- create: apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful.md
+- create: this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space.md
+- create: next-gen-cpu-startup-nuvacore-hits-22b-valuation.md
+- create: amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-goog.md
+- create: show-hn-symphony-sandboxed-coding-agents-you-manage-like-tickets.md

@@ -1,121 +1,132 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T08:04:05.313674+08:00",
-  "item_count": 10,
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T00:06:43.247070+08:00",
+  "item_count": 11,
   "items": [
     {
-      "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
-      "label": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "id": "anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis",
+      "label": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50686688",
-      "date": "2026-11-30"
+      "url": "https://news.ycombinator.com/item?id=50691466",
+      "date": "2026-12-01"
     },
     {
-      "id": "why-i-cant-sell-you-a-1-email-inbox",
-      "label": "Why I can't sell you a €1 email inbox",
+      "id": "people-report-claude-sabotages-any-ml-related-projectstasks",
+      "label": "People report Claude sabotages any ML-related projects/tasks",
       "summary": "暂无中文摘要",
-      "pm_score": 0.505,
+      "pm_score": 0.475,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50690685",
-      "date": "2026-11-30"
+      "url": "https://news.ycombinator.com/item?id=50698797",
+      "date": "2026-12-01"
     },
     {
-      "id": "mit-cryptography-workshop-had-a-panel-on-understanding-the-anthropic-results",
-      "label": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "id": "claude-and-i-found-a-dwarf-planet-candidate",
+      "label": "Claude and I found a dwarf planet candidate",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50692564",
-      "date": "2026-11-30"
+      "url": "https://news.ycombinator.com/item?id=50693649",
+      "date": "2026-12-01"
     },
     {
-      "id": "if-you-want-failover-to-work-well-use-it-often",
-      "label": "If you want failover to work well, use it often",
+      "id": "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code-97-of-bytes",
+      "label": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50689816",
-      "date": "2026-11-30"
+      "url": "https://news.ycombinator.com/item?id=50699217",
+      "date": "2026-12-01"
     },
     {
-      "id": "aimacodeaima-python",
-      "label": "aimacode/aima-python",
-      "summary": "Python implementation of algorithms from Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "github",
-      "source_type": "github",
-      "url": "https://github.com/aimacode/aima-python",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "get-a-cable-modem-go-to-jail-1999",
-      "label": "Get a Cable Modem Go to Jail (1999)",
+      "id": "lessons-from-charlie-mungers-harvard-school-commencement-speech",
+      "label": "Lessons from Charlie Munger's Harvard School Commencement Speech",
       "summary": "暂无中文摘要",
-      "pm_score": 0.355,
+      "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50686078",
-      "date": "2026-11-30"
+      "url": "https://news.ycombinator.com/item?id=50694650",
+      "date": "2026-12-01"
     },
     {
-      "id": "whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
-      "label": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "id": "taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+      "label": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "date": "2026-11-30"
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "date": "2026-12-01"
     },
     {
-      "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "label": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "id": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-goog",
+      "label": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Go",
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed a",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "label": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "next-gen-cpu-startup-nuvacore-hits-22b-valuation",
+      "label": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
       "pm_score": 0.305,
       "pillar": "business",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "date": "2026-11-30"
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "date": "2026-12-01"
     },
     {
-      "id": "from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human",
-      "label": "From smart contact lenses to smart bandages, tech is getting closer to the human",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "id": "apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "label": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "pm_score": 0.305,
+      "pillar": "business",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "label": "This startup uses AI to predict building and bridge collapses from space",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "so-you-want-to-build-a-mainstream-formally-verifiable-language",
-      "label": "So you want to build a mainstream formally verifiable language",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50687017",
-      "date": "2026-11-30"
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "date": "2026-12-01"
     }
   ],
   "graph_totals": {
-    "real_nodes": 10978,
-    "edges": 12255
+    "real_nodes": 11004,
+    "edges": 12292
   }
 }
