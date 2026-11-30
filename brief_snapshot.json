@@ -1,99 +1,121 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T12:02:49.335594+08:00",
-  "item_count": 8,
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:04:05.313674+08:00",
+  "item_count": 10,
   "items": [
     {
-      "id": "silently-degrading-the-models-capabilities-is-sabotage",
-      "label": "Silently degrading the model's capabilities is sabotage",
+      "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+      "label": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50678901",
-      "date": "2026-11-29"
+      "url": "https://news.ycombinator.com/item?id=50686688",
+      "date": "2026-11-30"
     },
     {
-      "id": "does-task-framing-change-how-claude-code-works-a-preliminary-study",
-      "label": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "id": "why-i-cant-sell-you-a-1-email-inbox",
+      "label": "Why I can't sell you a €1 email inbox",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50676390",
-      "date": "2026-11-29"
+      "url": "https://news.ycombinator.com/item?id=50690685",
+      "date": "2026-11-30"
     },
     {
-      "id": "gmail-send-as-ends-january-2027",
-      "label": "Gmail \"Send as\" ends January 2027",
+      "id": "mit-cryptography-workshop-had-a-panel-on-understanding-the-anthropic-results",
+      "label": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50681509",
-      "date": "2026-11-29"
+      "url": "https://news.ycombinator.com/item?id=50692564",
+      "date": "2026-11-30"
     },
     {
-      "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims",
-      "label": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "id": "if-you-want-failover-to-work-well-use-it-often",
+      "label": "If you want failover to work well, use it often",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50676752",
-      "date": "2026-11-29"
+      "url": "https://news.ycombinator.com/item?id=50689816",
+      "date": "2026-11-30"
     },
     {
-      "id": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "label": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "date": "2026-11-29"
+      "id": "aimacodeaima-python",
+      "label": "aimacode/aima-python",
+      "summary": "Python implementation of algorithms from Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "github",
+      "source_type": "github",
+      "url": "https://github.com/aimacode/aima-python",
+      "date": "2026-11-30"
     },
     {
-      "id": "sakana-ai8217s-ceo-says-its-homegrown-models-are-about-more-than-japan8217s-nati",
-      "label": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "id": "get-a-cable-modem-go-to-jail-1999",
+      "label": "Get a Cable Modem Go to Jail (1999)",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50686078",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "label": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "date": "2026-11-29"
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "date": "2026-11-30"
     },
     {
-      "id": "openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "label": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "label": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "pm_score": 0.305,
+      "pillar": "business",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human",
+      "label": "From smart contact lenses to smart bandages, tech is getting closer to the human",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "date": "2026-11-29"
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "date": "2026-11-30"
     },
     {
-      "id": "why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-clojure-while-they-run",
-      "label": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "id": "so-you-want-to-build-a-mainstream-formally-verifiable-language",
+      "label": "So you want to build a mainstream formally verifiable language",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50677861",
-      "date": "2026-11-29"
+      "url": "https://news.ycombinator.com/item?id=50687017",
+      "date": "2026-11-30"
     }
   ],
   "graph_totals": {
-    "real_nodes": 10962,
-    "edges": 12239
+    "real_nodes": 10978,
+    "edges": 12255
   }
 }

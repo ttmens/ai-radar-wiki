@@ -5,7 +5,7 @@
     <link>https://ttmens.github.io/ai-radar-wiki/graph.html</link>
     <description>AI 产品设计雷达 - 自动化追踪 AI 领域最新技术、产品、商业动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:00:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:54 +0000</lastBuildDate>
     <atom:link href="https://ttmens.github.io/ai-radar-wiki/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ttmens.github.io/ai-radar-wiki/og-image.png</url>
@@ -77,12 +77,36 @@
       <category>🤖 技术能力</category>
     </item>
     <item>
+      <title>Optimizing Rustc's next trait solver</title>
+      <link>https://news.ycombinator.com/item?id=50641990</link>
+      <guid isPermaLink="false">optimizing-rustcs-next-trait-solver</guid>
+      <pubDate>2026-11-29T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
       <title>Show HN: Fleetlayer – Framework for running many AI agents on multiple machines</title>
       <link>https://fleetlayer.ai/</link>
       <guid isPermaLink="false">show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines</guid>
       <pubDate>2026-11-29T00:00:00+00:00</pubDate>
       <description><p><strong>分类:</strong> 📱 产品模式</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> showhn</p><hr/><p>暂无中文摘要</p></description>
       <category>📱 产品模式</category>
+    </item>
+    <item>
+      <title>Conductive Dyes Could Turn Hair into EEG Electrodes</title>
+      <link>https://news.ycombinator.com/item?id=50659844</link>
+      <guid isPermaLink="false">conductive-dyes-could-turn-hair-into-eeg-electrodes</guid>
+      <pubDate>2026-11-29T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
+      <title>Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code</title>
+      <link>https://elliotbonneville.com/a-715-painting/</link>
+      <guid isPermaLink="false">show-hn-i-spent-715-on-fable-52-tokens-to-make-this-painting-from-code</guid>
+      <pubDate>2026-11-29T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> showhn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
     </item>
     <item>
       <title>Language Modeling Is Compression [pdf]</title>
@@ -114,6 +138,22 @@
       <guid isPermaLink="false">show-hn-venndetta-daily-venn-diagram-puzzles-about-real-world-data</guid>
       <pubDate>2026-11-29T00:00:00+00:00</pubDate>
       <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> showhn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
+      <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
+      <link>https://github.com/webbrain-one/webbrain</link>
+      <guid isPermaLink="false">show-hn-webbrain-open-source-browser-agent-for-local-llms-ollama-llamacpp</guid>
+      <pubDate>2026-11-29T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 📱 产品模式</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> showhn</p><hr/><p>暂无中文摘要</p></description>
+      <category>📱 产品模式</category>
+    </item>
+    <item>
+      <title>Nightmare mode: simulating disk failures</title>
+      <link>https://news.ycombinator.com/item?id=50657937</link>
+      <guid isPermaLink="false">nightmare-mode-simulating-disk-failures</guid>
+      <pubDate>2026-11-29T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
       <category>🤖 技术能力</category>
     </item>
     <item>
@@ -371,46 +411,6 @@
       <pubDate>2026-11-26T00:00:00+00:00</pubDate>
       <description><p><strong>分类:</strong> 📱 产品模式</p><p><strong>PM Score:</strong> 0.5/10</p><p><strong>类型:</strong> github</p><hr/><p>Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.</p></description>
       <category>📱 产品模式</category>
-    </item>
-    <item>
-      <title>The New York Times warns photographers not to update Photoshop over AI features</title>
-      <link>https://news.ycombinator.com/item?id=50647673</link>
-      <guid isPermaLink="false">the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features</guid>
-      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.5/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>Much shorter version of GRH Lean verification from Anthropic</title>
-      <link>https://news.ycombinator.com/item?id=50648050</link>
-      <guid isPermaLink="false">much-shorter-version-of-grh-lean-verification-from-anthropic</guid>
-      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.5/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>Models Can Communicate via Inference Servers Despite Being Sandboxed</title>
-      <link>https://news.ycombinator.com/item?id=50637686</link>
-      <guid isPermaLink="false">models-can-communicate-via-inference-servers-despite-being-sandboxed</guid>
-      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.4/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>PenGPT: A Generative Transformer for Handwriting and Sketches</title>
-      <link>https://news.ycombinator.com/item?id=50637056</link>
-      <guid isPermaLink="false">pengpt-a-generative-transformer-for-handwriting-and-sketches</guid>
-      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.4/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>GPT-6.2 Astra is the first model to beat Googlers' code golf records</title>
-      <link>https://news.ycombinator.com/item?id=50601280</link>
-      <guid isPermaLink="false">gpt-62-astra-is-the-first-model-to-beat-googlers-code-golf-records</guid>
-      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.4/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
-      <category>🤖 技术能力</category>
     </item>
   </channel>
 </rss>

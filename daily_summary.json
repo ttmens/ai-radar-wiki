@@ -1,8 +1,8 @@
 {
   "daily_summary": {
-    "date": "2026-11-29",
-    "headline": "今日 AI 情报 · 2026-11-29",
-    "overview": "今日共采集 16 条情报",
+    "date": "2026-11-30",
+    "headline": "今日 AI 情报 · 2026-11-30",
+    "overview": "AI商业动态：资本与市场持续升温",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -10,10 +10,10 @@
         "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "silently-degrading-the-models-capabilities-is-sabotage",
-            "title": "Silently degrading the model's capabilities is sabotage",
+            "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+            "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per toke",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50678901",
+            "url": "https://news.ycombinator.com/item?id=50686688",
             "reason": "高价值信号"
           }
         ],
@@ -22,97 +22,100 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines",
-            "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple",
+            "id": "have-you-tried-using-your-agent",
+            "title": "Have You Tried Using Your Agent?",
             "score": 0.2,
-            "url": "https://fleetlayer.ai/",
+            "url": "https://news.ycombinator.com/item?id=50690417",
             "reason": "基于新颖度、影响力、相关性综合评分"
-          },
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
           {
-            "id": "show-hn-pippin-message-your-agents-from-any-device",
-            "title": "Show HN: Pippin – Message your agents from any device",
-            "score": 0.15,
-            "url": "https://pippin.chat",
+            "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+            "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [],
-    "stats": "🤖 技术能力: 13 | 📱 产品模式: 3",
-    "total_items": 16,
-    "high_value_count": 8,
-    "all_today_ids": [
+    "narratives": [
       {
-        "id": "silently-degrading-the-models-capabilities-is-sabotage",
-        "label": "Silently degrading the model's capabilities is sabotage"
-      },
-      {
-        "id": "does-task-framing-change-how-claude-code-works-a-preliminary-study",
-        "label": "Does Task Framing Change How Claude Code Works? A Preliminary Study"
-      },
-      {
-        "id": "gmail-send-as-ends-january-2027",
-        "label": "Gmail \"Send as\" ends January 2027"
-      },
-      {
-        "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims",
-        "label": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
-      },
-      {
-        "id": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
-        "label": "Anthropic denies that Claude is ‘trained to sabotage work’"
-      },
-      {
-        "id": "sakana-ai8217s-ceo-says-its-homegrown-models-are-about-more-than-japan8217s-nati",
-        "label": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;"
-      },
-      {
-        "id": "openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-        "label": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’"
-      },
-      {
-        "id": "why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-clojure-while-they-run",
-        "label": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
-      },
-      {
-        "id": "show-hn-fleetlayer-framework-for-running-many-ai-agents-on-multiple-machines",
-        "label": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines"
-      },
-      {
-        "id": "show-hn-i-spent-715-on-fable-52-tokens-to-make-this-painting-from-code",
-        "label": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code"
-      },
-      {
-        "id": "language-modeling-is-compression-pdf",
-        "label": "Language Modeling Is Compression [pdf]"
-      },
-      {
-        "id": "characterai-bankruptcy-auctions-21m-users-private-conversations",
-        "label": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations"
-      },
-      {
-        "id": "show-hn-pippin-message-your-agents-from-any-device",
-        "label": "Show HN: Pippin – Message your agents from any device"
-      },
-      {
-        "id": "show-hn-venndetta-daily-venn-diagram-puzzles-about-real-world-data",
-        "label": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data"
-      },
-      {
-        "id": "nightmare-mode-simulating-disk-failures",
-        "label": "Nightmare mode: simulating disk failures"
-      },
-      {
-        "id": "the-comprehensive-guide-to-encrypted-inference-with-tees",
-        "label": "The Comprehensive Guide to Encrypted Inference with Tees"
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日1条情报涉及AI商业动态。包括：Rocket, an Indian rival to Lovable and R。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "date_bj": "2026-11-29 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-11-29 12:02:17"
+    "stats": "🤖 技术能力: 11 | 💰 商业趋势: 1 | 📱 产品模式: 1",
+    "total_items": 13,
+    "high_value_count": 10,
+    "all_today_ids": [
+      {
+        "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+        "label": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+      },
+      {
+        "id": "why-i-cant-sell-you-a-1-email-inbox",
+        "label": "Why I can't sell you a €1 email inbox"
+      },
+      {
+        "id": "mit-cryptography-workshop-had-a-panel-on-understanding-the-anthropic-results",
+        "label": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+      },
+      {
+        "id": "if-you-want-failover-to-work-well-use-it-often",
+        "label": "If you want failover to work well, use it often"
+      },
+      {
+        "id": "aimacodeaima-python",
+        "label": "aimacode/aima-python"
+      },
+      {
+        "id": "get-a-cable-modem-go-to-jail-1999",
+        "label": "Get a Cable Modem Go to Jail (1999)"
+      },
+      {
+        "id": "whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+        "label": "Whatever you do with AI, don’t use it to secretly record your dates"
+      },
+      {
+        "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+        "label": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+      },
+      {
+        "id": "from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human",
+        "label": "From smart contact lenses to smart bandages, tech is getting closer to the human"
+      },
+      {
+        "id": "so-you-want-to-build-a-mainstream-formally-verifiable-language",
+        "label": "So you want to build a mainstream formally verifiable language"
+      },
+      {
+        "id": "have-you-tried-using-your-agent",
+        "label": "Have You Tried Using Your Agent?"
+      },
+      {
+        "id": "show-hn-flat-fee-inference-limited-by-speed-not-tokens",
+        "label": "Show HN: Flat fee inference limited by speed, not tokens"
+      },
+      {
+        "id": "study-explains-why-radiation-triggered-failures-occur-in-electronics",
+        "label": "Study explains why radiation-triggered failures occur in electronics"
+      }
+    ],
+    "date_bj": "2026-11-30 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-11-30 08:03:32"
   }
 }

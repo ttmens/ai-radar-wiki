@@ -6840,3 +6840,18 @@
 ## [2026-11-29 12:02] sync v3 | 2 new | pillars: {'capabilities': 2}
 - create: nightmare-mode-simulating-disk-failures.md
 - create: show-hn-i-spent-715-on-fable-52-tokens-to-make-this-painting-from-code.md
+
+## [2026-11-30 08:04] sync v3 | 14 new | pillars: {'capabilities': 11, 'patterns': 2, 'business': 1}
+- create: aimacodeaima-python.md
+- create: mit-cryptography-workshop-had-a-panel-on-understanding-the-anthropic-results.md
+- create: why-i-cant-sell-you-a-1-email-inbox.md
+- create: if-you-want-failover-to-work-well-use-it-often.md
+- create: google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token.md
+- create: study-explains-why-radiation-triggered-failures-occur-in-electronics.md
+- create: so-you-want-to-build-a-mainstream-formally-verifiable-language.md
+- create: get-a-cable-modem-go-to-jail-1999.md
+- create: have-you-tried-using-your-agent.md
+- create: from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human.md
+- create: whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates.md
+- create: rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down.md
+- create: show-hn-flat-fee-inference-limited-by-speed-not-tokens.md

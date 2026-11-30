@@ -1,0 +1,121 @@
+{
+  "daily_summary": {
+    "date": "2026-11-30",
+    "headline": "今日 AI 情报 · 2026-11-30",
+    "overview": "AI商业动态：资本与市场持续升温",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+            "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per toke",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50686688",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "have-you-tried-using-your-agent",
+            "title": "Have You Tried Using Your Agent?",
+            "score": 0.2,
+            "url": "https://news.ycombinator.com/item?id=50690417",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
+          {
+            "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+            "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日1条情报涉及AI商业动态。包括：Rocket, an Indian rival to Lovable and R。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 11 | 💰 商业趋势: 1 | 📱 产品模式: 1",
+    "total_items": 13,
+    "high_value_count": 10,
+    "all_today_ids": [
+      {
+        "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+        "label": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
+      },
+      {
+        "id": "why-i-cant-sell-you-a-1-email-inbox",
+        "label": "Why I can't sell you a €1 email inbox"
+      },
+      {
+        "id": "mit-cryptography-workshop-had-a-panel-on-understanding-the-anthropic-results",
+        "label": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+      },
+      {
+        "id": "if-you-want-failover-to-work-well-use-it-often",
+        "label": "If you want failover to work well, use it often"
+      },
+      {
+        "id": "aimacodeaima-python",
+        "label": "aimacode/aima-python"
+      },
+      {
+        "id": "get-a-cable-modem-go-to-jail-1999",
+        "label": "Get a Cable Modem Go to Jail (1999)"
+      },
+      {
+        "id": "whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+        "label": "Whatever you do with AI, don’t use it to secretly record your dates"
+      },
+      {
+        "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+        "label": "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+      },
+      {
+        "id": "from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human",
+        "label": "From smart contact lenses to smart bandages, tech is getting closer to the human"
+      },
+      {
+        "id": "so-you-want-to-build-a-mainstream-formally-verifiable-language",
+        "label": "So you want to build a mainstream formally verifiable language"
+      },
+      {
+        "id": "have-you-tried-using-your-agent",
+        "label": "Have You Tried Using Your Agent?"
+      },
+      {
+        "id": "show-hn-flat-fee-inference-limited-by-speed-not-tokens",
+        "label": "Show HN: Flat fee inference limited by speed, not tokens"
+      },
+      {
+        "id": "study-explains-why-radiation-triggered-failures-occur-in-electronics",
+        "label": "Study explains why radiation-triggered failures occur in electronics"
+      }
+    ],
+    "date_bj": "2026-11-30 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-11-30 08:03:32"
+  }
+}
