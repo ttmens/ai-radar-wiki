@@ -1,0 +1,29 @@
+{
+  "title": "U-JEPA: A Predictive Framework for Multimodal Alignment and Pretraining",
+  "summary": "In this work, we investigate whether multimodal alignment can emerge from predictive learning without explicit contrastive optimization. We introduce U-JEPA, a joint-embedding predictive architecture for end-to-end multimodal pretraining that learns aligned representations without contrastive objectives or negative samples. U-JEPA employs an exponential-moving-average (EMA) teacher-student framework with pair-specific prediction targets, encouraging alignment to emerge directly within modality-specific encoders. Crucially, the learned representations remain aligned and directly comparable after the training-specific components are discarded. We evaluate U-JEPA on image-text pretraining using CC3M and CC12M datasets. Compared with CLIP baselines, U-JEPA improves zero-shot image-text retrieval by up to 16% relative, substantially reduces the modality gap, and achieves strong performance across zero-shot classification, vision benchmarks, and compositional understanding, while also supporting token-level late interaction for additional gains. These findings demonstrate that strong cross-modal alignment can emerge from predictive learning without explicit contrastive optimization, suggesting JEPA as a strong alternative to contrastive objectives for multimodal alignment and transferable representations.",
+  "url": "http://arxiv.org/abs/2611.41048v1",
+  "authors": [
+    "Atul Belekar",
+    "Remish Leonard Minz",
+    "Prateek Mital"
+  ],
+  "published": "2026-11-30T12:32:52Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "token",
+    "benchmark",
+    "multimodal",
+    "vision",
+    "training",
+    "embedding",
+    "optimization",
+    "dataset",
+    "retrieval"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

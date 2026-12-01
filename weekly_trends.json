@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:06:42.844293+08:00",
+  "generated_at": "2026-12-01T16:06:39.159793+08:00",
   "days_analyzed": 189,
   "pillar_trends": {
     "capabilities": {
@@ -10,9 +10,9 @@
       "has_data": true
     },
     "patterns": {
-      "trend": "stable",
-      "delta": 0,
-      "current": 1,
+      "trend": "up",
+      "delta": 2,
+      "current": 3,
       "previous": 1,
       "has_data": true
     },
@@ -2667,7 +2667,7 @@
         {
           "date": "2026-12-01",
           "title": "AI Agent 工具链与协作流程快速成熟",
-          "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Amazon launches AI-native Docs, Sheets, , COMPASS: Bridging Agentic Reasoning and , Bench the Weights: Can AI Agents Debug N。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+          "body": "今日4条情报涉及AI Agent及相关工具生态。典型项目包括：Amazon launches AI-native Docs, Sheets, , Compute-Sovereignty Capture: A Multi-Age, COMPASS: Bridging Agentic Reasoning and 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
           "type": "paradigm_shift",
           "evidence": [
             {
@@ -4259,12 +4259,12 @@
           "type": "validation",
           "evidence": [
             {
-              "id": "multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under",
-              "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Deleg",
-              "score": 0.26,
-              "url": "http://arxiv.org/abs/2611.37957v1",
+              "id": "next-gen-cpu-startup-nuvacore-hits-22b-valuation",
+              "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+              "score": 0.3,
+              "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
               "reason": "基于新颖度、影响力、相关性综合评分",
-              "pillar": "ecosystem"
+              "pillar": "business"
             }
           ]
         }
@@ -4299,7 +4299,8 @@
         "2026-11-12",
         "2026-11-13",
         "2026-11-15",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-01"
       ],
       "instances": [
         {
@@ -4800,6 +4801,22 @@
               "pillar": "capabilities"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "AI工具链从通用走向垂直专业化",
+          "body": "今日1条情报涉及AI工具链与基础设施。包括：Compute-Sovereignty Capture: A Multi-Age。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
+          "type": "maturation",
+          "evidence": [
+            {
+              "id": "compute-sovereignty-capture-a-multi-agent-threat-model-for-civilian-control-fail",
+              "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-C",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2611.41026v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "ecosystem"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -4830,7 +4847,8 @@
         "2026-10-13",
         "2026-10-28",
         "2026-11-04",
-        "2026-11-07"
+        "2026-11-07",
+        "2026-12-01"
       ],
       "instances": [
         {
@@ -5256,6 +5274,38 @@
               "pillar": "ecosystem"
             }
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "AI安全与信任正成为规模化部署的关键挑战",
+          "body": "今日2条情报涉及AI安全与信任议题。关键事件包括：Agnostic Online Learning with Reliable A, Honesty and Its Limits: Social Roles and。具体信号：安全漏洞, 信任/合规。安全已从技术问题升级为企业级AI采购的核心决策因素。PM需要在产品设计中将安全/合规作为一等公民。",
+          "type": "bottleneck",
+          "evidence": [
+            {
+              "id": "a-visual-guide-to-agent-harnesses",
+              "title": "A Visual Guide to Agent Harnesses",
+              "score": 0.35,
+              "url": "https://news.ycombinator.com/item?id=50702171",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            },
+            {
+              "id": "from-one-claude-code-session-to-a-team-of-agents",
+              "title": "From one Claude Code session to a team of agents",
+              "score": 0.15,
+              "url": "https://news.ycombinator.com/item?id=50710011",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            },
+            {
+              "id": "show-hn-symphony-sandboxed-coding-agents-you-manage-like-tickets",
+              "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+              "score": 0.15,
+              "url": "https://symphony.stavros.io",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -5502,7 +5552,13 @@
       "lifecycle": "emerging"
     }
   ],
-  "contradictions": [],
+  "contradictions": [
+    {
+      "date": "2026-12-01",
+      "type": "growth_vs_risk",
+      "description": "Growth validation detected alongside infrastructure/trust bottlenecks."
+    }
+  ],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-01**（189天），累计 **5412** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：🤖 技术能力呈上升趋势；🔧 工具生态呈上升趋势"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-01**（189天），累计 **5446** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：🤖 技术能力呈上升趋势；📱 产品模式呈上升趋势；🔧 工具生态呈上升趋势"
 }

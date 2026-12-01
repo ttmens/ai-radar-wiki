@@ -29,8 +29,22 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "AI安全与信任正成为规模化部署的关键挑战。该方向的具体信号：AI Agent, 信任/合规。",
         "evidence": [
+          {
+            "id": "a-visual-guide-to-agent-harnesses",
+            "title": "A Visual Guide to Agent Harnesses",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50702171",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "from-one-claude-code-session-to-a-team-of-agents",
+            "title": "From one Claude Code session to a team of agents",
+            "score": 0.15,
+            "url": "https://news.ycombinator.com/item?id=50710011",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
           {
             "id": "show-hn-symphony-sandboxed-coding-agents-you-manage-like-tickets",
             "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
@@ -44,13 +58,13 @@
       {
         "pillar": "🔧 工具生态",
         "pillar_key": "ecosystem",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "insight": "AI工具链从通用走向垂直专业化。该方向的具体信号：AI Agent, 基础设施, 融资/投资。",
         "evidence": [
           {
-            "id": "multiverse-a-trustworthy-tool-use-benchmark-for-real-world-task-delegation-under",
-            "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Deleg",
-            "score": 0.26,
-            "url": "http://arxiv.org/abs/2611.37957v1",
+            "id": "compute-sovereignty-capture-a-multi-agent-threat-model-for-civilian-control-fail",
+            "title": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-C",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2611.41026v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -59,7 +73,7 @@
       {
         "pillar": "💰 商业趋势",
         "pillar_key": "business",
-        "insight": "今日💰 商业趋势方向的核心信号集中在融资/投资。",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
         "evidence": [
           {
             "id": "next-gen-cpu-startup-nuvacore-hits-22b-valuation",
@@ -75,9 +89,21 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Amazon launches AI-native Docs, Sheets, , COMPASS: Bridging Agentic Reasoning and , Bench the Weights: Can AI Agents Debug N。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日4条情报涉及AI Agent及相关工具生态。典型项目包括：Amazon launches AI-native Docs, Sheets, , Compute-Sovereignty Capture: A Multi-Age, COMPASS: Bridging Agentic Reasoning and 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI安全与信任正成为规模化部署的关键挑战",
+        "body": "今日2条情报涉及AI安全与信任议题。关键事件包括：Agnostic Online Learning with Reliable A, Honesty and Its Limits: Social Roles and。具体信号：安全漏洞, 信任/合规。安全已从技术问题升级为企业级AI采购的核心决策因素。PM需要在产品设计中将安全/合规作为一等公民。",
+        "type": "bottleneck",
+        "action": "建议：审查当前产品的安全/信任/合规设计，是否需要升级。这是获取企业客户的关键竞争力。"
+      },
+      {
+        "title": "AI工具链从通用走向垂直专业化",
+        "body": "今日1条情报涉及AI工具链与基础设施。包括：Compute-Sovereignty Capture: A Multi-Age。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
+        "type": "maturation",
+        "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
       },
       {
         "title": "AI商业动态：资本与市场持续升温",
@@ -86,33 +112,85 @@
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 20 | 📱 产品模式: 2 | 💰 商业趋势: 2 | 🔧 工具生态: 2",
-    "total_items": 26,
-    "high_value_count": 11,
+    "stats": "🤖 技术能力: 46 | 📱 产品模式: 6 | 🔧 工具生态: 6 | 💰 商业趋势: 2",
+    "total_items": 60,
+    "high_value_count": 40,
     "all_today_ids": [
+      {
+        "id": "initial-assessment-of-anthropics-findings-on-lattice-cryptography",
+        "label": "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+      },
       {
         "id": "anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis",
         "label": "Anthropic has made a major breakthrough in theoretical cryptanalysis"
+      },
+      {
+        "id": "cryptanalytic-result-from-anthropic-paper-title-leaked",
+        "label": "Cryptanalytic result from Anthropic: paper title leaked"
       },
       {
         "id": "people-report-claude-sabotages-any-ml-related-projectstasks",
         "label": "People report Claude sabotages any ML-related projects/tasks"
       },
       {
+        "id": "people-must-remain-in-control-of-the-future",
+        "label": "People must remain in control of the future"
+      },
+      {
+        "id": "best-buy-will-officially-sell-physical-media-in-stores-again",
+        "label": "Best Buy will officially sell physical media in stores again"
+      },
+      {
         "id": "claude-and-i-found-a-dwarf-planet-candidate",
         "label": "Claude and I found a dwarf planet candidate"
+      },
+      {
+        "id": "crowdgpt-a-collaboratively-trained-ai",
+        "label": "CrowdGPT – A Collaboratively Trained AI"
+      },
+      {
+        "id": "doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+        "label": "DoorDash reduced LLM search costs by 98% without losing accuracy"
+      },
+      {
+        "id": "no-wifi-on-british-airways-today-ssl-certificate-expired",
+        "label": "No WiFi on British Airways today: SSL certificate expired"
       },
       {
         "id": "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code-97-of-bytes",
         "label": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)"
       },
       {
+        "id": "a-visual-guide-to-agent-harnesses",
+        "label": "A Visual Guide to Agent Harnesses"
+      },
+      {
+        "id": "homomorphic-encrypted-llama-31-8b-at-17-tokens-per-second",
+        "label": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second"
+      },
+      {
         "id": "lessons-from-charlie-mungers-harvard-school-commencement-speech",
         "label": "Lessons from Charlie Munger's Harvard School Commencement Speech"
       },
       {
+        "id": "ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-c",
+        "label": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General"
+      },
+      {
         "id": "taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
         "label": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia"
+      },
+      {
+        "id": "openai-echoes-anthropic8217s-call-to-pace-ai-minus-the-details",
+        "label": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details"
+      },
+      {
+        "id": "new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+        "label": "New AI-driven chemistry discovery points the way to ‘alien science’"
+      },
+      {
+        "id": "openai8217s-latest-model-cracked-a-historical-mystery-that8217s-a-warning-for-th",
+        "label": "OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warnin"
       },
       {
         "id": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-goog",
@@ -133,6 +211,70 @@
       {
         "id": "this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
         "label": "This startup uses AI to predict building and bridge collapses from space"
+      },
+      {
+        "id": "cloudflare-clairic-system-one-extraction-models-are-now-open-weight",
+        "label": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight"
+      },
+      {
+        "id": "google-backtracks-on-controversial-ai-training-policy",
+        "label": "Google backtracks on controversial AI training policy"
+      },
+      {
+        "id": "opus-55-is-the-most-condescending-model",
+        "label": "Opus 5.5 is the most condescending model"
+      },
+      {
+        "id": "nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+        "label": "Nvidia tightens chip controls with new hires and tracking requirements"
+      },
+      {
+        "id": "tracing-llm-bias-across-training-an-empirical-study-on-bias-emergence-training-c",
+        "label": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training"
+      },
+      {
+        "id": "u-jepa-a-predictive-framework-for-multimodal-alignment-and-pretraining",
+        "label": "U-JEPA: A Predictive Framework for Multimodal Alignment and Pretraining"
+      },
+      {
+        "id": "when-the-winners-curse-protects-exact-update-audits-after-llm-model-selection",
+        "label": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection"
+      },
+      {
+        "id": "clustering-friendly-image-representations-via-fusion-of-global-semantic-and-loca",
+        "label": "Clustering-Friendly Image Representations via Fusion of Global Semantic and Loca"
+      },
+      {
+        "id": "tao-tracking-aware-optimization-for-camera-placement-in-urban-scenes",
+        "label": "TAO: Tracking-Aware Optimization for Camera Placement in Urban Scenes"
+      },
+      {
+        "id": "cautiously-adaptive-optimistic-hedge-in-general-sum-games-constant-regret-and-do",
+        "label": "Cautiously Adaptive Optimistic Hedge in General-Sum Games: Constant Regret and ("
+      },
+      {
+        "id": "reading-uncertainty-from-frozen-world-models-for-visual-planning",
+        "label": "Reading Uncertainty from Frozen World Models for Visual Planning"
+      },
+      {
+        "id": "jev-gr-autoregressive-semantic-id-prediction-with-a-decision-llm-for-generative",
+        "label": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative"
+      },
+      {
+        "id": "compute-sovereignty-capture-a-multi-agent-threat-model-for-civilian-control-fail",
+        "label": "Compute-Sovereignty Capture: A Multi-Agent Threat Model for Civilian-Control Fai"
+      },
+      {
+        "id": "large-powers-of-ginibre-matrices-singular-value-statistics-via-eigenvalue-traces",
+        "label": "Large Powers of Ginibre Matrices: Singular-Value Statistics via Eigenvalue Trace"
+      },
+      {
+        "id": "four-logged-interactions-for-control-of-new-shapes-a-frozen-vision-language-mode",
+        "label": "Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Mod"
+      },
+      {
+        "id": "honesty-and-its-limits-social-roles-and-ai-alignment",
+        "label": "Honesty and Its Limits: Social Roles and AI Alignment"
       },
       {
         "id": "looped-models-are-fast-multi-token-predictors",
@@ -191,11 +333,31 @@
         "label": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver"
       },
       {
+        "id": "show-hn-understanding-fat16-an-interactive-filesystem-explainer",
+        "label": "Show HN: Understanding FAT16 – an interactive filesystem explainer"
+      },
+      {
+        "id": "show-hn-fewer-i-cut-86-of-claude-code-tokens-with-the-same-answers",
+        "label": "Show HN: Fewer – I cut 86% of Claude Code tokens with the same answers"
+      },
+      {
+        "id": "from-one-claude-code-session-to-a-team-of-agents",
+        "label": "From one Claude Code session to a team of agents"
+      },
+      {
+        "id": "show-hn-15000-hn-recommended-books-100-ai-insights-per-book",
+        "label": "Show HN: 15,000 HN-recommended books, 100 AI insights per book"
+      },
+      {
         "id": "show-hn-symphony-sandboxed-coding-agents-you-manage-like-tickets",
         "label": "Show HN: Symphony – sandboxed coding agents you manage like tickets"
+      },
+      {
+        "id": "rail-cube-in-prolog",
+        "label": "Rail Cube in Prolog"
       }
     ],
     "date_bj": "2026-12-01 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-01 00:06:06"
+    "generated_at_bj": "2026-12-01 16:06:05"
   }
 }

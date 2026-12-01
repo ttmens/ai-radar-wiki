@@ -1,0 +1,23 @@
+{
+  "title": "Reading Uncertainty from Frozen World Models for Visual Planning",
+  "summary": "A frozen visual world model makes one deterministic prediction for each candidate action, and this prediction is imperfect. Two candidates can therefore look equally successful in the prediction, but one may fail. A cost that scores only the predicted outcome cannot tell them apart. For example, a coordinate keypoint cost can rank a grasp that leaves a block on the table above one that lifts it. We train a readout network on rollouts of the frozen model. Given a prediction, it outputs a heatmap of where each query point will actually be. We rank candidates by the overlap between predicted and goal heatmaps. This gives CEM a more discriminative optimization signal where point costs are flat. Neither the world model nor the planner is changed. Our analysis shows that a point readout loses two kinds of information. It ties candidates that differ only in their probability of success, and near the goal it ignores how dispersed the prediction is. The heatmap overlap cost keeps both. In a block-lifting task, it succeeds in 86.3% of episodes, compared with 59.8% for the coordinate keypoint cost and 73.5% when the same heatmaps are scored by their peaks. It also has the highest average success rate on PushT, Wall and PointMaze with DINO-WM and DDP-WM.",
+  "url": "http://arxiv.org/abs/2611.41027v1",
+  "authors": [
+    "Shicheng Yin",
+    "Hao Li",
+    "Kaixuan Yin",
+    "Yang Liu"
+  ],
+  "published": "2026-11-30T12:23:34Z",
+  "tag": "Paper",
+  "pillar": "patterns",
+  "pillar_keywords": [
+    "rag",
+    "planning"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

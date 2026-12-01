@@ -1,0 +1,22 @@
+{
+  "title": "When the Winner's Curse Protects: Exact Update Audits After LLM Model Selection",
+  "summary": "Modern large language model (LLM) production relies on continual checkpointing and model selection across fine-tuning runs, prompts, and adaptation recipes. Because decoding and verification are costly, selection typically rests on a single pass over a finite validation panel. Under the classical winner's curse, picking the top scorer without adjustment incurs upward bias from favorable random error realizations. Standard practice therefore discards these cached scores when auditing a follow-up update, forfeiting up to half the paired sample under a fixed evaluation budget. We invert this bias into a provable safeguard for upgrade certification: because parent optimism enters the child-minus-parent gain negatively, panel reuse suppresses false upgrades while supplying up to twice as many pairs. Building on this asymmetry, HybridCertified pairs an exact one-sided McNemar gate that guarantees conditional finite-sample false-upgrade control under arbitrary within-item candidate correlation with deterministic completion certificates for zero-distortion early stopping. Across 224 LLM cohorts spanning Qwen3-8B and Mistral-7B, HybridCertified reliably blocks forgetting and overfitting regressions while preserving beneficial updates, eliminates normal-test Type-I inflation, improves accuracy over a calibrated fresh audit on power-limited updates, and saves up to twice as many virtual queries, skipping over 70% of the budget on degrading updates.",
+  "url": "http://arxiv.org/abs/2611.41071v1",
+  "authors": [
+    "Qianyi Chen",
+    "Bo Li"
+  ],
+  "published": "2026-11-30T12:42:24Z",
+  "tag": "Paper",
+  "pillar": "ecosystem",
+  "pillar_keywords": [
+    "evaluation",
+    "eval",
+    "serving"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

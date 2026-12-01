@@ -1,0 +1,21 @@
+{
+  "title": "TAO: Tracking-Aware Optimization for Camera Placement in Urban Scenes",
+  "summary": "For camera placement, selecting informative viewpoints often enables camera systems to perform surveillance tasks more effectively, particularly for tracking dynamic targets in three-dimensional (3D) space. Continuous surveillance is generally more valuable than intermittent surveillance because it gives a surveillance system more time to anticipate target motion, coordinate camera handovers, and respond to events. We propose Tracking-Aware Optimization (TAO), a reinforcement learning (RL)-based deployment method for multiple pan--tilt--zoom (PTZ) cameras that promotes persistent tracking of moving targets. We further introduce per-target surveillance duration (PTSD), a unified metric that jointly measures the tracking ratio and continuous tracking duration, and derive a low-cost geometric surrogate, termed potential, through theoretical analysis. TAO derives its RL reward from the potential: robustness promotes overlapping fields of view (FoVs) for reliable cross-camera handovers, while coverage retention prevents robustness from sacrificing coverage too early. Together, these two components improve continuous tracking duration while preserving broad trackability. Finally, we train TAO by optimizing this surrogate on one CARLA map and evaluate the tracking performance of the resulting camera deployments on the other maps. Experiments across all eight urban maps validate the proposed method, metric, and surrogate: TAO improves PTSD, continuous tracking duration, and tracking ratio over competing deep-learning methods and even outperforms several search algorithms, while the ablation results confirm that both robustness and coverage retention contribute to its tracking performance.",
+  "url": "http://arxiv.org/abs/2611.41029v1",
+  "authors": [
+    "Wei Geng"
+  ],
+  "published": "2026-11-30T12:24:50Z",
+  "tag": "Paper",
+  "pillar": "ecosystem",
+  "pillar_keywords": [
+    "eval",
+    "deployment",
+    "serving"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

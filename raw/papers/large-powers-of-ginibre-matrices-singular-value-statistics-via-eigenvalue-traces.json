@@ -1,0 +1,20 @@
+{
+  "title": "Large Powers of Ginibre Matrices: Singular-Value Statistics via Eigenvalue Traces",
+  "summary": "Repeated multiplication by a single nonnormal $n\\times n$ matrix $\\mathbf W$ governs many recurrent systems, including recurrent neural networks, state-space models, and linear dynamical systems. Signal amplification and stability in such systems depend on the singular values of the powers $\\mathbf{W}^k$, yet theory for singular values of large powers of random matrices remains comparatively sparse. We study the average squared singular value $Z_{k,n} = \\frac1n\\sum_{j=1}^n s_j(\\mathbf{W}^k)^2$ for normalized complex Ginibre $\\mathbf W$ when $k=k(n)$ grows with the dimension $n$. This joint limit lies between two classical asymptotic settings: fixed $n$ and growing $k$, common in dynamical systems, and fixed $k$ with growing $n$, common in random matrix theory. Although $Z_{k,n}$ has no evident samplewise relation to the eigenvalues of $\\mathbf W$, we show that its moments of every fixed order $p\\in\\mathbb N$ are comparable to those of the eigenvalue-trace statistic $Y_{k+1,n}=(k+1)^{-1}|\\operatorname{tr}|(\\mathbf{W}^{k+1})|^2$. The resulting joint $(n,k)$-asymptotics reveal distinct scales for mean amplification and relative fluctuations of $Z_{k,n}$. The mean $\\mathbb{E}[Z_{k,n}]$ first departs from the classical fixed-$k$, large-$n$ prediction when the power scales as $k\\asymp\\sqrt n$. On the other hand, for each fixed integer $p\\geq2$, the excess moment $\\mathbb{E}[Z^p_{k,n}]/\\mathbb{E}^p[Z_{k,n}] -1 $ becomes order one only when $k^2=\\frac n p (\\log n-\\log\\log n+O(1))$. In particular, when $\\sqrt n\\ll k\\ll\\sqrt{n\\log n}$, the mean diverges while relative fluctuations vanish: $Z_{k,n}/\\mathbb{E} Z_{k,n}\\to1$ in $L^p$ for every fixed $p\\geq2$.",
+  "url": "http://arxiv.org/abs/2611.41087v1",
+  "authors": [
+    "Mariia Seleznova",
+    "Nina Dörnemann"
+  ],
+  "published": "2026-11-30T12:49:02Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "neural network"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

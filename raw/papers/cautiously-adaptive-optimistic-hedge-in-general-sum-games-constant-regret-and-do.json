@@ -1,0 +1,20 @@
+{
+  "title": "Cautiously Adaptive Optimistic Hedge in General-Sum Games: Constant Regret and (Doubly) Exponential Improvement",
+  "summary": "Recent work established logarithmic and even horizon-independent external regret bounds for Optimistic Hedge with a constant step size in general-sum games. However, the horizon-independent upper bound of Ha (2026) left its dependence on the number of players $n$ and the number of actions $d$ implicit, and Dagan et al. (2026) recently showed that such dependence can be exponential, namely $2^{Ω(nd)}$. In this work, we ask whether simple adaptive step sizes can overcome such a pathological lower bound. We answer this question affirmatively with Cautiously Adaptive Optimistic Hedge (CAOH), which chooses its step sizes following the principle of cautiousness and deliberately slows down a player when they perform excessively well. We show that CAOH achieves a horizon-independent $O(\\sqrt n\\log d)$ individual regret bound under self-play, demonstrating an exponential improvement in the number of players $n$ and a doubly exponential improvement in the number of actions $d$ compared to Optimistic Hedge with a constant step size. This upper bound matches the state-of-the-art upper bound achieved by the MORM algorithm of Soleymani and Piliouras (2026). Unlike MORM, however, CAOH additionally admits an efficient kernelized implementation for extensive-form games, and more generally, $0/1$-polyhedral games whose normal-form representations can be exponentially large.",
+  "url": "http://arxiv.org/abs/2611.41020v1",
+  "authors": [
+    "Junsoo Ha",
+    "Haipeng Luo"
+  ],
+  "published": "2026-11-30T12:19:26Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "gan"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}
