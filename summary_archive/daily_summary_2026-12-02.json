@@ -1,0 +1,195 @@
+{
+  "daily_summary": {
+    "date": "2026-12-02",
+    "headline": "今日 AI 情报 · 2026-12-02",
+    "overview": "AI商业动态：资本与市场持续升温",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
+            "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50718402",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资, AI Agent。",
+        "evidence": [
+          {
+            "id": "show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes",
+            "title": "Show HN: A GUI for polishing the text your coding agent writes",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50713581",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+            "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests f",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+            "reason": "里程碑式进展"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "foodmarble-raises-89m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+            "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut m",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio",
+            "title": "SpaceX wants to power Starmind data center by skirting major source ai",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日1条情报涉及AI商业动态。包括：OpenAI and Anthropic AI agents cheat far。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 17 | 📱 产品模式: 6 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
+    "total_items": 26,
+    "high_value_count": 21,
+    "all_today_ids": [
+      {
+        "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
+        "label": "Amazon Ergo: A fast, cost-effective open-weights model"
+      },
+      {
+        "id": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
+        "label": "Anthropic suspended us in the busiest week of the year"
+      },
+      {
+        "id": "michael-caine-has-died",
+        "label": "Michael Caine has died"
+      },
+      {
+        "id": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses",
+        "label": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+      },
+      {
+        "id": "backblaze-sending-the-names-of-files-on-b2-to-an-ad-tracker-again",
+        "label": "Backblaze sending the names of files on B2 to an ad tracker again"
+      },
+      {
+        "id": "cause-of-faa-systems-failure-that-grounded-flights-identified-l3harris-says",
+        "label": "Cause of FAA systems failure that grounded flights identified, L3Harris says"
+      },
+      {
+        "id": "show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes",
+        "label": "Show HN: A GUI for polishing the text your coding agent writes"
+      },
+      {
+        "id": "big-fat-lady-hawk-who-ate-too-many-chickens-to-fly-soars-free-once-again",
+        "label": "'Big fat lady' hawk who ate too many chickens to fly soars free once again"
+      },
+      {
+        "id": "foodmarble-raises-89m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+        "label": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
+      },
+      {
+        "id": "you-can-now-use-claude-by-talking-to-your-apple-watch",
+        "label": "You can now use Claude by talking to your Apple Watch"
+      },
+      {
+        "id": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+        "label": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find"
+      },
+      {
+        "id": "spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio",
+        "label": "SpaceX wants to power Starmind data center by skirting major source air pollutio"
+      },
+      {
+        "id": "spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+        "label": "SpaceX is planning to launch $19 billion of chips into space every year"
+      },
+      {
+        "id": "google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+        "label": "Google expands its tools for publishers as search traffic dries up"
+      },
+      {
+        "id": "amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-8216exhau",
+        "label": "Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;"
+      },
+      {
+        "id": "huang-defends-china-chip-strategy-denies-national-security-violations",
+        "label": "Huang defends China chip strategy, denies national security violations"
+      },
+      {
+        "id": "india-leads-soket8217s-27m-round-after-vcs-balked-at-its-ai-model-ambitions",
+        "label": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions"
+      },
+      {
+        "id": "us-judge-admonishes-lawyer-who-8216almost-entirely-depended8217-on-real-time-ai",
+        "label": "US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-ti"
+      },
+      {
+        "id": "meta8217s-muse-charm-is-officially-on-sale",
+        "label": "Meta&#8217;s Muse Charm is officially on sale"
+      },
+      {
+        "id": "once-worth-over-1b-bankrupt-characterai-is-poised-to-sell-user-data-for-10m-to-a",
+        "label": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M"
+      },
+      {
+        "id": "there8217s-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+        "label": "There&#8217;s a lot of open-source robotics data all of a sudden"
+      },
+      {
+        "id": "show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative",
+        "label": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative"
+      },
+      {
+        "id": "tcpip-over-the-air-with-linht",
+        "label": "TCP/IP over the air with LinHT"
+      },
+      {
+        "id": "caveling-2-mini-post-trainedfine-tuned-inkling-2-mini",
+        "label": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
+      },
+      {
+        "id": "z2ram-claims-sram-memory-speeds-at-much-greater-density",
+        "label": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density"
+      },
+      {
+        "id": "neural-amp-modeler-nam-architecture-2-a2",
+        "label": "Neural Amp Modeler (Nam) Architecture 2 (A2)"
+      }
+    ],
+    "date_bj": "2026-12-02 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-02 08:04:34"
+  }
+}

@@ -6919,3 +6919,31 @@
 - create: nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements.md
 - create: show-hn-15000-hn-recommended-books-100-ai-insights-per-book.md
 - create: show-hn-fewer-i-cut-86-of-claude-code-tokens-with-the-same-answers.md
+
+## [2026-12-02 08:05] sync v3 | 27 new | pillars: {'capabilities': 17, 'patterns': 6, 'ecosystem': 3, 'business': 1}
+- create: amazon-ergo-a-fast-cost-effective-open-weights-model.md
+- create: caveling-2-mini-post-trainedfine-tuned-inkling-2-mini.md
+- create: z2ram-claims-sram-memory-speeds-at-much-greater-density.md
+- create: tcpip-over-the-air-with-linht.md
+- create: claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses.md
+- create: michael-caine-has-died.md
+- create: cause-of-faa-systems-failure-that-grounded-flights-identified-l3harris-says.md
+- create: neural-amp-modeler-nam-architecture-2-a2.md
+- create: show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes.md
+- create: backblaze-sending-the-names-of-files-on-b2-to-an-ad-tracker-again.md
+- create: anthropic-suspended-us-in-the-busiest-week-of-the-year.md
+- create: big-fat-lady-hawk-who-ate-too-many-chickens-to-fly-soars-free-once-again.md
+- create: show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative.md
+- create: you-can-now-use-claude-by-talking-to-your-apple-watch.md
+- create: spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year.md
+- create: once-worth-over-1b-bankrupt-characterai-is-poised-to-sell-user-data-for-10m-to-a.md
+- create: there8217s-a-lot-of-open-source-robotics-data-all-of-a-sudden.md
+- create: spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio.md
+- create: meta8217s-muse-charm-is-officially-on-sale.md
+- create: openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find.md
+- create: amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-8216exhau.md
+- create: us-judge-admonishes-lawyer-who-8216almost-entirely-depended8217-on-real-time-ai.md
+- create: google-expands-its-tools-for-publishers-as-search-traffic-dries-up.md
+- create: huang-defends-china-chip-strategy-denies-national-security-violations.md
+- create: foodmarble-raises-89m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome.md
+- create: india-leads-soket8217s-27m-round-after-vcs-balked-at-its-ai-model-ambitions.md

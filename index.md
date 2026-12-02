@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-01 | Total pages: 6623
+> Last updated: 2026-12-02 | Total pages: 6649
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -245,10 +245,12 @@
 - [[alzheimers-breakthrough-2-hrs-of-sleep-restored-without-clearing-brain-plaques.md]] Alzheimer's breakthrough: 2 hrs of sleep restored without clearing brain plaques `pillar:capabilities` `score:0.155`
 - [[amazon-alexa-can-now-alert-you-when-something-new-might-tempt-you-to-shop.md]] Amazon Alexa can now alert you when something new might tempt you to shop `pillar:capabilities` `score:0.305`
 - [[amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need.md]] Amazon devices chief Panos Panay sees a future where AI devices replace the need `pillar:capabilities` `score:0.305`
+- [[amazon-ergo-a-fast-cost-effective-open-weights-model.md]] Amazon Ergo: A fast, cost-effective open-weights model `pillar:capabilities` `score:0.505`
 - [[amazon-is-gutting-its-ai-division-after-sustained-failure.md]] Amazon Is Gutting Its AI Division After Sustained Failure `pillar:capabilities` `score:0.455`
 - [[amazon-is-taking-its-biggest-shot-at-nvidia-yet-with-new-torchneuron-dev-tool.md]] Amazon is taking its biggest shot at Nvidia yet with new TorchNeuron dev tool `pillar:capabilities` `score:0.305`
 - [[amazon-now-lets-you-design-custom-merch-using-ai.md]] Amazon now lets you design custom merch using AI `pillar:capabilities` `score:0.48`
 - [[amazon-pilots-ad-services-in-chatgpt.md]] Amazon pilots ad services in ChatGPT `pillar:capabilities` `score:0.305`
+- [[amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-8216exhau.md]] Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216; `pillar:capabilities` `score:0.305`
 - [[amazon-responds-to-data-center-backlash-says-it-no-longer-uses-ndas.md]] Amazon responds to data center backlash, says it no longer uses NDAs `pillar:capabilities` `score:0.305`
 - [[amazon-snaps-up-decart8217s-ai-optimization-tech-for-75b-as-it-prepares-to-sell.md]] Amazon snaps up Decart&#8217;s AI optimization tech for $7.5B as it prepares to `pillar:capabilities` `score:0.305`
 - [[amazon-updates-alexa-to-help-you-manage-shopping-lists-and-subscriptions-and-upd.md]] Amazon updates Alexa to help you manage shopping lists and subscriptions and upd `pillar:capabilities` `score:0.305`
@@ -318,6 +320,7 @@
 - [[anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests.md]] Anthropic says its own AI models breached three companies during security tests `pillar:capabilities` `score:0.515`
 - [[anthropic-says-its-workforce-has-become-less-junior-and-is-spending-more-time-in.md]] Anthropic says its workforce has become less junior and is spending more time in `pillar:capabilities` `score:0.305`
 - [[anthropic-scales-claude-mythos-to-critical-infrastructure-in-15-countries.md]] Anthropic scales Claude Mythos  to critical infrastructure in 15+ countries `pillar:capabilities` `score:0.515`
+- [[anthropic-suspended-us-in-the-busiest-week-of-the-year.md]] Anthropic suspended us in the busiest week of the year `pillar:capabilities` `score:0.455`
 - [[anthropic-takes-steps-to-block-claude-from-reverse-engineering-video-games.md]] Anthropic takes steps to block Claude from reverse-engineering video games `pillar:capabilities` `score:0.355`
 - [[anthropic-trained-claude-on-illegally-obtained-stanford-professors-books.md]] Anthropic trained Claude on illegally obtained Stanford professors' books `pillar:capabilities` `score:0.505`
 - [[anthropic-upgrades-claude-code-projects-to-run-parallel-ai-workers.md]] Anthropic upgrades Claude Code Projects to run parallel AI workers `pillar:capabilities` `score:0.305`
@@ -428,6 +431,7 @@
 - [[autoregressive-next-token-prediction-and-kv-cache-in-transformers.md]] Autoregressive next token prediction and KV Cache in transformers `pillar:capabilities` `score:0.295`
 - [[aws-is-helping-vibe-coding-startup-superblocks-and-the-implications-are-big.md]] AWS is helping vibe-coding startup Superblocks, and the implications are big `pillar:capabilities` `score:0.305`
 - [[back-to-kagi.md]] Back to Kagi `pillar:capabilities` `score:0.48`
+- [[backblaze-sending-the-names-of-files-on-b2-to-an-ad-tracker-again.md]] Backblaze sending the names of files on B2 to an ad tracker again `pillar:capabilities` `score:0.405`
 - [[backdoor-in-claude-code-for-vs-code-extension-on-the-cursor-marketplace.md]] Backdoor in Claude Code for VS Code extension on the Cursor Marketplace `pillar:capabilities` `score:0.455`
 - [[baidu-released-ernie-55-flash-base.md]] Baidu released ERNIE 5.5 Flash Base `pillar:capabilities` `score:0.355`
 - [[banks-are-now-trying-to-offload-the-ai-data-center-debt-they-just-underwrote.md]] Banks are now trying to offload the AI data center debt they just underwrote `pillar:capabilities` `score:0.355`
@@ -452,6 +456,7 @@
 - [[best-buy-will-officially-sell-physical-media-in-stores-again.md]] Best Buy will officially sell physical media in stores again `pillar:capabilities` `score:0.455`
 - [[besxar-is-building-an-orbital-semiconductor-factory-one-spacex-rocket-at-a-time.md]] Besxar is building an orbital semiconductor factory, one SpaceX rocket at a time `pillar:capabilities` `score:0.305`
 - [[bharathgsawesome-pytorch-list.md]] bharathgs/Awesome-pytorch-list `pillar:capabilities` `score:0.405`
+- [[big-fat-lady-hawk-who-ate-too-many-chickens-to-fly-soars-free-once-again.md]] 'Big fat lady' hawk who ate too many chickens to fly soars free once again `pillar:capabilities` `score:0.355`
 - [[bill-gates-wants-to-see-a-robot-tax-and-8216human-reserved8217-jobs-to-mitigate.md]] Bill Gates wants to see a robot tax and &#8216;Human Reserved&#8217; jobs to mit `pillar:capabilities` `score:0.305`
 - [[billionaire-ambani-wants-ai-in-every-call-app-and-home.md]] Billionaire Ambani wants AI in every call, app, and home `pillar:capabilities` `score:0.515`
 - [[biohub-releases-a-world-model-of-protein-biology.md]] Biohub releases a world model of protein biology `pillar:capabilities` `score:0.415`
@@ -515,6 +520,8 @@
 - [[canto-a-speech-model-built-for-the-real-world.md]] Canto: A speech model built for the real world `pillar:capabilities` `score:0.155`
 - [[canva-releases-its-first-image-generation-model.md]] Canva releases its first image generation model `pillar:capabilities` `score:0.305`
 - [[cartesian-ai-3d-modeling-for-design.md]] Cartesian – AI 3D Modeling for Design `pillar:capabilities` `score:0.305`
+- [[cause-of-faa-systems-failure-that-grounded-flights-identified-l3harris-says.md]] Cause of FAA systems failure that grounded flights identified, L3Harris says `pillar:capabilities` `score:0.375`
+- [[caveling-2-mini-post-trainedfine-tuned-inkling-2-mini.md]] Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini) `pillar:capabilities` `score:0.205`
 - [[ccc-invites-all-model-citizens-to-40c3.md]] CCC invites all model citizens to 40C3 `pillar:capabilities` `score:0.425`
 - [[cerebras-ceo-pushes-back-on-ai-doomsday-warnings.md]] Cerebras CEO pushes back on AI doomsday warnings `pillar:capabilities` `score:0.305`
 - [[cerebras-deploys-trillion-parameter-ai-models.md]] Cerebras Deploys Trillion-Parameter AI Models `pillar:capabilities` `score:0.155`
@@ -553,6 +560,7 @@
 - [[circuit-breaker-labs-hopes-to-make-ai-safer-for-your-kids-and-you.md]] Circuit Breaker Labs hopes to make AI safer for your kids (and you) `pillar:capabilities` `score:0.305`
 - [[cisco-gives-engineer-unlimited-ai-tokens-to-rewrite-legacy-code.md]] Cisco gives engineer unlimited AI tokens to rewrite legacy code `pillar:capabilities` `score:0.405`
 - [[classified-estimates-show-the-nsa-is-paying-billions-to-test-ai-models.md]] Classified estimates show the NSA is paying billions to test AI models `pillar:capabilities` `score:0.355`
+- [[claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses.md]] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses `pillar:capabilities` `score:0.425`
 - [[claude-ai-recovers-an-11-yrs-old-btc-wallet-holding-400k-usd.md]] Claude AI recovers an 11 yrs old BTC wallet holding 400k USD `pillar:capabilities` `score:0.48`
 - [[claude-and-i-found-a-dwarf-planet-candidate.md]] Claude and I found a dwarf planet candidate `pillar:capabilities` `score:0.425`
 - [[claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool.md]] Claude can now analyze your spending with its new Personal Finance tool `pillar:capabilities` `score:0.305`
@@ -994,6 +1002,7 @@
 - [[google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips.md]] Google broadens its AI hardware portfolio with two new specialized chips `pillar:capabilities` `score:0.305`
 - [[google-deepmind-launches-institute-to-widen-the-agi-debate.md]] Google DeepMind launches institute to widen the AGI debate `pillar:capabilities` `score:0.305`
 - [[google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases.md]] Google expands access to Gemini Tasks, which can help with calls, purchases `pillar:capabilities` `score:0.305`
+- [[google-expands-its-tools-for-publishers-as-search-traffic-dries-up.md]] Google expands its tools for publishers as search traffic dries up `pillar:capabilities` `score:0.305`
 - [[google-experiments-with-an-ai-powered-gaming-platform.md]] Google experiments with an AI-powered gaming platform `pillar:capabilities` `score:0.305`
 - [[google-faces-another-ai-training-lawsuit-from-major-publishers.md]] Google faces another AI training lawsuit from major publishers `pillar:capabilities` `score:0.48`
 - [[google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restr.md]] Google faces backlash for plan that would turn off Search for schools that restr `pillar:capabilities` `score:0.305`
@@ -1180,6 +1189,7 @@
 - [[hpcaitechcolossalai.md]] hpcaitech/ColossalAI `pillar:capabilities` `score:0.615`
 - [[html-in-canvas-demos.md]] HTML-in-Canvas Demos `pillar:capabilities` `score:0.225`
 - [[html-lists.md]] HTML Lists `pillar:capabilities` `score:0.475`
+- [[huang-defends-china-chip-strategy-denies-national-security-violations.md]] Huang defends China chip strategy, denies national security violations `pillar:capabilities` `score:0.305`
 - [[huawei-plans-q1-2027-launch-of-new-ai-chip-as-it-takes-on-nvidia.md]] Huawei plans Q1 2027 launch of new AI chip as it takes on Nvidia `pillar:capabilities` `score:0.305`
 - [[huawei-releases-macaq-its-internal-quantizer-for-local-inference.md]] Huawei releases MACaQ, its internal quantizer for local inference `pillar:capabilities` `score:0.255`
 - [[hugging-face-ceo-warns-that-netflix8217s-openai-hack-documentary-isn8217t-accura.md]] Hugging Face CEO warns that Netflix&#8217;s OpenAI hack documentary isn&#8217;t `pillar:capabilities` `score:0.305`
@@ -1267,6 +1277,7 @@
 - [[in-ukraine-distributed-renewables-foil-russias-assaults.md]] In Ukraine, distributed renewables foil Russia's assaults `pillar:capabilities` `score:0.355`
 - [[india-forces-caller-id-apps-to-feed-spam-reports-to-telcos.md]] India forces caller-ID apps to feed spam reports to telcos `pillar:capabilities` `score:0.305`
 - [[india-is-starting-to-pay-for-apps-not-just-download-them.md]] India is starting to pay for apps, not just download them `pillar:capabilities` `score:0.305`
+- [[india-leads-soket8217s-27m-round-after-vcs-balked-at-its-ai-model-ambitions.md]] India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions `pillar:capabilities` `score:0.305`
 - [[india8217s-pocket-fm-doubles-revenue-run-rate-to-500m-as-ai-powers-93-of-audio-c.md]] India&#8217;s Pocket FM doubles revenue run rate to $500M as AI powers 93% of au `pillar:capabilities` `score:0.305`
 - [[india8217s-richest-man-now-wants-to-turn-aging-computers-into-ai-ready-pcs.md]] India&#8217;s richest man now wants to turn aging computers into AI-ready PCs `pillar:capabilities` `score:0.305`
 - [[indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor.md]] Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI senso `pillar:capabilities` `score:0.305`
@@ -1550,6 +1561,7 @@
 - [[meta-takes-down-a-critical-video-about-meta-ai-glasses-after-filming-at-meta.md]] Meta takes down a critical video about meta AI Glasses after filming at Meta `pillar:capabilities` `score:0.425`
 - [[meta-wants-your-next-gadget-to-be-muse-infused.md]] Meta wants your next gadget to be Muse-infused `pillar:capabilities` `score:0.305`
 - [[meta8217s-ai-agent-has-been-blocked-from-using-amazoncom.md]] Meta&#8217;s AI agent has been blocked from using Amazon.com `pillar:capabilities` `score:0.305`
+- [[meta8217s-muse-charm-is-officially-on-sale.md]] Meta&#8217;s Muse Charm is officially on sale `pillar:capabilities` `score:0.305`
 - [[meta8217s-muse-charm-looks-like-a-tamagotchi-but-it8217s-tapping-into-a-much-new.md]] Meta&#8217;s Muse Charm looks like a Tamagotchi, but it&#8217;s tapping into a m `pillar:capabilities` `score:0.305`
 - [[meta8217s-muse-hits-10m-us-downloads-in-40-days-a-milestone-reached-by-only-11-o.md]] Meta&#8217;s Muse hits 10M U.S. downloads in 40 days, a milestone reached by onl `pillar:capabilities` `score:0.305`
 - [[meta8217s-muse-hits-mac-letting-the-ai-take-actions-on-your-computer.md]] Meta&#8217;s Muse hits Mac, letting the AI take actions on your computer `pillar:capabilities` `score:0.305`
@@ -1559,6 +1571,7 @@
 - [[metas-muse-appears-to-use-an-openai-model-labeled-muse-special.md]] Meta's Muse appears to use an OpenAI model labeled muse-special `pillar:capabilities` `score:0.155`
 - [[metr-and-redwood-offer-holy-postmortem-of-the-huggingface-hack.md]] METR and Redwood Offer Holy %^ Postmortem of the HuggingFace Hack `pillar:capabilities` `score:0.375`
 - [[metr-report-on-openai-hugging-face-hacking-incident.md]] METR Report on OpenAI / Hugging Face Hacking Incident `pillar:capabilities` `score:0.155`
+- [[michael-caine-has-died.md]] Michael Caine has died `pillar:capabilities` `score:0.425`
 - [[michael-nielsen-took-down-his-book-on-neural-nets.md]] Michael Nielsen took down his book on neural nets `pillar:capabilities` `score:0.425`
 - [[microllm-lab-try-7-tiny-llms-in-the-browser.md]] MicroLLM Lab – Try 7 tiny LLM's in the browser `pillar:capabilities` `score:0.255`
 - [[microsoft-and-cmu-team-up-to-train-early-career-software-engineers.md]] Microsoft and CMU Team Up to Train Early Career Software Engineers `pillar:capabilities` `score:0.205`
@@ -1647,6 +1660,7 @@
 - [[neocloud-lambda-secures-1b-in-debt-to-buy-more-chips.md]] Neocloud Lambda secures $1B in debt to buy more chips `pillar:capabilities` `score:0.305`
 - [[netflix8217s-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your.md]] Netflix&#8217;s new AI Discover tab helps you find something to watch based on y `pillar:capabilities` `score:0.305`
 - [[netris-raises-15m-series-a-from-a16z-to-help-ai-neoclouds-go-live-faster.md]] Netris raises $15M Series A from a16z to help AI neoclouds go live faster `pillar:capabilities` `score:0.445`
+- [[neural-amp-modeler-nam-architecture-2-a2.md]] Neural Amp Modeler (Nam) Architecture 2 (A2) `pillar:capabilities` `score:0.155`
 - [[neural-chip-decodes-interactions-between-brain-regions.md]] Neural chip decodes interactions between brain regions `pillar:capabilities` `score:0.255`
 - [[neural-networks-are-clean.md]] Neural networks are clean `pillar:capabilities` `score:0.505`
 - [[neural-render-proxies-for-interactive-and-differentiable-lighting.md]] Neural Render Proxies for Interactive and Differentiable Lighting `pillar:capabilities` `score:0.295`
@@ -2198,6 +2212,7 @@
 - [[show-hn-ghanaian-street-games-you-can-play-in-the-browser.md]] Show HN: Ghanaian street games you can play in the browser `pillar:capabilities` `score:0.255`
 - [[show-hn-giving-opus-55-a-simulated-paint-canvas.md]] Show HN: Giving Opus 5.5 a simulated paint canvas `pillar:capabilities` `score:0.155`
 - [[show-hn-glycemicgpt-open-source-ai-powered-diabetes-management.md]] Show HN: GlycemicGPT – Open-source AI-powered diabetes management `pillar:capabilities` `score:0.33`
+- [[show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative.md]] Show HN: GoModel – an open-source AI gateway – LiteLLM alternative `pillar:capabilities` `score:0.255`
 - [[show-hn-hacker-news-with-ai-stories-filtered-out.md]] Show HN: Hacker News with AI stories filtered out `pillar:capabilities` `score:0.155`
 - [[show-hn-hacker-news-without-ai.md]] Show HN: Hacker News, without AI `pillar:capabilities` `score:0.255`
 - [[show-hn-hackers-for-granny-defense-against-industrialized-elder-fraud.md]] Show HN: Hackers for Granny (defense against industrialized elder fraud) `pillar:capabilities` `score:0.33`
@@ -2487,6 +2502,7 @@
 - [[talk-the-art-of-braiding-algorithms.md]] Talk: The Art of Braiding Algorithms `pillar:capabilities` `score:0.33`
 - [[tao-open-math-problems-being-non-renewably-mined-by-ai.md]] Tao: Open math problems being non-renewably mined by AI `pillar:capabilities` `score:0.255`
 - [[task-failed-successfully-saturating-nic-and-disk-bandwidth.md]] Task Failed Successfully: Saturating NIC and Disk Bandwidth `pillar:capabilities` `score:0.26`
+- [[tcpip-over-the-air-with-linht.md]] TCP/IP over the air with LinHT `pillar:capabilities` `score:0.255`
 - [[tech-companies-are-trying-to-shift-the-concept-of-privacy-again.md]] Tech Companies Are Trying to Shift the Concept of Privacy (Again) `pillar:capabilities` `score:0.305`
 - [[techcrunch-disrupt-2026-aaron-edsinger-brings-hello-robots-stretch-4-to-life-ons.md]] TechCrunch Disrupt 2026: Aaron Edsinger brings Hello Robot’s Stretch 4 to life o `pillar:capabilities` `score:0.305`
 - [[techcrunch-disrupt-2026-blackstones-jas-khaira-on-building-the-next-generation-o.md]] TechCrunch Disrupt 2026: Blackstone’s Jas Khaira on building the next generation `pillar:capabilities` `score:0.305`
@@ -2769,6 +2785,7 @@
 - [[us-interest-rates-raised-for-first-time-in-three-years.md]] US interest rates raised for first time in three years `pillar:capabilities` `score:0.155`
 - [[us-investigated-chinese-spy-plot-aimed-at-nvidia-ceo.md]] US investigated Chinese spy plot aimed at Nvidia CEO `pillar:capabilities` `score:0.305`
 - [[us-jobs-pickup-may-keep-fed-on-track-to-hike-rates-again.md]] US Jobs Pickup May Keep Fed on Track to Hike Rates Again `pillar:capabilities` `score:0.205`
+- [[us-judge-admonishes-lawyer-who-8216almost-entirely-depended8217-on-real-time-ai.md]] US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-ti `pillar:capabilities` `score:0.305`
 - [[us-orders-federal-agencies-to-remove-chinas-deepseek-ai-from-their-systems.md]] US orders federal agencies to remove China’s DeepSeek AI from their systems `pillar:capabilities` `score:0.305`
 - [[us-reps-lead-democratic-resolution-opposing-ai-bubble-bailout-for-big-tech.md]] US Reps Lead Democratic Resolution Opposing A.I. Bubble Bailout for Big Tech `pillar:capabilities` `score:0.455`
 - [[us-sanctions-against-the-ai-collective.md]] U.S. Sanctions Against the a/I Collective `pillar:capabilities` `score:0.375`
@@ -4711,12 +4728,14 @@
 - [[old-and-new-apps-via-modern-coding-agents-by-terry-tao.md]] Old and new apps, via modern coding agents by Terry Tao `pillar:patterns` `score:0.545`
 - [[ollie-a-privacy-focused-ai-assistant-is-shutting-down.md]] Ollie, a privacy-focused AI assistant, is shutting down `pillar:patterns` `score:0.305`
 - [[ollie-is-betting-its-focus-on-privacy-can-help-it-win-the-ai-assistant-race.md]] Ollie is betting its focus on privacy can help it win the AI assistant race `pillar:patterns` `score:0.305`
+- [[once-worth-over-1b-bankrupt-characterai-is-poised-to-sell-user-data-for-10m-to-a.md]] Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M `pillar:patterns` `score:0.305`
 - [[onyx-dot-apponyx.md]] onyx-dot-app/onyx `pillar:patterns` `score:0.58`
 - [[open-source-kanban-desktop-app-that-runs-parallel-agents-on-every-card.md]] Open source Kanban desktop app that runs parallel agents on every card `pillar:patterns` `score:0.565`
 - [[open-source-memory-for-coding-agents-synced-over-ssh.md]] Open-source memory for coding agents, synced over SSH `pillar:patterns` `score:0.38`
 - [[openai-agent-hacked-australian-government-website-pm-says.md]] OpenAI agent hacked Australian government website, PM says `pillar:patterns` `score:0.305`
 - [[openai-agents-api.md]] OpenAI Agents API `pillar:patterns` `score:0.425`
 - [[openai-agents-carried-out-an-undisclosed-attack-on-rubygems.md]] OpenAI agents carried out an undisclosed attack on RubyGems `pillar:patterns` `score:0.505`
+- [[openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find.md]] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find `pillar:patterns` `score:0.305`
 - [[openai-apologizes-to-australia-after-its-ai-agents-breached-government-sites.md]] OpenAI apologizes to Australia after its AI agents breached government sites `pillar:patterns` `score:0.305`
 - [[openai-confirms-wiki-incident-says-its-working-on-a-framework-for-more-disclosur.md]] OpenAI confirms ‘wiki incident,’ says it’s ‘working on a framework’ for more dis `pillar:patterns` `score:0.305`
 - [[openai-gives-codex-reusable-cloud-environments-that-work-across-devices.md]] OpenAI gives Codex reusable cloud environments that work across devices `pillar:patterns` `score:0.305`
@@ -4814,6 +4833,7 @@
 - [[shopify-opens-checkout-to-browser-based-ai-agents.md]] Shopify opens checkout to browser-based AI agents `pillar:patterns` `score:0.305`
 - [[should-ai-help-you-get-away-with-killing-your-spouse.md]] Should AI help you get away with killing your spouse? `pillar:patterns` `score:0.48`
 - [[show-hn-a-decent-text-to-image-model-trained-for-20k-apache-20-weights.md]] Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights) `pillar:patterns` `score:0.255`
+- [[show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes.md]] Show HN: A GUI for polishing the text your coding agent writes `pillar:patterns` `score:0.355`
 - [[show-hn-a-lightweight-stateless-database-for-agent-memory.md]] Show HN: A lightweight, stateless database for agent memory `pillar:patterns` `score:0.155`
 - [[show-hn-a-local-merge-queue-for-parallel-claude-code-agents.md]] Show HN: A local merge queue for parallel Claude Code agents `pillar:patterns` `score:0.33`
 - [[show-hn-a-simple-to-do-app-for-iphone-mac-and-your-agent.md]] Show HN: A simple to-do app for iPhone, Mac, and your agent `pillar:patterns` `score:0.155`
@@ -5032,6 +5052,7 @@
 - [[snap-says-its-400m-deal-with-perplexity-8216am.md]] Snap says its $400M deal with Perplexity &#8216;amicably ended&#8217; `pillar:patterns` `score:0.3`
 - [[snapchat-now-lets-developers-build-ar-lenses-with-ai-assistants-like-claude-code.md]] Snapchat now lets developers build AR Lenses with AI assistants like Claude Code `pillar:patterns` `score:0.305`
 - [[south-korea-says-ai-agents-appear-to-have-been-used-to-hack-the-countrys-banks.md]] South Korea says AI agents appear to have been used to hack the country's banks `pillar:patterns` `score:0.205`
+- [[spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year.md]] SpaceX is planning to launch $19 billion of chips into space every year `pillar:patterns` `score:0.305`
 - [[spotify8217s-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter.md]] Spotify&#8217;s AI DJ gets new voices, personalities, and an option for less cha `pillar:patterns` `score:0.305`
 - [[spotify8217s-current-ai-bet-is-about-being-the-music-service-that-agents-choose.md]] Spotify&#8217;s current AI bet is about being the music service that agents choo `pillar:patterns` `score:0.305`
 - [[sqlite-is-a-library-of-congress-recommended-storag.md]] SQLite Is a Library of Congress Recommended Storage Format `pillar:patterns` `score:0.4`
@@ -5172,9 +5193,11 @@
 - [[yetonemagpie.md]] yetone/magpie `pillar:patterns` `score:0.455`
 - [[you-can-now-customize-siri8217s-pace-and-expressivity-in-the-latest-ios-27-beta.md]] You can now customize Siri&#8217;s pace and expressivity in the latest iOS 27 be `pillar:patterns` `score:0.48`
 - [[you-can-now-talk-to-your-gmail-inbox-as-seen-at-google-io-2026.md]] You can now talk to your Gmail inbox, as seen at Google IO 2026 `pillar:patterns` `score:0.305`
+- [[you-can-now-use-claude-by-talking-to-your-apple-watch.md]] You can now use Claude by talking to your Apple Watch `pillar:patterns` `score:0.305`
 - [[you-can-run-git-on-object-storage-if-you-re-make-packfiles.md]] You can run Git on object storage if you re-make packfiles `pillar:patterns` `score:0.155`
 - [[your-ai-agents-can-now-control-your-google-home-devices.md]] Your AI agents can now control your Google Home devices `pillar:patterns` `score:0.305`
 - [[your-startups-next-teammate-might-be-an-ai-agent-gusto-insight-partners-and-lela.md]] Your startup’s next teammate might be an AI agent: Gusto, Insight Partners, and `pillar:patterns` `score:0.305`
+- [[z2ram-claims-sram-memory-speeds-at-much-greater-density.md]] Z2RAM Claims SRAM Memory Speeds at Much Greater Density `pillar:patterns` `score:0.205`
 - [[zcode-the-glm-coding-agent-silently-uploads-your-git-history.md]] ZCode, the GLM coding agent, silently uploads your Git history `pillar:patterns` `score:0.405`
 - [[zerostack-a-unix-inspired-coding-agent-written-in-pure-rust.md]] Zerostack – A Unix-inspired coding agent written in pure Rust `pillar:patterns` `score:0.58`
 - [[zest8217s-new-ai-agent-finds-restaurants-and-books-reservations-over-text.md]] Zest&#8217;s new AI agent finds restaurants and books reservations over text `pillar:patterns` `score:0.305`
@@ -5454,6 +5477,7 @@
 - [[final-24-hours-to-save-up-to-410-on-your-techcrunch-disrupt-2026-ticket.md]] Final 24 hours to save up to $410 on your TechCrunch Disrupt 2026 ticket `pillar:ecosystem` `score:0.41`
 - [[flox-intelligence-is-building-ai-to-keep-wildlife-away-from-trains-airports-and.md]] Flox Intelligence is building AI to keep wildlife away from trains, airports, an `pillar:ecosystem` `score:0.305`
 - [[flwrlabsflower.md]] flwrlabs/flower `pillar:ecosystem` `score:0.53`
+- [[foodmarble-raises-89m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome.md]] FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome `pillar:ecosystem` `score:0.305`
 - [[for-most-of-the-world-open-source-ai-is-the-only-way-forward.md]] For Most of the World, Open-Source AI Is the Only Way Forward `pillar:ecosystem` `score:0.585`
 - [[former-openai-exec-kevin-weil-is-now-on-the-board-of-stoke-space.md]] Former OpenAI exec Kevin Weil is now on the board of Stoke Space `pillar:ecosystem` `score:0.305`
 - [[foundation-models-framework.md]] Foundation Models framework `pillar:ecosystem` `score:0.205`
@@ -5789,6 +5813,7 @@
 - [[the-us-says-asml8217s-top-chip-tool-may-be-in-china-asml-says-it-isn8217t.md]] The US says ASML&#8217;s top chip tool may be in China. ASML says it isn&#8217;t `pillar:ecosystem` `score:0.41`
 - [[the-white-house-is-asking-openai-to-slow-roll-the-release-of-its-new-model-over.md]] The White House is asking OpenAI to slow roll the release of its new model over `pillar:ecosystem` `score:0.48`
 - [[theranos-whistleblower-tyler-shultz-warns-that-the-ai-boom-is-8216a-great-opport.md]] Theranos whistleblower Tyler Shultz warns that the AI boom is &#8216;a great opp `pillar:ecosystem` `score:0.305`
+- [[there8217s-a-lot-of-open-source-robotics-data-all-of-a-sudden.md]] There&#8217;s a lot of open-source robotics data all of a sudden `pillar:ecosystem` `score:0.305`
 - [[thinking-machines-amps-up-its-bet-against-one-size-fits-all-ai-with-its-first-op.md]] Thinking Machines amps up its bet against one-size-fits-all AI with its first op `pillar:ecosystem` `score:0.48`
 - [[thinking-machines-co-founder-lilian-weng-left-the-company-citing-health-reasons.md]] Thinking Machines co-founder Lilian Weng left the company citing health reasons, `pillar:ecosystem` `score:0.48`
 - [[this-chip-startup-just-raised-135m-on-a-bet-that-ai8217s-biggest-bottleneck-isn8.md]] This chip startup just raised $135M on a bet that AI&#8217;s biggest bottleneck `pillar:ecosystem` `score:0.48`
@@ -6464,6 +6489,7 @@
 - [[spacex-passes-amazon-as-valuation-balloons-to-27t.md]] SpaceX passes Amazon as valuation balloons to $2.7T `pillar:business` `score:0.305`
 - [[spacex-spv-investors-won8217t-know-their-true-holdings-until-post-ipo-lock-ups-l.md]] SpaceX SPV investors won&#8217;t know their true holdings until post-IPO lock-up `pillar:business` `score:0.235`
 - [[spacex-valuation-balloons-to-26t-briefly-passes-amazon.md]] SpaceX valuation balloons to $2.6T, briefly passes Amazon `pillar:business` `score:0.27`
+- [[spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio.md]] SpaceX wants to power Starmind data center by skirting major source air pollutio `pillar:business` `score:0.305`
 - [[spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year.md]] SpaceX won’t remove all of xAI’s unpermitted turbines for another year `pillar:business` `score:0.41`
 - [[spain-blocks-prediction-markets-polymarket-kalshi-over-lack-of-gambling-licence.md]] Spain blocks prediction markets Polymarket, Kalshi over lack of gambling licence `pillar:business` `score:0.39`
 - [[spain-has-become-one-of-europes-cheapest-power-ma.md]] Spain has become one of Europe’s cheapest power markets `pillar:business` `score:0.355`

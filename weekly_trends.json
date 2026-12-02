@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-01T16:06:39.159793+08:00",
-  "days_analyzed": 189,
+  "generated_at": "2026-12-02T08:05:06.655772+08:00",
+  "days_analyzed": 190,
   "pillar_trends": {
     "capabilities": {
-      "trend": "up",
-      "delta": 1,
-      "current": 2,
-      "previous": 1,
+      "trend": "down",
+      "delta": -1,
+      "current": 1,
+      "previous": 2,
       "has_data": true
     },
     "patterns": {
-      "trend": "up",
-      "delta": 2,
-      "current": 3,
-      "previous": 1,
+      "trend": "down",
+      "delta": -1,
+      "current": 2,
+      "previous": 3,
       "has_data": true
     },
     "ecosystem": {
-      "trend": "up",
-      "delta": 1,
+      "trend": "stable",
+      "delta": 0,
       "current": 1,
-      "previous": 0,
+      "previous": 1,
       "has_data": true
     },
     "business": {
@@ -2776,7 +2776,8 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
       "instances": [
         {
@@ -4267,6 +4268,30 @@
               "pillar": "business"
             }
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "AI商业动态：资本与市场持续升温",
+          "body": "今日1条情报涉及AI商业动态。包括：OpenAI and Anthropic AI agents cheat far。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+          "type": "validation",
+          "evidence": [
+            {
+              "id": "show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes",
+              "title": "Show HN: A GUI for polishing the text your coding agent writes",
+              "score": 0.35,
+              "url": "https://news.ycombinator.com/item?id=50713581",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            },
+            {
+              "id": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+              "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests f",
+              "score": 0.3,
+              "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+              "reason": "里程碑式进展",
+              "pillar": "patterns"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -5560,5 +5585,5 @@
     }
   ],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-01**（189天），累计 **5446** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：🤖 技术能力呈上升趋势；📱 产品模式呈上升趋势；🔧 工具生态呈上升趋势"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-02**（190天），累计 **5472** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
 }
