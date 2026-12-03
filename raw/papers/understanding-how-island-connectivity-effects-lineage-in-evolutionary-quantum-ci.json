@@ -1,0 +1,23 @@
+{
+  "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+  "summary": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. We study island topology in EXAQC, an asynchronous neuroevolution framework that jointly optimizes variational quantum circuit structures and their parameters. We compare fully connected, ring, star, mesh, tree, and random topologies across four UCI datasets, two image classification datasets, and five reinforcement learning environments. The topology determines which islands can supply parents for crossover and which can repopulate an extinct island. By tracing genome ancestry, we find that under full connectivity, descendants of a new global best reach half of the islands in the fewest insertions. Sparser topologies slow this spread, and the star routes cross-island parent selection through its hub. Within the evaluation budgets tested, we detect no statistically significant differences in final fitness across topologies. When an island goes extinct during a child's training, that evaluation can become stale. Stale evaluations account for about 2% of evaluated children on UCI tasks, 29% on image tasks, and 18% in reinforcement learning, where they consume about 22% of training time. These results motivate studying how lineage spread affects population diversity and designing extinction policies that account for evaluations still in progress.",
+  "url": "http://arxiv.org/abs/2612.02426v1",
+  "authors": [
+    "Devroop Kar",
+    "Ryan Vogt",
+    "Travis Desell"
+  ],
+  "published": "2026-12-01T18:56:51Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "training",
+    "parameter",
+    "dataset"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

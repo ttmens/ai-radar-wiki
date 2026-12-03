@@ -1,20 +1,20 @@
 {
   "daily_summary": {
-    "date": "2026-12-02",
-    "headline": "今日 AI 情报 · 2026-12-02",
-    "overview": "AI商业动态：资本与市场持续升温",
+    "date": "2026-12-03",
+    "headline": "今日 AI 情报 · 2026-12-03",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：融资/投资, AI Agent, 模型能力。",
         "evidence": [
           {
-            "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
-            "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-            "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50718402",
-            "reason": "高价值信号"
+            "id": "wasd-writing-agents-steer-dreams",
+            "title": "WASD: Writing Agents Steer Dreams",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.02446v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
@@ -25,18 +25,39 @@
         "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资, AI Agent。",
         "evidence": [
           {
-            "id": "show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes",
-            "title": "Show HN: A GUI for polishing the text your coding agent writes",
-            "score": 0.35,
-            "url": "https://news.ycombinator.com/item?id=50713581",
+            "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
+            "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-            "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests f",
+            "id": "truss-a-programming-language-optimized-for-agent-written-software",
+            "title": "Truss: A programming language optimized for agent-written software",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-            "reason": "里程碑式进展"
+            "url": "https://news.ycombinator.com/item?id=50733838",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "freehand-the-bitter-lesson-comes-to-agent-harnesses",
+            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.02442v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+            "title": "Finding faster quantum algorithms with agents and formal verification",
+            "score": 0.2,
+            "url": "https://news.ycombinator.com/item?id=50731215",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "show-hn-pump-up-build-agentic-workflows-to-grow-your-startup",
+            "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+            "score": 0.15,
+            "url": "https://pumpup.com",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
@@ -47,25 +68,10 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "foodmarble-raises-89m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
-            "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut m",
+            "id": "bernie-sanders-declares-ai-a-8216national-emergency8217-and-calls-upon-congress",
+            "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and call",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "💰 商业趋势",
-        "pillar_key": "business",
-        "insight": "今日💰 商业趋势方向有新的动态。",
-        "evidence": [
-          {
-            "id": "spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio",
-            "title": "SpaceX wants to power Starmind data center by skirting major source ai",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+            "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -74,122 +80,168 @@
     ],
     "narratives": [
       {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Sequoia, Index, and Bessemer back Ora&#8, Knowing Where Is Not Enough: Evaluating , Show HN: Pump Up – Build agentic workflo。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
         "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日1条情报涉及AI商业动态。包括：OpenAI and Anthropic AI agents cheat far。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "body": "今日2条情报涉及AI商业动态。包括：Sequoia, Index, and Bessemer back Ora&#8, Knowing Where Is Not Enough: Evaluating 。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
         "type": "validation",
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 17 | 📱 产品模式: 6 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
-    "total_items": 26,
-    "high_value_count": 21,
+    "stats": "🤖 技术能力: 23 | 📱 产品模式: 9 | 🔧 工具生态: 4",
+    "total_items": 36,
+    "high_value_count": 31,
     "all_today_ids": [
       {
-        "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
-        "label": "Amazon Ergo: A fast, cost-effective open-weights model"
+        "id": "anthropic-and-openai-should-release-their-secret-internal-models",
+        "label": "Anthropic and OpenAI should release their secret internal models"
       },
       {
-        "id": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
-        "label": "Anthropic suspended us in the busiest week of the year"
+        "id": "post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-and-so-forth",
+        "label": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
       },
       {
-        "id": "michael-caine-has-died",
-        "label": "Michael Caine has died"
+        "id": "librechat-ailibrechat",
+        "label": "LibreChat-AI/LibreChat"
       },
       {
-        "id": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses",
-        "label": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+        "id": "bc-home-suspected-of-hosting-north-korean-laptop-farm-raided-by-rcmp",
+        "label": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP"
       },
       {
-        "id": "backblaze-sending-the-names-of-files-on-b2-to-an-ad-tracker-again",
-        "label": "Backblaze sending the names of files on B2 to an ad tracker again"
+        "id": "gamemaker-adopts-godots-ai-policy-hoping-to-establish-consistency",
+        "label": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
       },
       {
-        "id": "cause-of-faa-systems-failure-that-grounded-flights-identified-l3harris-says",
-        "label": "Cause of FAA systems failure that grounded flights identified, L3Harris says"
+        "id": "fortnite-is-now-available-on-linux-through-proton",
+        "label": "Fortnite is now available on Linux through Proton"
       },
       {
-        "id": "show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes",
-        "label": "Show HN: A GUI for polishing the text your coding agent writes"
+        "id": "ai-adoption-is-an-org-design-problem",
+        "label": "AI adoption is an org design problem"
       },
       {
-        "id": "big-fat-lady-hawk-who-ate-too-many-chickens-to-fly-soars-free-once-again",
-        "label": "'Big fat lady' hawk who ate too many chickens to fly soars free once again"
+        "id": "perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+        "label": "Perplexity caught an autonomous AI hacker trying to steal tokens"
       },
       {
-        "id": "foodmarble-raises-89m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
-        "label": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome"
+        "id": "gemini-4-live-and-gemini-4-live-translate",
+        "label": "Gemini 4 Live and Gemini 4 Live Translate"
       },
       {
-        "id": "you-can-now-use-claude-by-talking-to-your-apple-watch",
-        "label": "You can now use Claude by talking to your Apple Watch"
+        "id": "ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+        "label": "AI software factories still need human help, says Sonar CEO Tariq Shaukat"
       },
       {
-        "id": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-        "label": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find"
+        "id": "instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+        "label": "Instagram cracks down on undisclosed realistic AI-generated content"
       },
       {
-        "id": "spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio",
-        "label": "SpaceX wants to power Starmind data center by skirting major source air pollutio"
+        "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
+        "label": "OpenAI rolls out Dots agent to ChatGPT Plus"
       },
       {
-        "id": "spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-        "label": "SpaceX is planning to launch $19 billion of chips into space every year"
+        "id": "truss-a-programming-language-optimized-for-agent-written-software",
+        "label": "Truss: A programming language optimized for agent-written software"
       },
       {
-        "id": "google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
-        "label": "Google expands its tools for publishers as search traffic dries up"
+        "id": "ambani8217s-jio-takes-aim-at-the-us-enterprise-ai-market-in-480m-venture-with-ac",
+        "label": "Ambani&#8217;s Jio takes aim at the US enterprise AI market in $480M venture wit"
       },
       {
-        "id": "amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-8216exhau",
-        "label": "Amazon releases its first open-weight model, Ergo, to protect enterprise &#8216;"
+        "id": "bernie-sanders-declares-ai-a-8216national-emergency8217-and-calls-upon-congress",
+        "label": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Con"
       },
       {
-        "id": "huang-defends-china-chip-strategy-denies-national-security-violations",
-        "label": "Huang defends China chip strategy, denies national security violations"
+        "id": "motional-goes-driverless-in-las-vegas",
+        "label": "Motional goes driverless in Las Vegas"
       },
       {
-        "id": "india-leads-soket8217s-27m-round-after-vcs-balked-at-its-ai-model-ambitions",
-        "label": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions"
+        "id": "sequoia-index-and-bessemer-back-ora8217s-75m-bet-to-make-the-web-ready-for-ai-ag",
+        "label": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for"
       },
       {
-        "id": "us-judge-admonishes-lawyer-who-8216almost-entirely-depended8217-on-real-time-ai",
-        "label": "US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-ti"
+        "id": "aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+        "label": "AWS is making Anthropic Claude available on-premises for the first time"
       },
       {
-        "id": "meta8217s-muse-charm-is-officially-on-sale",
-        "label": "Meta&#8217;s Muse Charm is officially on sale"
+        "id": "nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+        "label": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
       },
       {
-        "id": "once-worth-over-1b-bankrupt-characterai-is-poised-to-sell-user-data-for-10m-to-a",
-        "label": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M"
+        "id": "video-models-as-generative-renderers-foundations-interfaces-systems-and-beyond",
+        "label": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyo"
       },
       {
-        "id": "there8217s-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-        "label": "There&#8217;s a lot of open-source robotics data all of a sudden"
+        "id": "evalopt-evolving-evaluators-for-open-ended-tasks-with-human-feedback",
+        "label": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback"
       },
       {
-        "id": "show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative",
-        "label": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative"
+        "id": "green-ci-swallowed-errors-llm-agents-clear-warnings-but-keep-the-bug",
+        "label": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug"
       },
       {
-        "id": "tcpip-over-the-air-with-linht",
-        "label": "TCP/IP over the air with LinHT"
+        "id": "wasd-writing-agents-steer-dreams",
+        "label": "WASD: Writing Agents Steer Dreams"
       },
       {
-        "id": "caveling-2-mini-post-trainedfine-tuned-inkling-2-mini",
-        "label": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
+        "id": "knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search",
+        "label": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Searc"
       },
       {
-        "id": "z2ram-claims-sram-memory-speeds-at-much-greater-density",
-        "label": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density"
+        "id": "freehand-the-bitter-lesson-comes-to-agent-harnesses",
+        "label": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
       },
       {
-        "id": "neural-amp-modeler-nam-architecture-2-a2",
-        "label": "Neural Amp Modeler (Nam) Architecture 2 (A2)"
+        "id": "spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agent",
+        "label": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Age"
+      },
+      {
+        "id": "sequence-level-score-centering-stabilizes-off-policy-llm-reinforcement-learning",
+        "label": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning"
+      },
+      {
+        "id": "characterizing-latent-reasoning-dynamics-in-llms",
+        "label": "Characterizing Latent Reasoning Dynamics in LLMs"
+      },
+      {
+        "id": "evaluating-open-ended-decision-making-with-llm-as-environment",
+        "label": "Evaluating Open-Ended Decision-Making with LLM-as-Environment"
+      },
+      {
+        "id": "understanding-how-island-connectivity-effects-lineage-in-evolutionary-quantum-ci",
+        "label": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Ci"
+      },
+      {
+        "id": "when-budget-forcing-fails-forced-wait-extensions-add-little-beyond-the-token-cap",
+        "label": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token"
+      },
+      {
+        "id": "kagi-us-east4-outage",
+        "label": "Kagi Us-East4 Outage"
+      },
+      {
+        "id": "finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+        "label": "Finding faster quantum algorithms with agents and formal verification"
+      },
+      {
+        "id": "show-hn-warpspec-tla-model-checking-on-a-gpu-4600-faster-than-tlc",
+        "label": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC"
+      },
+      {
+        "id": "subqsavant-4m-context-window-llm",
+        "label": "SubQSavant: 4M Context Window LLM"
+      },
+      {
+        "id": "show-hn-pump-up-build-agentic-workflows-to-grow-your-startup",
+        "label": "Show HN: Pump Up – Build agentic workflows to grow your startup"
       }
     ],
-    "date_bj": "2026-12-02 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-02 08:04:34"
+    "date_bj": "2026-12-03 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-03 08:04:35"
   }
 }

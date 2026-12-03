@@ -80,9 +80,9 @@
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 17 | 📱 产品模式: 6 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
-    "total_items": 26,
-    "high_value_count": 21,
+    "stats": "🤖 技术能力: 23 | 📱 产品模式: 6 | 🔧 工具生态: 3 | 💰 商业趋势: 1",
+    "total_items": 33,
+    "high_value_count": 24,
     "all_today_ids": [
       {
         "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
@@ -91,6 +91,14 @@
       {
         "id": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
         "label": "Anthropic suspended us in the busiest week of the year"
+      },
+      {
+        "id": "code-driven-ai-illustrations-are-more-useful-than-images-from-image-models",
+        "label": "Code-driven AI illustrations are more useful than images from image models"
+      },
+      {
+        "id": "squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues",
+        "label": "Squashfs: Fix a lot of AI issues and AI style issues"
       },
       {
         "id": "michael-caine-has-died",
@@ -111,6 +119,10 @@
       {
         "id": "show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes",
         "label": "Show HN: A GUI for polishing the text your coding agent writes"
+      },
+      {
+        "id": "michael-levins-platonic-space-hypothesis-aims-to-explain-emergent-behavior",
+        "label": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior"
       },
       {
         "id": "big-fat-lady-hawk-who-ate-too-many-chickens-to-fly-soars-free-once-again",
@@ -169,6 +181,14 @@
         "label": "There&#8217;s a lot of open-source robotics data all of a sudden"
       },
       {
+        "id": "can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
+        "label": "Can we stop with the vulnerability fear, uncertainty and doubt, please"
+      },
+      {
+        "id": "so-you-just-bought-a-450m-leonardo-da-vinci-painting-now-what-2017",
+        "label": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)"
+      },
+      {
         "id": "show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative",
         "label": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative"
       },
@@ -181,8 +201,16 @@
         "label": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)"
       },
       {
+        "id": "cellgemma-model-built-to-help-accelerate-discovery-of-new-cancer-therapies",
+        "label": "CellGemma – Model built to help accelerate discovery of new cancer therapies"
+      },
+      {
         "id": "z2ram-claims-sram-memory-speeds-at-much-greater-density",
         "label": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density"
+      },
+      {
+        "id": "repository-is-maintained-by-the-new-official-heretic-community",
+        "label": "Repository Is Maintained by the New Official Heretic Community"
       },
       {
         "id": "neural-amp-modeler-nam-architecture-2-a2",
@@ -190,6 +218,6 @@
       }
     ],
     "date_bj": "2026-12-02 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-02 08:04:34"
+    "generated_at_bj": "2026-12-02 18:01:42"
   }
 }

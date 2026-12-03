@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T08:05:06.655772+08:00",
-  "days_analyzed": 190,
+  "generated_at": "2026-12-03T08:05:10.346868+08:00",
+  "days_analyzed": 191,
   "pillar_trends": {
     "capabilities": {
-      "trend": "down",
-      "delta": -1,
+      "trend": "stable",
+      "delta": 0,
       "current": 1,
-      "previous": 2,
+      "previous": 1,
       "has_data": true
     },
     "patterns": {
-      "trend": "down",
-      "delta": -1,
-      "current": 2,
-      "previous": 3,
+      "trend": "up",
+      "delta": 3,
+      "current": 5,
+      "previous": 2,
       "has_data": true
     },
     "ecosystem": {
@@ -24,11 +24,11 @@
       "has_data": true
     },
     "business": {
-      "trend": "stable",
-      "delta": 0,
-      "current": 1,
+      "trend": "down",
+      "delta": -1,
+      "current": 0,
       "previous": 1,
-      "has_data": true
+      "has_data": false
     }
   },
   "narrative_chains": [
@@ -125,7 +125,8 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-29",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-03"
       ],
       "instances": [
         {
@@ -2687,6 +2688,22 @@
               "pillar": "capabilities"
             }
           ]
+        },
+        {
+          "date": "2026-12-03",
+          "title": "AI Agent 工具链与协作流程快速成熟",
+          "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Sequoia, Index, and Bessemer back Ora&#8, Knowing Where Is Not Enough: Evaluating , Show HN: Pump Up – Build agentic workflo。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+          "type": "paradigm_shift",
+          "evidence": [
+            {
+              "id": "wasd-writing-agents-steer-dreams",
+              "title": "WASD: Writing Agents Steer Dreams",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.02446v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -2777,7 +2794,8 @@
         "2026-11-27",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "instances": [
         {
@@ -4292,6 +4310,54 @@
               "pillar": "patterns"
             }
           ]
+        },
+        {
+          "date": "2026-12-03",
+          "title": "AI商业动态：资本与市场持续升温",
+          "body": "今日2条情报涉及AI商业动态。包括：Sequoia, Index, and Bessemer back Ora&#8, Knowing Where Is Not Enough: Evaluating 。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+          "type": "validation",
+          "evidence": [
+            {
+              "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
+              "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+              "score": 0.3,
+              "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            },
+            {
+              "id": "truss-a-programming-language-optimized-for-agent-written-software",
+              "title": "Truss: A programming language optimized for agent-written software",
+              "score": 0.3,
+              "url": "https://news.ycombinator.com/item?id=50733838",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            },
+            {
+              "id": "freehand-the-bitter-lesson-comes-to-agent-harnesses",
+              "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.02442v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            },
+            {
+              "id": "finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+              "title": "Finding faster quantum algorithms with agents and formal verification",
+              "score": 0.2,
+              "url": "https://news.ycombinator.com/item?id=50731215",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            },
+            {
+              "id": "show-hn-pump-up-build-agentic-workflows-to-grow-your-startup",
+              "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+              "score": 0.15,
+              "url": "https://pumpup.com",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -5585,5 +5651,5 @@
     }
   ],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-02**（190天），累计 **5472** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-03**（191天），累计 **5515** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：📱 产品模式呈上升趋势"
 }
