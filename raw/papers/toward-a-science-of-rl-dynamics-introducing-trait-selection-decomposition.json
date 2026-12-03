@@ -1,0 +1,25 @@
+{
+  "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+  "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial to develop principled interventions that address the root cause. We introduce Trait Selection Decomposition (TSD), a formal framework that describes these training pressures quantitatively. Quantitative measurements offer common ground for comparing and testing the qualitative arguments that currently dominate the discussion on how trait rates change. We empirically verify TSD across RL pipelines and models up to $\\sim$50B parameters, finding it successfully describes measured changes in trait rates. Based on TSD, we predict that increasing RL diversity at fixed compute strengthens the training pressure toward strategies that transfer well across environments, such as reward-seeking, even though the reinforcement within each environment stays the same. TSD holds the potential to serve as a foundation for a principled understanding of RL dynamics that predicts how trait rates change during RL training. However, much work remains to be done: beyond the RL diversity scaling trend, TSD has not resulted in non-trivial discoveries or insights into how RL shapes trait rates. To make ambitious progress on RL dynamics, we invite researchers from a wide range of backgrounds to contribute, both by developing TSD and by exploring other approaches.",
+  "url": "http://arxiv.org/abs/2612.04323v1",
+  "authors": [
+    "Teun van der Weij",
+    "Paul M. Schindler",
+    "Joschka Braun",
+    "Gabriel Wu",
+    "Richard Qi"
+  ],
+  "published": "2026-12-02T18:48:01Z",
+  "tag": "Paper",
+  "pillar": "ecosystem",
+  "pillar_keywords": [
+    "framework",
+    "pipeline",
+    "testing"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

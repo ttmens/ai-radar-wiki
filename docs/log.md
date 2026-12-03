@@ -6985,3 +6985,30 @@
 - create: motional-goes-driverless-in-las-vegas.md
 - create: sequoia-index-and-bessemer-back-ora8217s-75m-bet-to-make-the-web-ready-for-ai-ag.md
 - create: show-hn-pump-up-build-agentic-workflows-to-grow-your-startup.md
+
+## [2026-12-04 00:05] sync v3 | 25 new | pillars: {'ecosystem': 3, 'capabilities': 19, 'patterns': 3}
+- create: egoco-from-egocentric-perception-to-object-centric-collaborative-carrying.md
+- create: grounded-policy-learning-for-computer-use-agents.md
+- create: flip-fast-and-accurate-global-lipschitz-estimation-for-large-feedforward-network.md
+- create: double-conditioning-architecture-a-hybrid-neural-approach-for-refining-multi-hor.md
+- create: spatialdarwin-harness-evolution-for-spatial-reasoning.md
+- create: inferring-cognitive-profiles-with-cognition-conditioned-deep-inverse-planning.md
+- create: aftermath-predicting-3d-world-motion-from-human-and-robot-actions.md
+- create: actor-critic-neural-control-barrier-functions-for-metric-temporal-logic-tasks.md
+- create: rebalance-to-retrieve-closed-loop-semantic-supplementation-for-image-text-matchi.md
+- create: toward-a-science-of-rl-dynamics-introducing-trait-selection-decomposition.md
+- create: what-the-judge-sees-decides-what-it-measures-checking-training-labels-with-llm-j.md
+- create: unwrite-deleting-records-from-linear-attention-memory-without-replay.md
+- create: bayers-feed-a-bee-campaign-was-used-to-fight-bee-protections.md
+- create: anatomy-of-an-ai-kill-chain.md
+- create: html-esoterica-en-gb-vs-en_gb.md
+- create: agent-harnesses-need-their-ebpf.md
+- create: optimizing-decision-models-by-asking-side-questions.md
+- create: magical-tales-have-a-longer-history-than-previously-suspected-research-2016.md
+- create: the-bitter-lesson-ate-your-ai-factory.md
+- create: warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties.md
+- create: dew8217s-new-web-browser-is-an-arc-alternative-with-ai-agents.md
+- create: amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress.md
+- create: openai-reverses-cursor-cutoff-after-new-deal-with-spacex.md
+- create: show-hn-nixorium-nixos-fleet-management-in-daily-use-in-my-schools-labs.md
+- create: show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts.md

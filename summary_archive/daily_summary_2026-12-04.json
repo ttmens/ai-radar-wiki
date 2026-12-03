@@ -1,0 +1,169 @@
+{
+  "daily_summary": {
+    "date": "2026-12-04",
+    "headline": "今日 AI 情报 · 2026-12-04",
+    "overview": "今日共采集 25 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "anatomy-of-an-ai-kill-chain",
+            "title": "Anatomy of an AI Kill Chain",
+            "score": 0.46,
+            "url": "https://news.ycombinator.com/item?id=50742477",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "agent-harnesses-need-their-ebpf",
+            "title": "Agent harnesses need their eBPF",
+            "score": 0.41,
+            "url": "https://news.ycombinator.com/item?id=50740535",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "dew8217s-new-web-browser-is-an-arc-alternative-with-ai-agents",
+            "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+            "reason": "里程碑式进展"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "egoco-from-egocentric-perception-to-object-centric-collaborative-carrying",
+            "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carr",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.04361v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 19 | 📱 产品模式: 3 | 🔧 工具生态: 3",
+    "total_items": 25,
+    "high_value_count": 21,
+    "all_today_ids": [
+      {
+        "id": "anatomy-of-an-ai-kill-chain",
+        "label": "Anatomy of an AI Kill Chain"
+      },
+      {
+        "id": "the-bitter-lesson-ate-your-ai-factory",
+        "label": "The bitter lesson ate your AI factory"
+      },
+      {
+        "id": "agent-harnesses-need-their-ebpf",
+        "label": "Agent harnesses need their eBPF"
+      },
+      {
+        "id": "bayers-feed-a-bee-campaign-was-used-to-fight-bee-protections",
+        "label": "Bayer's 'Feed a Bee' campaign was used to fight bee protections"
+      },
+      {
+        "id": "dew8217s-new-web-browser-is-an-arc-alternative-with-ai-agents",
+        "label": "Dew&#8217;s new web browser is an Arc alternative with AI agents"
+      },
+      {
+        "id": "amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+        "label": "Amid reorganization, Automattic buys an AI design tool for WordPress"
+      },
+      {
+        "id": "openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+        "label": "OpenAI reverses Cursor cutoff after new deal with SpaceX"
+      },
+      {
+        "id": "warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+        "label": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+      },
+      {
+        "id": "html-esoterica-en-gb-vs-en_gb",
+        "label": "HTML esoterica – en-GB vs. en_GB"
+      },
+      {
+        "id": "unwrite-deleting-records-from-linear-attention-memory-without-replay",
+        "label": "Unwrite: Deleting Records from Linear Attention Memory without Replay"
+      },
+      {
+        "id": "inferring-cognitive-profiles-with-cognition-conditioned-deep-inverse-planning",
+        "label": "Inferring cognitive profiles with cognition-conditioned deep inverse planning"
+      },
+      {
+        "id": "egoco-from-egocentric-perception-to-object-centric-collaborative-carrying",
+        "label": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying"
+      },
+      {
+        "id": "toward-a-science-of-rl-dynamics-introducing-trait-selection-decomposition",
+        "label": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition"
+      },
+      {
+        "id": "aftermath-predicting-3d-world-motion-from-human-and-robot-actions",
+        "label": "AfterMath: Predicting 3D World Motion from Human and Robot Actions"
+      },
+      {
+        "id": "actor-critic-neural-control-barrier-functions-for-metric-temporal-logic-tasks",
+        "label": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks"
+      },
+      {
+        "id": "what-the-judge-sees-decides-what-it-measures-checking-training-labels-with-llm-j",
+        "label": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM"
+      },
+      {
+        "id": "flip-fast-and-accurate-global-lipschitz-estimation-for-large-feedforward-network",
+        "label": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networ"
+      },
+      {
+        "id": "grounded-policy-learning-for-computer-use-agents",
+        "label": "Grounded Policy Learning for Computer Use Agents"
+      },
+      {
+        "id": "double-conditioning-architecture-a-hybrid-neural-approach-for-refining-multi-hor",
+        "label": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Ho"
+      },
+      {
+        "id": "spatialdarwin-harness-evolution-for-spatial-reasoning",
+        "label": "SpatialDarwin: Harness Evolution for Spatial Reasoning"
+      },
+      {
+        "id": "rebalance-to-retrieve-closed-loop-semantic-supplementation-for-image-text-matchi",
+        "label": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Match"
+      },
+      {
+        "id": "magical-tales-have-a-longer-history-than-previously-suspected-research-2016",
+        "label": "Magical tales have a longer history than previously suspected: research (2016)"
+      },
+      {
+        "id": "show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts",
+        "label": "Show HN: Self-hosted Docker image registry. One container, two simple accounts"
+      },
+      {
+        "id": "show-hn-nixorium-nixos-fleet-management-in-daily-use-in-my-schools-labs",
+        "label": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs"
+      },
+      {
+        "id": "optimizing-decision-models-by-asking-side-questions",
+        "label": "Optimizing Decision Models by Asking Side Questions"
+      }
+    ],
+    "date_bj": "2026-12-04 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-04 00:05:18"
+  }
+}

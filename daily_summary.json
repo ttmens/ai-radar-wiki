@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-03",
-    "headline": "今日 AI 情报 · 2026-12-03",
-    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "date": "2026-12-04",
+    "headline": "今日 AI 情报 · 2026-12-04",
+    "overview": "今日共采集 25 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：融资/投资, AI Agent, 模型能力。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "wasd-writing-agents-steer-dreams",
-            "title": "WASD: Writing Agents Steer Dreams",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.02446v1",
+            "id": "anatomy-of-an-ai-kill-chain",
+            "title": "Anatomy of an AI Kill Chain",
+            "score": 0.46,
+            "url": "https://news.ycombinator.com/item?id=50742477",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -22,42 +22,21 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资, AI Agent。",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
         "evidence": [
           {
-            "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
-            "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+            "id": "agent-harnesses-need-their-ebpf",
+            "title": "Agent harnesses need their eBPF",
+            "score": 0.41,
+            "url": "https://news.ycombinator.com/item?id=50740535",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "dew8217s-new-web-browser-is-an-arc-alternative-with-ai-agents",
+            "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "truss-a-programming-language-optimized-for-agent-written-software",
-            "title": "Truss: A programming language optimized for agent-written software",
-            "score": 0.3,
-            "url": "https://news.ycombinator.com/item?id=50733838",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "freehand-the-bitter-lesson-comes-to-agent-harnesses",
-            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.02442v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-            "title": "Finding faster quantum algorithms with agents and formal verification",
-            "score": 0.2,
-            "url": "https://news.ycombinator.com/item?id=50731215",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "show-hn-pump-up-build-agentic-workflows-to-grow-your-startup",
-            "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
-            "score": 0.15,
-            "url": "https://pumpup.com",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
@@ -68,180 +47,123 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "bernie-sanders-declares-ai-a-8216national-emergency8217-and-calls-upon-congress",
-            "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and call",
+            "id": "egoco-from-egocentric-perception-to-object-centric-collaborative-carrying",
+            "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carr",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+            "url": "http://arxiv.org/abs/2612.04361v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [
-      {
-        "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Sequoia, Index, and Bessemer back Ora&#8, Knowing Where Is Not Enough: Evaluating , Show HN: Pump Up – Build agentic workflo。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
-        "type": "paradigm_shift",
-        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
-      },
-      {
-        "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日2条情报涉及AI商业动态。包括：Sequoia, Index, and Bessemer back Ora&#8, Knowing Where Is Not Enough: Evaluating 。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
-        "type": "validation",
-        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
-      }
-    ],
-    "stats": "🤖 技术能力: 23 | 📱 产品模式: 9 | 🔧 工具生态: 4",
-    "total_items": 36,
-    "high_value_count": 31,
+    "narratives": [],
+    "stats": "🤖 技术能力: 19 | 📱 产品模式: 3 | 🔧 工具生态: 3",
+    "total_items": 25,
+    "high_value_count": 21,
     "all_today_ids": [
       {
-        "id": "anthropic-and-openai-should-release-their-secret-internal-models",
-        "label": "Anthropic and OpenAI should release their secret internal models"
+        "id": "anatomy-of-an-ai-kill-chain",
+        "label": "Anatomy of an AI Kill Chain"
       },
       {
-        "id": "post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-and-so-forth",
-        "label": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+        "id": "the-bitter-lesson-ate-your-ai-factory",
+        "label": "The bitter lesson ate your AI factory"
       },
       {
-        "id": "librechat-ailibrechat",
-        "label": "LibreChat-AI/LibreChat"
+        "id": "agent-harnesses-need-their-ebpf",
+        "label": "Agent harnesses need their eBPF"
       },
       {
-        "id": "bc-home-suspected-of-hosting-north-korean-laptop-farm-raided-by-rcmp",
-        "label": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP"
+        "id": "bayers-feed-a-bee-campaign-was-used-to-fight-bee-protections",
+        "label": "Bayer's 'Feed a Bee' campaign was used to fight bee protections"
       },
       {
-        "id": "gamemaker-adopts-godots-ai-policy-hoping-to-establish-consistency",
-        "label": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
+        "id": "dew8217s-new-web-browser-is-an-arc-alternative-with-ai-agents",
+        "label": "Dew&#8217;s new web browser is an Arc alternative with AI agents"
       },
       {
-        "id": "fortnite-is-now-available-on-linux-through-proton",
-        "label": "Fortnite is now available on Linux through Proton"
+        "id": "amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+        "label": "Amid reorganization, Automattic buys an AI design tool for WordPress"
       },
       {
-        "id": "ai-adoption-is-an-org-design-problem",
-        "label": "AI adoption is an org design problem"
+        "id": "openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+        "label": "OpenAI reverses Cursor cutoff after new deal with SpaceX"
       },
       {
-        "id": "perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-        "label": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+        "id": "warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+        "label": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
       },
       {
-        "id": "gemini-4-live-and-gemini-4-live-translate",
-        "label": "Gemini 4 Live and Gemini 4 Live Translate"
+        "id": "html-esoterica-en-gb-vs-en_gb",
+        "label": "HTML esoterica – en-GB vs. en_GB"
       },
       {
-        "id": "ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-        "label": "AI software factories still need human help, says Sonar CEO Tariq Shaukat"
+        "id": "unwrite-deleting-records-from-linear-attention-memory-without-replay",
+        "label": "Unwrite: Deleting Records from Linear Attention Memory without Replay"
       },
       {
-        "id": "instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-        "label": "Instagram cracks down on undisclosed realistic AI-generated content"
+        "id": "inferring-cognitive-profiles-with-cognition-conditioned-deep-inverse-planning",
+        "label": "Inferring cognitive profiles with cognition-conditioned deep inverse planning"
       },
       {
-        "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
-        "label": "OpenAI rolls out Dots agent to ChatGPT Plus"
+        "id": "egoco-from-egocentric-perception-to-object-centric-collaborative-carrying",
+        "label": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying"
       },
       {
-        "id": "truss-a-programming-language-optimized-for-agent-written-software",
-        "label": "Truss: A programming language optimized for agent-written software"
+        "id": "toward-a-science-of-rl-dynamics-introducing-trait-selection-decomposition",
+        "label": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition"
       },
       {
-        "id": "ambani8217s-jio-takes-aim-at-the-us-enterprise-ai-market-in-480m-venture-with-ac",
-        "label": "Ambani&#8217;s Jio takes aim at the US enterprise AI market in $480M venture wit"
+        "id": "aftermath-predicting-3d-world-motion-from-human-and-robot-actions",
+        "label": "AfterMath: Predicting 3D World Motion from Human and Robot Actions"
       },
       {
-        "id": "bernie-sanders-declares-ai-a-8216national-emergency8217-and-calls-upon-congress",
-        "label": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Con"
+        "id": "actor-critic-neural-control-barrier-functions-for-metric-temporal-logic-tasks",
+        "label": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks"
       },
       {
-        "id": "motional-goes-driverless-in-las-vegas",
-        "label": "Motional goes driverless in Las Vegas"
+        "id": "what-the-judge-sees-decides-what-it-measures-checking-training-labels-with-llm-j",
+        "label": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM"
       },
       {
-        "id": "sequoia-index-and-bessemer-back-ora8217s-75m-bet-to-make-the-web-ready-for-ai-ag",
-        "label": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for"
+        "id": "flip-fast-and-accurate-global-lipschitz-estimation-for-large-feedforward-network",
+        "label": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networ"
       },
       {
-        "id": "aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-        "label": "AWS is making Anthropic Claude available on-premises for the first time"
+        "id": "grounded-policy-learning-for-computer-use-agents",
+        "label": "Grounded Policy Learning for Computer Use Agents"
       },
       {
-        "id": "nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-        "label": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
+        "id": "double-conditioning-architecture-a-hybrid-neural-approach-for-refining-multi-hor",
+        "label": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Ho"
       },
       {
-        "id": "video-models-as-generative-renderers-foundations-interfaces-systems-and-beyond",
-        "label": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyo"
+        "id": "spatialdarwin-harness-evolution-for-spatial-reasoning",
+        "label": "SpatialDarwin: Harness Evolution for Spatial Reasoning"
       },
       {
-        "id": "evalopt-evolving-evaluators-for-open-ended-tasks-with-human-feedback",
-        "label": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback"
+        "id": "rebalance-to-retrieve-closed-loop-semantic-supplementation-for-image-text-matchi",
+        "label": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Match"
       },
       {
-        "id": "green-ci-swallowed-errors-llm-agents-clear-warnings-but-keep-the-bug",
-        "label": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug"
+        "id": "magical-tales-have-a-longer-history-than-previously-suspected-research-2016",
+        "label": "Magical tales have a longer history than previously suspected: research (2016)"
       },
       {
-        "id": "wasd-writing-agents-steer-dreams",
-        "label": "WASD: Writing Agents Steer Dreams"
+        "id": "show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts",
+        "label": "Show HN: Self-hosted Docker image registry. One container, two simple accounts"
       },
       {
-        "id": "knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search",
-        "label": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Searc"
+        "id": "show-hn-nixorium-nixos-fleet-management-in-daily-use-in-my-schools-labs",
+        "label": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs"
       },
       {
-        "id": "freehand-the-bitter-lesson-comes-to-agent-harnesses",
-        "label": "Freehand: The Bitter Lesson Comes to Agent Harnesses"
-      },
-      {
-        "id": "spatialpaw-delegating-spatial-reasoning-for-fast-lightweight-training-free-agent",
-        "label": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Age"
-      },
-      {
-        "id": "sequence-level-score-centering-stabilizes-off-policy-llm-reinforcement-learning",
-        "label": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning"
-      },
-      {
-        "id": "characterizing-latent-reasoning-dynamics-in-llms",
-        "label": "Characterizing Latent Reasoning Dynamics in LLMs"
-      },
-      {
-        "id": "evaluating-open-ended-decision-making-with-llm-as-environment",
-        "label": "Evaluating Open-Ended Decision-Making with LLM-as-Environment"
-      },
-      {
-        "id": "understanding-how-island-connectivity-effects-lineage-in-evolutionary-quantum-ci",
-        "label": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Ci"
-      },
-      {
-        "id": "when-budget-forcing-fails-forced-wait-extensions-add-little-beyond-the-token-cap",
-        "label": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token"
-      },
-      {
-        "id": "kagi-us-east4-outage",
-        "label": "Kagi Us-East4 Outage"
-      },
-      {
-        "id": "finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-        "label": "Finding faster quantum algorithms with agents and formal verification"
-      },
-      {
-        "id": "show-hn-warpspec-tla-model-checking-on-a-gpu-4600-faster-than-tlc",
-        "label": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC"
-      },
-      {
-        "id": "subqsavant-4m-context-window-llm",
-        "label": "SubQSavant: 4M Context Window LLM"
-      },
-      {
-        "id": "show-hn-pump-up-build-agentic-workflows-to-grow-your-startup",
-        "label": "Show HN: Pump Up – Build agentic workflows to grow your startup"
+        "id": "optimizing-decision-models-by-asking-side-questions",
+        "label": "Optimizing Decision Models by Asking Side Questions"
       }
     ],
-    "date_bj": "2026-12-03 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-03 08:04:35"
+    "date_bj": "2026-12-04 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-04 00:05:18"
   }
 }

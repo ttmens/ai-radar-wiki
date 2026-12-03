@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T08:05:10.346868+08:00",
-  "days_analyzed": 191,
+  "generated_at": "2026-12-04T00:05:59.495434+08:00",
+  "days_analyzed": 192,
   "pillar_trends": {
     "capabilities": {
       "trend": "stable",
@@ -10,10 +10,10 @@
       "has_data": true
     },
     "patterns": {
-      "trend": "up",
-      "delta": 3,
-      "current": 5,
-      "previous": 2,
+      "trend": "down",
+      "delta": -3,
+      "current": 2,
+      "previous": 5,
       "has_data": true
     },
     "ecosystem": {
@@ -24,10 +24,10 @@
       "has_data": true
     },
     "business": {
-      "trend": "down",
-      "delta": -1,
+      "trend": "stable",
+      "delta": 0,
       "current": 0,
-      "previous": 1,
+      "previous": 0,
       "has_data": false
     }
   },
@@ -5643,13 +5643,7 @@
       "lifecycle": "emerging"
     }
   ],
-  "contradictions": [
-    {
-      "date": "2026-12-01",
-      "type": "growth_vs_risk",
-      "description": "Growth validation detected alongside infrastructure/trust bottlenecks."
-    }
-  ],
+  "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-03**（191天），累计 **5515** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：📱 产品模式呈上升趋势"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-04**（192天），累计 **5540** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
 }
