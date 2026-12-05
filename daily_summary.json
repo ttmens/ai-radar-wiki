@@ -1,27 +1,20 @@
 {
   "daily_summary": {
-    "date": "2026-12-04",
-    "headline": "今日 AI 情报 · 2026-12-04",
-    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "date": "2026-12-05",
+    "headline": "今日 AI 情报 · 2026-12-05",
+    "overview": "今日共采集 22 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
         "evidence": [
           {
-            "id": "agentic-geometric-perception",
-            "title": "Agentic Geometric Perception",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.06322v1",
-            "reason": "里程碑式进展"
-          },
-          {
-            "id": "grounded-policy-learning-for-computer-use-agents",
-            "title": "Grounded Policy Learning for Computer Use Agents",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.04357v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
+            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50762585",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
@@ -32,31 +25,10 @@
         "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
         "evidence": [
           {
-            "id": "agent-harnesses-need-their-ebpf",
-            "title": "Agent harnesses need their eBPF",
-            "score": 0.41,
-            "url": "https://news.ycombinator.com/item?id=50740535",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "dew8217s-new-web-browser-is-an-arc-alternative-with-ai-agents",
-            "title": "Dew&#8217;s new web browser is an Arc alternative with AI agents",
+            "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+            "title": "The biggest obstacle to runaway AI is paying for compute",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-            "reason": "里程碑式进展"
-          },
-          {
-            "id": "honeypots-that-hack-the-hacking-agent-back",
-            "title": "Honeypots that hack the hacking agent back",
-            "score": 0.26,
-            "url": "https://news.ycombinator.com/item?id=50752625",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "show-hn-fuck-it-how-i-surrendered-my-privacy-to-agents",
-            "title": "Show HN: Fuck it – how I surrendered my privacy to agents",
-            "score": 0.15,
-            "url": "https://dthree.github.io/posts/surrendered-my-privacy-to-agents/",
+            "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -68,10 +40,10 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble",
-            "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble",
-            "score": 0.38,
-            "url": "https://news.ycombinator.com/item?id=50756365",
+            "id": "openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -80,271 +52,114 @@
       {
         "pillar": "💰 商业趋势",
         "pillar_key": "business",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "insight": "今日💰 商业趋势方向有新的动态。",
         "evidence": [
           {
-            "id": "aikido-quadruples-its-valuation-to-4b-becoming-europe8217s-most-valuable-cyberse",
-            "title": "Aikido quadruples its valuation to $4B, becoming Europe&#8217;s most v",
+            "id": "openai8217s-annualized-revenue-reportedly-hovers-at-50b",
+            "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [
-      {
-        "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：Dew&#8217;s new web browser is an Arc al, Agentic Geometric Perception。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
-        "type": "paradigm_shift",
-        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
-      },
-      {
-        "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日1条情报涉及AI商业动态。包括：Aikido quadruples its valuation to $4B, 。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
-        "type": "validation",
-        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
-      }
-    ],
-    "stats": "🤖 技术能力: 47 | 📱 产品模式: 6 | 🔧 工具生态: 4 | 💰 商业趋势: 1",
-    "total_items": 58,
-    "high_value_count": 50,
+    "narratives": [],
+    "stats": "🤖 技术能力: 17 | 💰 商业趋势: 2 | 📱 产品模式: 1 | 🔧 工具生态: 2",
+    "total_items": 22,
+    "high_value_count": 17,
     "all_today_ids": [
       {
-        "id": "prelude-9b-open-european-model",
-        "label": "Prelude 9B open European model"
+        "id": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
+        "label": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
       },
       {
-        "id": "rex-is-now-available-to-everyone",
-        "label": "Rex is now available to everyone"
+        "id": "my-openai-dot-made-a-discovery-without-me-asking",
+        "label": "My OpenAI Dot made a discovery without me asking"
       },
       {
-        "id": "how-far-behind-are-open-weight-models",
-        "label": "How far behind are open-weight models?"
+        "id": "claude-still-falls-for-old-jailbreak-exploits",
+        "label": "Claude still falls for old jailbreak exploits"
       },
       {
-        "id": "i-quit-big-tech-to-build-with-ai",
-        "label": "I quit big tech to build with AI"
+        "id": "google-sent-me-to-collections-gcps-20-min-ai-alert-fired-10h-late-76k-bill",
+        "label": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
       },
       {
-        "id": "anatomy-of-an-ai-kill-chain",
-        "label": "Anatomy of an AI Kill Chain"
+        "id": "measuring-model-capabilities-for-pacing-the-frontier",
+        "label": "Measuring model capabilities for pacing the frontier"
       },
       {
-        "id": "the-bitter-lesson-ate-your-ai-factory",
-        "label": "The bitter lesson ate your AI factory"
+        "id": "openai-smooth-four-dimensional-poincaré-conjecture-disproved-pdf",
+        "label": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
       },
       {
-        "id": "man-hooks-up-his-1994-jeep-cherokee-to-chatgpt",
-        "label": "Man hooks up his 1994 Jeep Cherokee to ChatGPT"
+        "id": "an-os-with-no-threads-the-actor-model",
+        "label": "An OS with no threads: The Actor Model"
       },
       {
-        "id": "minimax-m4-an-open-weight-natively-multimodal-mixture-of-experts-model",
-        "label": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
+        "id": "openais-matrix-multiplication-paper-solved-a-harder-problem-in-computer-science",
+        "label": "OpenAI's matrix multiplication paper solved a harder problem in computer science"
       },
       {
-        "id": "agent-harnesses-need-their-ebpf",
-        "label": "Agent harnesses need their eBPF"
+        "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+        "label": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
       },
       {
-        "id": "post-quantum-key-exchange-in-tailscale-v1106",
-        "label": "Post-quantum key exchange in Tailscale v1.106"
+        "id": "openai8217s-annualized-revenue-reportedly-hovers-at-50b",
+        "label": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B"
       },
       {
-        "id": "personal-finance-in-claude",
-        "label": "Personal Finance in Claude"
+        "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+        "label": "The biggest obstacle to runaway AI is paying for compute"
       },
       {
-        "id": "openai-is-struggling-to-raise-capital-air-has-come-out-of-the-bubble",
-        "label": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\""
+        "id": "plain-text-accounting",
+        "label": "Plain Text Accounting"
       },
       {
-        "id": "aikido-quadruples-its-valuation-to-4b-becoming-europe8217s-most-valuable-cyberse",
-        "label": "Aikido quadruples its valuation to $4B, becoming Europe&#8217;s most valuable cy"
+        "id": "tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+        "label": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
       },
       {
-        "id": "the-most-important-indicator-in-ai-hasn8217t-turned-red-yet",
-        "label": "The most important indicator in AI hasn&#8217;t turned red yet"
+        "id": "c64-3d-first-person-game-written-in-assembly-by-an-llm",
+        "label": "C64 3D first person game written in assembly by an LLM"
       },
       {
-        "id": "huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-        "label": "Huang explains why Nvidia banned Megaspeed in June 2025"
+        "id": "openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+        "label": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
       },
       {
-        "id": "jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
-        "label": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
+        "id": "make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the-real-world",
+        "label": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world"
       },
       {
-        "id": "bayers-feed-a-bee-campaign-was-used-to-fight-bee-protections",
-        "label": "Bayer's 'Feed a Bee' campaign was used to fight bee protections"
+        "id": "jensen-huang8217s-testimony-has-made-nvidia8217s-mess-a-lot-bigger",
+        "label": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger"
       },
       {
-        "id": "nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-        "label": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+        "id": "fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
+        "label": "Fears over OpenAI missing revenue targets prompt tech sell-off"
       },
       {
-        "id": "dew8217s-new-web-browser-is-an-arc-alternative-with-ai-agents",
-        "label": "Dew&#8217;s new web browser is an Arc alternative with AI agents"
+        "id": "minimax-m4-benchmarks-on-artificial-analysis",
+        "label": "Minimax M4 Benchmarks on Artificial Analysis"
       },
       {
-        "id": "nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
-        "label": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+        "id": "show-hn-pushq-mit-licensed-self-hostable-alternative-to-bullmq-gcp-task",
+        "label": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task"
       },
       {
-        "id": "amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
-        "label": "Amid reorganization, Automattic buys an AI design tool for WordPress"
+        "id": "show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads",
+        "label": "Show HN: AI tools that run in browser via WebGPU with no uploads"
       },
       {
-        "id": "openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-        "label": "OpenAI reverses Cursor cutoff after new deal with SpaceX"
-      },
-      {
-        "id": "warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
-        "label": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
-      },
-      {
-        "id": "html-esoterica-en-gb-vs-en_gb",
-        "label": "HTML esoterica – en-GB vs. en_GB"
-      },
-      {
-        "id": "8216the-board-did-not-ask-me-to-leave-jensen-huang-says",
-        "label": "&#8216;The board did not ask me to leave,’ Jensen Huang says"
-      },
-      {
-        "id": "vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
-        "label": "Vibe-coding startups look to advertising for growth, but spam risks loom"
-      },
-      {
-        "id": "unwrite-deleting-records-from-linear-attention-memory-without-replay",
-        "label": "Unwrite: Deleting Records from Linear Attention Memory without Replay"
-      },
-      {
-        "id": "what-extra-euler-steps-reveal-about-residual-networks-feature-dynamics-in-weight",
-        "label": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weigh"
-      },
-      {
-        "id": "self-reinforcing-creativity-in-diffusion-generative-models",
-        "label": "Self-Reinforcing Creativity in Diffusion Generative Models"
-      },
-      {
-        "id": "inferring-cognitive-profiles-with-cognition-conditioned-deep-inverse-planning",
-        "label": "Inferring cognitive profiles with cognition-conditioned deep inverse planning"
-      },
-      {
-        "id": "learning-to-learn-experiential-knowledge",
-        "label": "Learning to Learn Experiential Knowledge"
-      },
-      {
-        "id": "egoco-from-egocentric-perception-to-object-centric-collaborative-carrying",
-        "label": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying"
-      },
-      {
-        "id": "toward-a-science-of-rl-dynamics-introducing-trait-selection-decomposition",
-        "label": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition"
-      },
-      {
-        "id": "training-expressive-video-diffusion-world-models-from-scratch-in-under-50-gpu-ho",
-        "label": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Ho"
-      },
-      {
-        "id": "aftermath-predicting-3d-world-motion-from-human-and-robot-actions",
-        "label": "AfterMath: Predicting 3D World Motion from Human and Robot Actions"
-      },
-      {
-        "id": "actor-critic-neural-control-barrier-functions-for-metric-temporal-logic-tasks",
-        "label": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks"
-      },
-      {
-        "id": "introspective-features-for-failure-prediction-in-vision-language-action-models",
-        "label": "Introspective Features for Failure Prediction in Vision-Language-Action Models"
-      },
-      {
-        "id": "low-entanglement-tensor-network-reservoir-computing-with-memory-provided-by-widt",
-        "label": "Low-entanglement tensor-network reservoir computing with memory provided by widt"
-      },
-      {
-        "id": "what-the-judge-sees-decides-what-it-measures-checking-training-labels-with-llm-j",
-        "label": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM"
-      },
-      {
-        "id": "flip-fast-and-accurate-global-lipschitz-estimation-for-large-feedforward-network",
-        "label": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networ"
-      },
-      {
-        "id": "agentic-geometric-perception",
-        "label": "Agentic Geometric Perception"
-      },
-      {
-        "id": "mindi-the-missing-instance-dimension-in-visual-foundation-models",
-        "label": "MINDI: The Missing Instance Dimension in Visual Foundation Models"
-      },
-      {
-        "id": "multi-circuit-learning-of-a-differentiable-noise-model-and-its-identifiability-f",
-        "label": "Multi-circuit learning of a differentiable noise model and its identifiability f"
-      },
-      {
-        "id": "grounded-policy-learning-for-computer-use-agents",
-        "label": "Grounded Policy Learning for Computer Use Agents"
-      },
-      {
-        "id": "liteca-memory-efficient-feature-caching-for-diffusion-acceleration",
-        "label": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration"
-      },
-      {
-        "id": "double-conditioning-architecture-a-hybrid-neural-approach-for-refining-multi-hor",
-        "label": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Ho"
-      },
-      {
-        "id": "sphere-encoders-for-one-step-text-to-image-generation",
-        "label": "Sphere Encoders for One-Step Text-to-Image Generation"
-      },
-      {
-        "id": "ddmd-v-distilling-uniform-discrete-diffusion-models-into-a-one-step-video-genera",
-        "label": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Gener"
-      },
-      {
-        "id": "spatialdarwin-harness-evolution-for-spatial-reasoning",
-        "label": "SpatialDarwin: Harness Evolution for Spatial Reasoning"
-      },
-      {
-        "id": "rebalance-to-retrieve-closed-loop-semantic-supplementation-for-image-text-matchi",
-        "label": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Match"
-      },
-      {
-        "id": "honeypots-that-hack-the-hacking-agent-back",
-        "label": "Honeypots that hack the hacking agent back"
-      },
-      {
-        "id": "we-moved-17-tb-off-pgvector-to-our-own-rust-search-engine",
-        "label": "We moved 1.7 TB off pgvector to our own Rust search engine"
-      },
-      {
-        "id": "mistral-crash-dynamics-aka-crashtral",
-        "label": "Mistral Crash Dynamics, aka Crashtral"
-      },
-      {
-        "id": "magical-tales-have-a-longer-history-than-previously-suspected-research-2016",
-        "label": "Magical tales have a longer history than previously suspected: research (2016)"
-      },
-      {
-        "id": "show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts",
-        "label": "Show HN: Self-hosted Docker image registry. One container, two simple accounts"
-      },
-      {
-        "id": "show-hn-nixorium-nixos-fleet-management-in-daily-use-in-my-schools-labs",
-        "label": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs"
-      },
-      {
-        "id": "optimizing-decision-models-by-asking-side-questions",
-        "label": "Optimizing Decision Models by Asking Side Questions"
-      },
-      {
-        "id": "show-hn-fuck-it-how-i-surrendered-my-privacy-to-agents",
-        "label": "Show HN: Fuck it – how I surrendered my privacy to agents"
+        "id": "show-hn-plastic-disk-force-chain-simulator",
+        "label": "Show HN: Plastic disk force chain simulator"
       }
     ],
-    "date_bj": "2026-12-04 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-04 16:05:15"
+    "date_bj": "2026-12-05 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-05 16:03:55"
   }
 }

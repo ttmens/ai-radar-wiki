@@ -7047,3 +7047,22 @@
 - create: huang-explains-why-nvidia-banned-megaspeed-in-june-2025.md
 - create: aikido-quadruples-its-valuation-to-4b-becoming-europe8217s-most-valuable-cyberse.md
 - create: show-hn-fuck-it-how-i-surrendered-my-privacy-to-agents.md
+
+## [2026-12-05 16:04] sync v3 | 20 new | pillars: {'capabilities': 17, 'business': 1, 'ecosystem': 2}
+- create: my-openai-dot-made-a-discovery-without-me-asking.md
+- create: did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015.md
+- create: openai-smooth-four-dimensional-poincaré-conjecture-disproved-pdf.md
+- create: openais-matrix-multiplication-paper-solved-a-harder-problem-in-computer-science.md
+- create: make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the-real-world.md
+- create: claude-still-falls-for-old-jailbreak-exploits.md
+- create: measuring-model-capabilities-for-pacing-the-frontier.md
+- create: minimax-m4-benchmarks-on-artificial-analysis.md
+- create: c64-3d-first-person-game-written-in-assembly-by-an-llm.md
+- create: in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues.md
+- create: openai8217s-annualized-revenue-reportedly-hovers-at-50b.md
+- create: tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips.md
+- create: openai-is-restricting-its-independent-evaluators-apollo-research-exec-says.md
+- create: jensen-huang8217s-testimony-has-made-nvidia8217s-mess-a-lot-bigger.md
+- create: show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads.md
+- create: show-hn-plastic-disk-force-chain-simulator.md
+- create: show-hn-pushq-mit-licensed-self-hostable-alternative-to-bullmq-gcp-task.md

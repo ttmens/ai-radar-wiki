@@ -107,9 +107,9 @@
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 47 | 📱 产品模式: 6 | 🔧 工具生态: 4 | 💰 商业趋势: 1",
-    "total_items": 58,
-    "high_value_count": 50,
+    "stats": "🤖 技术能力: 48 | 📱 产品模式: 6 | 🔧 工具生态: 4 | 💰 商业趋势: 1",
+    "total_items": 59,
+    "high_value_count": 51,
     "all_today_ids": [
       {
         "id": "prelude-9b-open-european-model",
@@ -150,6 +150,10 @@
       {
         "id": "post-quantum-key-exchange-in-tailscale-v1106",
         "label": "Post-quantum key exchange in Tailscale v1.106"
+      },
+      {
+        "id": "intellectual-debt-after-generative-ai",
+        "label": "Intellectual Debt After Generative AI"
       },
       {
         "id": "personal-finance-in-claude",
@@ -345,6 +349,6 @@
       }
     ],
     "date_bj": "2026-12-04 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-04 16:05:15"
+    "generated_at_bj": "2026-12-04 18:01:43"
   }
 }
