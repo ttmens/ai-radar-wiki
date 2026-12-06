@@ -1,0 +1,115 @@
+{
+  "daily_summary": {
+    "date": "2026-12-06",
+    "headline": "今日 AI 情报 · 2026-12-06",
+    "overview": "今日共采集 17 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography",
+            "title": "Joint statement from Anthropic and OpenAI on recent advances in crypto",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50775641",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+            "title": "Mistral Vibe: The coding agent for chonky codebases",
+            "score": 0.42,
+            "url": "https://news.ycombinator.com/item?id=50774578",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 14 | 📱 产品模式: 3",
+    "total_items": 17,
+    "high_value_count": 11,
+    "all_today_ids": [
+      {
+        "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography",
+        "label": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+      },
+      {
+        "id": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+        "label": "Mistral Vibe: The coding agent for chonky codebases"
+      },
+      {
+        "id": "the-bitter-lesson-for-agent-memory",
+        "label": "The bitter lesson for agent memory"
+      },
+      {
+        "id": "i-gave-claude-a-100-drone-and-some-instructions",
+        "label": "I gave Claude a $100 drone and some instructions"
+      },
+      {
+        "id": "ai-driven-scam-economy-persuasion-knowledge-consumer-vulnerability-empowerment",
+        "label": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
+      },
+      {
+        "id": "just-know-stuff-or-how-to-achieve-success-in-a-machine-learning-phd-2023",
+        "label": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)"
+      },
+      {
+        "id": "jensen-huang-does-not-recall",
+        "label": "Jensen Huang does not recall"
+      },
+      {
+        "id": "gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "label": "Gaia unveils two-billion-star map of our galaxy and beyond"
+      },
+      {
+        "id": "mai-transcribe-25-the-new-frontier-of-speech-recognition",
+        "label": "MAI Transcribe 2.5: The new frontier of speech recognition"
+      },
+      {
+        "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediat",
+        "label": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immedi"
+      },
+      {
+        "id": "youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+        "label": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+      },
+      {
+        "id": "claude-coke-would-al-agents-buy-cocaine-from-the-dark-web",
+        "label": "Claude Coke: Would Al agents buy cocaine from the dark web?"
+      },
+      {
+        "id": "claude-refuses-to-share-information-on-dario-amodeis-wife",
+        "label": "Claude refuses to share information on Dario Amodei's wife"
+      },
+      {
+        "id": "openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384",
+        "label": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+      },
+      {
+        "id": "platos-key-a-rotation-and-a-global-scale-let-an-llm-use-others-representations",
+        "label": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
+      },
+      {
+        "id": "all-attention-transformer",
+        "label": "All-Attention Transformer"
+      },
+      {
+        "id": "show-hn-d20-bench-code-graded-benchmark-for-llms-as-5e-game-masters",
+        "label": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
+      }
+    ],
+    "date_bj": "2026-12-06 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-06 16:03:03"
+  }
+}

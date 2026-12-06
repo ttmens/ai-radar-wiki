@@ -1,198 +1,132 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T16:04:35.108248+08:00",
-  "item_count": 17,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:03:41.332367+08:00",
+  "item_count": 11,
   "items": [
     {
-      "id": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
-      "label": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography",
+      "label": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50762585",
-      "date": "2026-12-05"
+      "url": "https://news.ycombinator.com/item?id=50775641",
+      "date": "2026-12-06"
     },
     {
-      "id": "my-openai-dot-made-a-discovery-without-me-asking",
-      "label": "My OpenAI Dot made a discovery without me asking",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50768834",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "claude-still-falls-for-old-jailbreak-exploits",
-      "label": "Claude still falls for old jailbreak exploits",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.455,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50764475",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "google-sent-me-to-collections-gcps-20-min-ai-alert-fired-10h-late-76k-bill",
-      "label": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "id": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "label": "Mistral Vibe: The coding agent for chonky codebases",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50760520",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "measuring-model-capabilities-for-pacing-the-frontier",
-      "label": "Measuring model capabilities for pacing the frontier",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50765700",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "openai-smooth-four-dimensional-poincaré-conjecture-disproved-pdf",
-      "label": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50769342",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "an-os-with-no-threads-the-actor-model",
-      "label": "An OS with no threads: The Actor Model",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50758542",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "openais-matrix-multiplication-paper-solved-a-harder-problem-in-computer-science",
-      "label": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50767519",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "label": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "openai8217s-annualized-revenue-reportedly-hovers-at-50b",
-      "label": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "pm_score": 0.305,
-      "pillar": "business",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-      "label": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "pm_score": 0.305,
       "pillar": "patterns",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "date": "2026-12-05"
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50774578",
+      "date": "2026-12-06"
     },
     {
-      "id": "plain-text-accounting",
-      "label": "Plain Text Accounting",
+      "id": "the-bitter-lesson-for-agent-memory",
+      "label": "The bitter lesson for agent memory",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "patterns",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50779419",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "i-gave-claude-a-100-drone-and-some-instructions",
+      "label": "I gave Claude a $100 drone and some instructions",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50778976",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "ai-driven-scam-economy-persuasion-knowledge-consumer-vulnerability-empowerment",
+      "label": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50773867",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "just-know-stuff-or-how-to-achieve-success-in-a-machine-learning-phd-2023",
+      "label": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50756452",
-      "date": "2026-12-05"
+      "url": "https://news.ycombinator.com/item?id=50773386",
+      "date": "2026-12-06"
     },
     {
-      "id": "tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-      "label": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "id": "jensen-huang-does-not-recall",
+      "label": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "date": "2026-12-05"
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "date": "2026-12-06"
     },
     {
-      "id": "c64-3d-first-person-game-written-in-assembly-by-an-llm",
-      "label": "C64 3D first person game written in assembly by an LLM",
+      "id": "gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "label": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50765708",
-      "date": "2026-12-05"
+      "url": "https://news.ycombinator.com/item?id=50780204",
+      "date": "2026-12-06"
     },
     {
-      "id": "openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-      "label": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "pm_score": 0.305,
-      "pillar": "ecosystem",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the-real-world",
-      "label": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "id": "mai-transcribe-25-the-new-frontier-of-speech-recognition",
+      "label": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50769052",
-      "date": "2026-12-05"
+      "url": "https://news.ycombinator.com/item?id=50780836",
+      "date": "2026-12-06"
     },
     {
-      "id": "jensen-huang8217s-testimony-has-made-nvidia8217s-mess-a-lot-bigger",
-      "label": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediat",
+      "label": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immedi",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "pm_score": 0.305,
-      "pillar": "ecosystem",
+      "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "date": "2026-12-05"
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "label": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "2026-12-06"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11188,
-    "edges": 12536
+    "real_nodes": 11205,
+    "edges": 12555
   }
 }

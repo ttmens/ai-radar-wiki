@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-05",
-    "headline": "今日 AI 情报 · 2026-12-05",
-    "overview": "今日共采集 22 条情报",
+    "date": "2026-12-06",
+    "headline": "今日 AI 情报 · 2026-12-06",
+    "overview": "今日共采集 17 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
-            "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+            "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography",
+            "title": "Joint statement from Anthropic and OpenAI on recent advances in crypto",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50762585",
+            "url": "https://news.ycombinator.com/item?id=50775641",
             "reason": "高价值信号"
           }
         ],
@@ -22,144 +22,94 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-            "title": "The biggest obstacle to runaway AI is paying for compute",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+            "id": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+            "title": "Mistral Vibe: The coding agent for chonky codebases",
+            "score": 0.42,
+            "url": "https://news.ycombinator.com/item?id=50774578",
             "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "🔧 工具生态",
-        "pillar_key": "ecosystem",
-        "insight": "今日🔧 工具生态方向有新的动态。",
-        "evidence": [
-          {
-            "id": "openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "💰 商业趋势",
-        "pillar_key": "business",
-        "insight": "今日💰 商业趋势方向有新的动态。",
-        "evidence": [
-          {
-            "id": "openai8217s-annualized-revenue-reportedly-hovers-at-50b",
-            "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
       }
     ],
     "narratives": [],
-    "stats": "🤖 技术能力: 17 | 💰 商业趋势: 2 | 📱 产品模式: 1 | 🔧 工具生态: 2",
-    "total_items": 22,
-    "high_value_count": 17,
+    "stats": "🤖 技术能力: 14 | 📱 产品模式: 3",
+    "total_items": 17,
+    "high_value_count": 11,
     "all_today_ids": [
       {
-        "id": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
-        "label": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+        "id": "joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography",
+        "label": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
       },
       {
-        "id": "my-openai-dot-made-a-discovery-without-me-asking",
-        "label": "My OpenAI Dot made a discovery without me asking"
+        "id": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+        "label": "Mistral Vibe: The coding agent for chonky codebases"
       },
       {
-        "id": "claude-still-falls-for-old-jailbreak-exploits",
-        "label": "Claude still falls for old jailbreak exploits"
+        "id": "the-bitter-lesson-for-agent-memory",
+        "label": "The bitter lesson for agent memory"
       },
       {
-        "id": "google-sent-me-to-collections-gcps-20-min-ai-alert-fired-10h-late-76k-bill",
-        "label": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
+        "id": "i-gave-claude-a-100-drone-and-some-instructions",
+        "label": "I gave Claude a $100 drone and some instructions"
       },
       {
-        "id": "measuring-model-capabilities-for-pacing-the-frontier",
-        "label": "Measuring model capabilities for pacing the frontier"
+        "id": "ai-driven-scam-economy-persuasion-knowledge-consumer-vulnerability-empowerment",
+        "label": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
       },
       {
-        "id": "openai-smooth-four-dimensional-poincaré-conjecture-disproved-pdf",
-        "label": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
+        "id": "just-know-stuff-or-how-to-achieve-success-in-a-machine-learning-phd-2023",
+        "label": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)"
       },
       {
-        "id": "an-os-with-no-threads-the-actor-model",
-        "label": "An OS with no threads: The Actor Model"
+        "id": "jensen-huang-does-not-recall",
+        "label": "Jensen Huang does not recall"
       },
       {
-        "id": "openais-matrix-multiplication-paper-solved-a-harder-problem-in-computer-science",
-        "label": "OpenAI's matrix multiplication paper solved a harder problem in computer science"
+        "id": "gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "label": "Gaia unveils two-billion-star map of our galaxy and beyond"
       },
       {
-        "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-        "label": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+        "id": "mai-transcribe-25-the-new-frontier-of-speech-recognition",
+        "label": "MAI Transcribe 2.5: The new frontier of speech recognition"
       },
       {
-        "id": "openai8217s-annualized-revenue-reportedly-hovers-at-50b",
-        "label": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B"
+        "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediat",
+        "label": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immedi"
       },
       {
-        "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-        "label": "The biggest obstacle to runaway AI is paying for compute"
+        "id": "youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+        "label": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
       },
       {
-        "id": "plain-text-accounting",
-        "label": "Plain Text Accounting"
+        "id": "claude-coke-would-al-agents-buy-cocaine-from-the-dark-web",
+        "label": "Claude Coke: Would Al agents buy cocaine from the dark web?"
       },
       {
-        "id": "tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-        "label": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+        "id": "claude-refuses-to-share-information-on-dario-amodeis-wife",
+        "label": "Claude refuses to share information on Dario Amodei's wife"
       },
       {
-        "id": "c64-3d-first-person-game-written-in-assembly-by-an-llm",
-        "label": "C64 3D first person game written in assembly by an LLM"
+        "id": "openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384",
+        "label": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
       },
       {
-        "id": "openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-        "label": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
+        "id": "platos-key-a-rotation-and-a-global-scale-let-an-llm-use-others-representations",
+        "label": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
       },
       {
-        "id": "make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the-real-world",
-        "label": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world"
+        "id": "all-attention-transformer",
+        "label": "All-Attention Transformer"
       },
       {
-        "id": "jensen-huang8217s-testimony-has-made-nvidia8217s-mess-a-lot-bigger",
-        "label": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger"
-      },
-      {
-        "id": "fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
-        "label": "Fears over OpenAI missing revenue targets prompt tech sell-off"
-      },
-      {
-        "id": "minimax-m4-benchmarks-on-artificial-analysis",
-        "label": "Minimax M4 Benchmarks on Artificial Analysis"
-      },
-      {
-        "id": "show-hn-pushq-mit-licensed-self-hostable-alternative-to-bullmq-gcp-task",
-        "label": "Show HN: Pushq – MIT-licensed, self-hostable alternative to BullMQ, GCP Task"
-      },
-      {
-        "id": "show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads",
-        "label": "Show HN: AI tools that run in browser via WebGPU with no uploads"
-      },
-      {
-        "id": "show-hn-plastic-disk-force-chain-simulator",
-        "label": "Show HN: Plastic disk force chain simulator"
+        "id": "show-hn-d20-bench-code-graded-benchmark-for-llms-as-5e-game-masters",
+        "label": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters"
       }
     ],
-    "date_bj": "2026-12-05 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-05 16:03:55"
+    "date_bj": "2026-12-06 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-06 16:03:03"
   }
 }

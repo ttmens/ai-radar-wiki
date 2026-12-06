@@ -7066,3 +7066,21 @@
 - create: show-hn-ai-tools-that-run-in-browser-via-webgpu-with-no-uploads.md
 - create: show-hn-plastic-disk-force-chain-simulator.md
 - create: show-hn-pushq-mit-licensed-self-hostable-alternative-to-bullmq-gcp-task.md
+
+## [2026-12-06 16:03] sync v3 | 16 new | pillars: {'capabilities': 13, 'patterns': 3}
+- create: openssh-adds-support-for-composite-ml-dsa-87-ecdsa-p384.md
+- create: mai-transcribe-25-the-new-frontier-of-speech-recognition.md
+- create: joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography.md
+- create: the-bitter-lesson-for-agent-memory.md
+- create: gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond.md
+- create: i-gave-claude-a-100-drone-and-some-instructions.md
+- create: platos-key-a-rotation-and-a-global-scale-let-an-llm-use-others-representations.md
+- create: mistral-vibe-the-coding-agent-for-chonky-codebases.md
+- create: claude-coke-would-al-agents-buy-cocaine-from-the-dark-web.md
+- create: ai-driven-scam-economy-persuasion-knowledge-consumer-vulnerability-empowerment.md
+- create: all-attention-transformer.md
+- create: just-know-stuff-or-how-to-achieve-success-in-a-machine-learning-phd-2023.md
+- create: openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediat.md
+- create: youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts.md
+- create: jensen-huang-does-not-recall.md
+- create: show-hn-d20-bench-code-graded-benchmark-for-llms-as-5e-game-masters.md
