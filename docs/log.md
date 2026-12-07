@@ -7084,3 +7084,33 @@
 - create: youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts.md
 - create: jensen-huang-does-not-recall.md
 - create: show-hn-d20-bench-code-graded-benchmark-for-llms-as-5e-game-masters.md
+
+## [2026-12-07 16:06] sync v3 | 29 new | pillars: {'capabilities': 20, 'ecosystem': 4, 'patterns': 4, 'business': 1}
+- create: predicting-final-model-behavior-with-function-coordinates-is-feasible.md
+- create: aopsi-assisted-on-policy-self-improvement-for-world-action-models.md
+- create: manifold-weighted-neural-networks.md
+- create: paname-an-open-source-library-for-evaluating-the-privacy-of-ai-models.md
+- create: denoising-predictive-coding-end-to-end-generative-world-models.md
+- create: biogait-biomechanically-informed-spatiotemporal-representation-for-parkinsonian.md
+- create: underpar-a-budget-capped-llm-agent-harness-for-lean-proof-optimization.md
+- create: formatting-instructions-for-workshop-on-neural-network-artifacts-as-a-new-data-m.md
+- create: ai-agents-can-self-govern.md
+- create: sparse-autoencoder-features-causally-influence-active-site-token-predictions.md
+- create: context-aware-generative-imputation-for-robust-multimodal-learning-in-missing-mo.md
+- create: distributionally-robust-quantum-kernel-learning-under-finite-shot-measurements.md
+- create: making-open-source-models-reliable-research-assistants-for-mathematicians.md
+- create: i-spent-715-trying-to-claim-the-pangram-bounty-using-the-lesswrong-corpus.md
+- create: nsa-weighing-restrictions-on-ai-powered-cryptography-work.md
+- create: i-randomly-started-caring-about-coconut-water.md
+- create: sovereign-agents-the-pathway-to-irreversible-loss-of-control.md
+- create: claude-now-burns-your-own-tokens-preparing-bug-reports-for-anthropic.md
+- create: learnings-from-running-an-llm-honeypot-network.md
+- create: mainline-linux-71-on-the-29-cubie-a7z-dual-4-lane-isp-and-open-npu.md
+- create: style-in-body-is-now-valid-html.md
+- create: mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-22-mb.md
+- create: mid-conversation-system-instructions-in-the-gemini-api.md
+- create: vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching.md
+- create: snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing.md
+- create: attorney-general-todd-blanche-doesn8217t-think-nvidia-committed-any-crimes.md
+- create: pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible.md
+- create: show-hn-opsh-a-terminal-ai-assistant-for-linux-servers-over-ssh.md

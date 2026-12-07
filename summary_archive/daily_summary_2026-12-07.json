@@ -1,0 +1,208 @@
+{
+  "daily_summary": {
+    "date": "2026-12-07",
+    "headline": "今日 AI 情报 · 2026-12-07",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+            "title": "NSA weighing restrictions on AI-powered cryptography work",
+            "score": 0.46,
+            "url": "https://news.ycombinator.com/item?id=50787397",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：CLI/终端交互。",
+        "evidence": [
+          {
+            "id": "sovereign-agents-the-pathway-to-irreversible-loss-of-control",
+            "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+            "score": 0.3,
+            "url": "https://news.ycombinator.com/item?id=50790538",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "ai-agents-can-self-govern",
+            "title": "AI Agents Can Self-Govern",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2612.07908v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
+            "title": "Vibe-coding startup Anything shuts down its AI app builder a year afte",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：AI Agents Can Self-Govern, Show HN: Opsh – A terminal AI assistant 。具体信号：AI Agent, CLI/终端。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      }
+    ],
+    "stats": "📱 产品模式: 4 | 🤖 技术能力: 22 | 💰 商业趋势: 1 | 🔧 工具生态: 4",
+    "total_items": 31,
+    "high_value_count": 12,
+    "all_today_ids": [
+      {
+        "id": "making-open-source-models-reliable-research-assistants-for-mathematicians",
+        "label": "Making open-source models reliable research assistants for mathematicians"
+      },
+      {
+        "id": "nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+        "label": "NSA weighing restrictions on AI-powered cryptography work"
+      },
+      {
+        "id": "i-randomly-started-caring-about-coconut-water",
+        "label": "I randomly started caring about coconut water"
+      },
+      {
+        "id": "local-models-are-good-enough-now",
+        "label": "Local models are good enough now"
+      },
+      {
+        "id": "claude-now-burns-your-own-tokens-preparing-bug-reports-for-anthropic",
+        "label": "Claude now burns your own tokens preparing bug reports for Anthropic"
+      },
+      {
+        "id": "i-spent-715-trying-to-claim-the-pangram-bounty-using-the-lesswrong-corpus",
+        "label": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
+      },
+      {
+        "id": "llm-ui-smells-and-how-to-avoid-them",
+        "label": "LLM UI Smells and How to Avoid Them"
+      },
+      {
+        "id": "attorney-general-todd-blanche-doesn8217t-think-nvidia-committed-any-crimes",
+        "label": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes"
+      },
+      {
+        "id": "sovereign-agents-the-pathway-to-irreversible-loss-of-control",
+        "label": "Sovereign Agents: The Pathway to Irreversible Loss of Control"
+      },
+      {
+        "id": "snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+        "label": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+      },
+      {
+        "id": "pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+        "label": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+      },
+      {
+        "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
+        "label": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching"
+      },
+      {
+        "id": "mid-conversation-system-instructions-in-the-gemini-api",
+        "label": "Mid-conversation system instructions in the Gemini API"
+      },
+      {
+        "id": "style-in-body-is-now-valid-html",
+        "label": "Style in body is now valid HTML"
+      },
+      {
+        "id": "biogait-biomechanically-informed-spatiotemporal-representation-for-parkinsonian",
+        "label": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian"
+      },
+      {
+        "id": "paname-an-open-source-library-for-evaluating-the-privacy-of-ai-models",
+        "label": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models"
+      },
+      {
+        "id": "distributionally-robust-quantum-kernel-learning-under-finite-shot-measurements",
+        "label": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements"
+      },
+      {
+        "id": "underpar-a-budget-capped-llm-agent-harness-for-lean-proof-optimization",
+        "label": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization"
+      },
+      {
+        "id": "denoising-predictive-coding-end-to-end-generative-world-models",
+        "label": "Denoising Predictive Coding: End-to-End Generative World Models"
+      },
+      {
+        "id": "ai-agents-can-self-govern",
+        "label": "AI Agents Can Self-Govern"
+      },
+      {
+        "id": "formatting-instructions-for-workshop-on-neural-network-artifacts-as-a-new-data-m",
+        "label": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data M"
+      },
+      {
+        "id": "sparse-autoencoder-features-causally-influence-active-site-token-predictions",
+        "label": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions"
+      },
+      {
+        "id": "predicting-final-model-behavior-with-function-coordinates-is-feasible",
+        "label": "Predicting Final Model Behavior with Function Coordinates is Feasible"
+      },
+      {
+        "id": "manifold-weighted-neural-networks",
+        "label": "Manifold-Weighted Neural Networks"
+      },
+      {
+        "id": "context-aware-generative-imputation-for-robust-multimodal-learning-in-missing-mo",
+        "label": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Mo"
+      },
+      {
+        "id": "aopsi-assisted-on-policy-self-improvement-for-world-action-models",
+        "label": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models"
+      },
+      {
+        "id": "mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-22-mb",
+        "label": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB"
+      },
+      {
+        "id": "learnings-from-running-an-llm-honeypot-network",
+        "label": "Learnings from running an LLM honeypot network"
+      },
+      {
+        "id": "show-hn-opsh-a-terminal-ai-assistant-for-linux-servers-over-ssh",
+        "label": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
+      },
+      {
+        "id": "openais-cfo-reveals-3b-ad-run-rate-was-annualized-off-one-day",
+        "label": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
+      },
+      {
+        "id": "mainline-linux-71-on-the-29-cubie-a7z-dual-4-lane-isp-and-open-npu",
+        "label": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU"
+      }
+    ],
+    "date_bj": "2026-12-07 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-07 16:05:20"
+  }
+}

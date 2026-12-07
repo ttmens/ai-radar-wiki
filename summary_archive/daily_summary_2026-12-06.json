@@ -2,7 +2,7 @@
   "daily_summary": {
     "date": "2026-12-06",
     "headline": "今日 AI 情报 · 2026-12-06",
-    "overview": "今日共采集 17 条情报",
+    "overview": "今日共采集 18 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -36,8 +36,8 @@
       }
     ],
     "narratives": [],
-    "stats": "🤖 技术能力: 14 | 📱 产品模式: 3",
-    "total_items": 17,
+    "stats": "🤖 技术能力: 15 | 📱 产品模式: 3",
+    "total_items": 18,
     "high_value_count": 11,
     "all_today_ids": [
       {
@@ -97,6 +97,10 @@
         "label": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
       },
       {
+        "id": "stanford-lecture-dr-don-knuth-claude-and-the-art-of-computer-programming",
+        "label": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming"
+      },
+      {
         "id": "platos-key-a-rotation-and-a-global-scale-let-an-llm-use-others-representations",
         "label": "Plato's Key-a rotation and a global scale let an LLM use other's representations"
       },
@@ -110,6 +114,6 @@
       }
     ],
     "date_bj": "2026-12-06 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-06 16:03:03"
+    "generated_at_bj": "2026-12-06 18:01:52"
   }
 }
