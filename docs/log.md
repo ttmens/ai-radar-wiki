@@ -7116,3 +7116,25 @@
 - create: show-hn-opsh-a-terminal-ai-assistant-for-linux-servers-over-ssh.md
 
 ## [2026-12-07 18:01] sync v3 | 0 new | pillars: {}
+
+## [2026-12-08 20:05] sync v3 | 24 new | pillars: {'capabilities': 20, 'patterns': 4}
+- create: evatalk-accurate-and-diverse-speech-driven-3d-facial-animation-synthesis-with-em.md
+- create: pointsplatv2-query-based-feed-forward-4d-gaussian-reconstruction.md
+- create: action-decision-models-for-computer-use.md
+- create: how-should-we-scale-visual-generation-at-test-time-depth-breadth-and-hybrid-stra.md
+- create: data-aware-inductive-miner-extended-version.md
+- create: imitation-imports-a-teachers-mistakes-selection-entrenches-the-students-own.md
+- create: credit-without-context-rethinking-execution-accuracy-in-retrieval-augmented-text.md
+- create: mednav-navigating-guideline-graphs-for-evidence-grounded-surgical-procedure-codi.md
+- create: badgnn-multi-class-adaptive-and-learnable-graph-backdoor-attack.md
+- create: the-ai-efficient-market-hypothesis-ensemble-arbitrage-and-model-monoculture.md
+- create: learning-one-decision-tree-across-survival-prediction-horizons.md
+- create: hive-graph-valued-probabilistic-latent-memory-for-cooperative-multi-agent-langua.md
+- create: jeveration-a-frozen-vision-language-model-512-px-image-as-one-decision.md
+- create: alpöge-claims-proofs-for-abc-vojta-and-other-major-number-theory-conjectures.md
+- create: ask-hn-is-ai-skill-irrelevant.md
+- create: neural-deformable-optimizer-a-learned-iterative-solver-for-cloth-simulation.md
+- create: show-hn-frostbyte-a-lightweight-linear-alternative-for-you-and-claude-code.md
+- create: inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents.md
+- create: instinct-and-doordash-team-up-for-agent-led-deliveries.md
+- create: show-hn-reduce-agent-cost-without-affecting-perfermance-using-typesafes-jev.md

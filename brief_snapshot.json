@@ -1,143 +1,297 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T18:01:25.783954+08:00",
-  "item_count": 12,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:05:08.193584+08:00",
+  "item_count": 26,
   "items": [
     {
-      "id": "making-open-source-models-reliable-research-assistants-for-mathematicians",
-      "label": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "patterns",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50784883",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "nsa-weighing-restrictions-on-ai-powered-cryptography-work",
-      "label": "NSA weighing restrictions on AI-powered cryptography work",
+      "id": "ask-hn-is-ai-skill-irrelevant",
+      "label": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "summary": "暂无中文摘要",
       "pm_score": 0.455,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50787397",
-      "date": "2026-12-07"
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "date": "2026-12-08"
     },
     {
-      "id": "i-randomly-started-caring-about-coconut-water",
-      "label": "I randomly started caring about coconut water",
+      "id": "alpöge-claims-proofs-for-abc-vojta-and-other-major-number-theory-conjectures",
+      "label": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
       "summary": "暂无中文摘要",
       "pm_score": 0.455,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50716851",
-      "date": "2026-12-07"
+      "url": "https://news.ycombinator.com/item?id=50802204",
+      "date": "2026-12-08"
     },
     {
-      "id": "local-models-are-good-enough-now",
-      "label": "Local models are good enough now",
+      "id": "little-snitch-7-is-available",
+      "label": "Little Snitch 7 is available",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50783316",
-      "date": "2026-12-07"
+      "url": "https://news.ycombinator.com/item?id=50797207",
+      "date": "2026-12-08"
     },
     {
-      "id": "claude-now-burns-your-own-tokens-preparing-bug-reports-for-anthropic",
-      "label": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "id": "critical-vulnerability-chain-in-teamviewer-clients",
+      "label": "Critical Vulnerability Chain in TeamViewer Clients",
       "summary": "暂无中文摘要",
-      "pm_score": 0.405,
+      "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50788769",
-      "date": "2026-12-07"
+      "url": "https://news.ycombinator.com/item?id=50793983",
+      "date": "2026-12-08"
     },
     {
-      "id": "i-spent-715-trying-to-claim-the-pangram-bounty-using-the-lesswrong-corpus",
-      "label": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50790598",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "llm-ui-smells-and-how-to-avoid-them",
-      "label": "LLM UI Smells and How to Avoid Them",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50783703",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "attorney-general-todd-blanche-doesn8217t-think-nvidia-committed-any-crimes",
-      "label": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "id": "cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "label": "Cohere updates its open-source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "date": "2026-12-07"
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "date": "2026-12-08"
     },
     {
-      "id": "sovereign-agents-the-pathway-to-irreversible-loss-of-control",
-      "label": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "id": "qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of",
+      "label": "QIZ Security raises $19 million Series A, promising better encryption in a time",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "label": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "cohere-transcribe-2-open-weight-speech-recognition",
+      "label": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
-      "pillar": "patterns",
+      "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50790538",
-      "date": "2026-12-07"
+      "url": "https://news.ycombinator.com/item?id=50799662",
+      "date": "2026-12-08"
     },
     {
-      "id": "snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
-      "label": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "summary": "This was probably inevitable.",
+      "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
+      "label": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50792109",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "nvidia8217s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "label": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "date": "2026-12-07"
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "date": "2026-12-08"
     },
     {
-      "id": "pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
-      "label": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "id": "suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "label": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "date": "2026-12-07"
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "date": "2026-12-08"
     },
     {
-      "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
-      "label": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "id": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "label": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
       "pm_score": 0.305,
       "pillar": "business",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "date": "2026-12-07"
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "label": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal",
+      "label": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "learning-one-decision-tree-across-survival-prediction-horizons",
+      "label": "Learning One Decision Tree Across Survival Prediction Horizons",
+      "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We co",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11676v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "credit-without-context-rethinking-execution-accuracy-in-retrieval-augmented-text",
+      "label": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Tex",
+      "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when r",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11688v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "imitation-imports-a-teachers-mistakes-selection-entrenches-the-students-own",
+      "label": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (di",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11691v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "the-ai-efficient-market-hypothesis-ensemble-arbitrage-and-model-monoculture",
+      "label": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+      "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11677v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "pointsplatv2-query-based-feed-forward-4d-gaussian-reconstruction",
+      "label": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11717v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "data-aware-inductive-miner-extended-version",
+      "label": "Data-Aware Inductive Miner (Extended Version)",
+      "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process mod",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11704v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "mednav-navigating-guideline-graphs-for-evidence-grounded-surgical-procedure-codi",
+      "label": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Cod",
+      "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LL",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11687v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "action-decision-models-for-computer-use",
+      "label": "Action Decision Models for Computer Use",
+      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing ac",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11711v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "evatalk-accurate-and-diverse-speech-driven-3d-facial-animation-synthesis-with-em",
+      "label": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with E",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11716v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "how-should-we-scale-visual-generation-at-test-time-depth-breadth-and-hybrid-stra",
+      "label": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid S",
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11710v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "badgnn-multi-class-adaptive-and-learnable-graph-backdoor-attack",
+      "label": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+      "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surro",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11681v1",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "hive-graph-valued-probabilistic-latent-memory-for-cooperative-multi-agent-langua",
+      "label": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Langu",
+      "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.11675v1",
+      "date": "2026-12-08"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11237,
-    "edges": 12594
+    "real_nodes": 11269,
+    "edges": 12633
   }
 }

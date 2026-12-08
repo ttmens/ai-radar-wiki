@@ -1,0 +1,22 @@
+{
+  "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+  "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We compare horizon-specific trees with a common-partition tree at matched per-tree size. The common tree minimizes a censoring-adjusted Brier loss and assigns each leaf a nonincreasing survival profile. Across ten right-censored datasets, held-out prediction differences are small on most datasets. The difference in minimum training loss between horizon-specific and common-partition trees varies across datasets, while imposing monotonicity adds negligible loss. Simulations further show that the predictive effect of requiring a common partition is not determined solely by whether the underlying partition changes over time. A mortgage termination application illustrates the resulting representation: one tree with a survival profile for each subgroup.",
+  "url": "http://arxiv.org/abs/2612.11676v1",
+  "authors": [
+    "Pedro Chumpitaz-Flores",
+    "Oscar Miranda"
+  ],
+  "published": "2026-12-07T18:50:59Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "training",
+    "accuracy",
+    "dataset"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

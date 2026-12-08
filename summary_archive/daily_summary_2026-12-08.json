@@ -1,0 +1,210 @@
+{
+  "daily_summary": {
+    "date": "2026-12-08",
+    "headline": "今日 AI 情报 · 2026-12-08",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 融资/投资。",
+        "evidence": [
+          {
+            "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+            "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agent",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+            "title": "Instinct and DoorDash team up for agent-led deliveries",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+            "reason": "里程碑式进展"
+          },
+          {
+            "id": "show-hn-reduce-agent-cost-without-affecting-perfermance-using-typesafes-jev",
+            "title": "Show HN: Reduce agent cost without affecting perfermance using typesaf",
+            "score": 0.15,
+            "url": "https://contextwaise.com",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
+          {
+            "id": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+            "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：Inco AI wants to speed up AI inference u, HIVE: Graph-Valued Probabilistic Latent 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日2条情报涉及AI商业动态。包括：QIZ Security raises $19 million Series A, Tesla, SpaceX call off merger over disag。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 27 | 💰 商业趋势: 1 | 📱 产品模式: 4",
+    "total_items": 32,
+    "high_value_count": 26,
+    "all_today_ids": [
+      {
+        "id": "ask-hn-is-ai-skill-irrelevant",
+        "label": "Ask HN: Is AI \"Skill\" Irrelevant?"
+      },
+      {
+        "id": "alpöge-claims-proofs-for-abc-vojta-and-other-major-number-theory-conjectures",
+        "label": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures"
+      },
+      {
+        "id": "little-snitch-7-is-available",
+        "label": "Little Snitch 7 is available"
+      },
+      {
+        "id": "critical-vulnerability-chain-in-teamviewer-clients",
+        "label": "Critical Vulnerability Chain in TeamViewer Clients"
+      },
+      {
+        "id": "cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+        "label": "Cohere updates its open-source transcription model, launches a nano version"
+      },
+      {
+        "id": "qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of",
+        "label": "QIZ Security raises $19 million Series A, promising better encryption in a time"
+      },
+      {
+        "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+        "label": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
+      },
+      {
+        "id": "cohere-transcribe-2-open-weight-speech-recognition",
+        "label": "Cohere Transcribe 2: Open-Weight Speech Recognition"
+      },
+      {
+        "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
+        "label": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+      },
+      {
+        "id": "nvidia8217s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+        "label": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch"
+      },
+      {
+        "id": "suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+        "label": "Suno wants to redefine what counts as AI-generated music with new label"
+      },
+      {
+        "id": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+        "label": "Tesla, SpaceX call off merger over disagreements on valuation"
+      },
+      {
+        "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+        "label": "Instinct and DoorDash team up for agent-led deliveries"
+      },
+      {
+        "id": "openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal",
+        "label": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal"
+      },
+      {
+        "id": "learning-one-decision-tree-across-survival-prediction-horizons",
+        "label": "Learning One Decision Tree Across Survival Prediction Horizons"
+      },
+      {
+        "id": "credit-without-context-rethinking-execution-accuracy-in-retrieval-augmented-text",
+        "label": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Tex"
+      },
+      {
+        "id": "imitation-imports-a-teachers-mistakes-selection-entrenches-the-students-own",
+        "label": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
+      },
+      {
+        "id": "the-ai-efficient-market-hypothesis-ensemble-arbitrage-and-model-monoculture",
+        "label": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture"
+      },
+      {
+        "id": "pointsplatv2-query-based-feed-forward-4d-gaussian-reconstruction",
+        "label": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
+      },
+      {
+        "id": "data-aware-inductive-miner-extended-version",
+        "label": "Data-Aware Inductive Miner (Extended Version)"
+      },
+      {
+        "id": "mednav-navigating-guideline-graphs-for-evidence-grounded-surgical-procedure-codi",
+        "label": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Cod"
+      },
+      {
+        "id": "action-decision-models-for-computer-use",
+        "label": "Action Decision Models for Computer Use"
+      },
+      {
+        "id": "evatalk-accurate-and-diverse-speech-driven-3d-facial-animation-synthesis-with-em",
+        "label": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with E"
+      },
+      {
+        "id": "how-should-we-scale-visual-generation-at-test-time-depth-breadth-and-hybrid-stra",
+        "label": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid S"
+      },
+      {
+        "id": "badgnn-multi-class-adaptive-and-learnable-graph-backdoor-attack",
+        "label": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack"
+      },
+      {
+        "id": "hive-graph-valued-probabilistic-latent-memory-for-cooperative-multi-agent-langua",
+        "label": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Langu"
+      },
+      {
+        "id": "neural-deformable-optimizer-a-learned-iterative-solver-for-cloth-simulation",
+        "label": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
+      },
+      {
+        "id": "jeveration-a-frozen-vision-language-model-512-px-image-as-one-decision",
+        "label": "Jeveration: A frozen vision-language model –> 512 px image as one decision"
+      },
+      {
+        "id": "show-hn-frostbyte-a-lightweight-linear-alternative-for-you-and-claude-code",
+        "label": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
+      },
+      {
+        "id": "show-hn-reduce-agent-cost-without-affecting-perfermance-using-typesafes-jev",
+        "label": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev"
+      },
+      {
+        "id": "show-hngvx-unprivileged-linux-containers-via-gvisor-macos-windows-android",
+        "label": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+      },
+      {
+        "id": "openrouter-has-gpt-4-and-gpt-35-endpoints-but-they-go-to-gpt-41-mini4o",
+        "label": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o"
+      }
+    ],
+    "date_bj": "2026-12-08 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-08 20:04:28"
+  }
+}

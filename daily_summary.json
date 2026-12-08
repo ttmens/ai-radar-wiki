@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-07",
-    "headline": "今日 AI 情报 · 2026-12-07",
+    "date": "2026-12-08",
+    "headline": "今日 AI 情报 · 2026-12-08",
     "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 融资/投资。",
         "evidence": [
           {
-            "id": "nsa-weighing-restrictions-on-ai-powered-cryptography-work",
-            "title": "NSA weighing restrictions on AI-powered cryptography work",
-            "score": 0.46,
-            "url": "https://news.ycombinator.com/item?id=50787397",
+            "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+            "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agent",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -22,28 +22,20 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：CLI/终端交互。",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
         "evidence": [
           {
-            "id": "sovereign-agents-the-pathway-to-irreversible-loss-of-control",
-            "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+            "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+            "title": "Instinct and DoorDash team up for agent-led deliveries",
             "score": 0.3,
-            "url": "https://news.ycombinator.com/item?id=50790538",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "🔧 工具生态",
-        "pillar_key": "ecosystem",
-        "insight": "今日🔧 工具生态方向的核心信号集中在AI Agent。",
-        "evidence": [
+            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+            "reason": "里程碑式进展"
+          },
           {
-            "id": "ai-agents-can-self-govern",
-            "title": "AI Agents Can Self-Govern",
-            "score": 0.26,
-            "url": "http://arxiv.org/abs/2612.07908v1",
+            "id": "show-hn-reduce-agent-cost-without-affecting-perfermance-using-typesafes-jev",
+            "title": "Show HN: Reduce agent cost without affecting perfermance using typesaf",
+            "score": 0.15,
+            "url": "https://contextwaise.com",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -52,13 +44,13 @@
       {
         "pillar": "💰 商业趋势",
         "pillar_key": "business",
-        "insight": "今日💰 商业趋势方向有新的动态。",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
         "evidence": [
           {
-            "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
-            "title": "Vibe-coding startup Anything shuts down its AI app builder a year afte",
+            "id": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+            "title": "Tesla, SpaceX call off merger over disagreements on valuation",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -68,141 +60,151 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：AI Agents Can Self-Govern, Show HN: Opsh – A terminal AI assistant 。具体信号：AI Agent, CLI/终端。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：Inco AI wants to speed up AI inference u, HIVE: Graph-Valued Probabilistic Latent 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日2条情报涉及AI商业动态。包括：QIZ Security raises $19 million Series A, Tesla, SpaceX call off merger over disag。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "📱 产品模式: 4 | 🤖 技术能力: 22 | 💰 商业趋势: 1 | 🔧 工具生态: 4",
-    "total_items": 31,
-    "high_value_count": 12,
+    "stats": "🤖 技术能力: 27 | 💰 商业趋势: 1 | 📱 产品模式: 4",
+    "total_items": 32,
+    "high_value_count": 26,
     "all_today_ids": [
       {
-        "id": "making-open-source-models-reliable-research-assistants-for-mathematicians",
-        "label": "Making open-source models reliable research assistants for mathematicians"
+        "id": "ask-hn-is-ai-skill-irrelevant",
+        "label": "Ask HN: Is AI \"Skill\" Irrelevant?"
       },
       {
-        "id": "nsa-weighing-restrictions-on-ai-powered-cryptography-work",
-        "label": "NSA weighing restrictions on AI-powered cryptography work"
+        "id": "alpöge-claims-proofs-for-abc-vojta-and-other-major-number-theory-conjectures",
+        "label": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures"
       },
       {
-        "id": "i-randomly-started-caring-about-coconut-water",
-        "label": "I randomly started caring about coconut water"
+        "id": "little-snitch-7-is-available",
+        "label": "Little Snitch 7 is available"
       },
       {
-        "id": "local-models-are-good-enough-now",
-        "label": "Local models are good enough now"
+        "id": "critical-vulnerability-chain-in-teamviewer-clients",
+        "label": "Critical Vulnerability Chain in TeamViewer Clients"
       },
       {
-        "id": "claude-now-burns-your-own-tokens-preparing-bug-reports-for-anthropic",
-        "label": "Claude now burns your own tokens preparing bug reports for Anthropic"
+        "id": "cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+        "label": "Cohere updates its open-source transcription model, launches a nano version"
       },
       {
-        "id": "i-spent-715-trying-to-claim-the-pangram-bounty-using-the-lesswrong-corpus",
-        "label": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
+        "id": "qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of",
+        "label": "QIZ Security raises $19 million Series A, promising better encryption in a time"
       },
       {
-        "id": "llm-ui-smells-and-how-to-avoid-them",
-        "label": "LLM UI Smells and How to Avoid Them"
+        "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+        "label": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
       },
       {
-        "id": "attorney-general-todd-blanche-doesn8217t-think-nvidia-committed-any-crimes",
-        "label": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes"
+        "id": "cohere-transcribe-2-open-weight-speech-recognition",
+        "label": "Cohere Transcribe 2: Open-Weight Speech Recognition"
       },
       {
-        "id": "sovereign-agents-the-pathway-to-irreversible-loss-of-control",
-        "label": "Sovereign Agents: The Pathway to Irreversible Loss of Control"
+        "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
+        "label": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
       },
       {
-        "id": "snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
-        "label": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+        "id": "nvidia8217s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+        "label": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch"
       },
       {
-        "id": "pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
-        "label": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+        "id": "suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+        "label": "Suno wants to redefine what counts as AI-generated music with new label"
       },
       {
-        "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
-        "label": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching"
+        "id": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+        "label": "Tesla, SpaceX call off merger over disagreements on valuation"
       },
       {
-        "id": "mid-conversation-system-instructions-in-the-gemini-api",
-        "label": "Mid-conversation system instructions in the Gemini API"
+        "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+        "label": "Instinct and DoorDash team up for agent-led deliveries"
       },
       {
-        "id": "style-in-body-is-now-valid-html",
-        "label": "Style in body is now valid HTML"
+        "id": "openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal",
+        "label": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal"
       },
       {
-        "id": "biogait-biomechanically-informed-spatiotemporal-representation-for-parkinsonian",
-        "label": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian"
+        "id": "learning-one-decision-tree-across-survival-prediction-horizons",
+        "label": "Learning One Decision Tree Across Survival Prediction Horizons"
       },
       {
-        "id": "paname-an-open-source-library-for-evaluating-the-privacy-of-ai-models",
-        "label": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models"
+        "id": "credit-without-context-rethinking-execution-accuracy-in-retrieval-augmented-text",
+        "label": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Tex"
       },
       {
-        "id": "distributionally-robust-quantum-kernel-learning-under-finite-shot-measurements",
-        "label": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements"
+        "id": "imitation-imports-a-teachers-mistakes-selection-entrenches-the-students-own",
+        "label": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
       },
       {
-        "id": "underpar-a-budget-capped-llm-agent-harness-for-lean-proof-optimization",
-        "label": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization"
+        "id": "the-ai-efficient-market-hypothesis-ensemble-arbitrage-and-model-monoculture",
+        "label": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture"
       },
       {
-        "id": "denoising-predictive-coding-end-to-end-generative-world-models",
-        "label": "Denoising Predictive Coding: End-to-End Generative World Models"
+        "id": "pointsplatv2-query-based-feed-forward-4d-gaussian-reconstruction",
+        "label": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
       },
       {
-        "id": "ai-agents-can-self-govern",
-        "label": "AI Agents Can Self-Govern"
+        "id": "data-aware-inductive-miner-extended-version",
+        "label": "Data-Aware Inductive Miner (Extended Version)"
       },
       {
-        "id": "formatting-instructions-for-workshop-on-neural-network-artifacts-as-a-new-data-m",
-        "label": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data M"
+        "id": "mednav-navigating-guideline-graphs-for-evidence-grounded-surgical-procedure-codi",
+        "label": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Cod"
       },
       {
-        "id": "sparse-autoencoder-features-causally-influence-active-site-token-predictions",
-        "label": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions"
+        "id": "action-decision-models-for-computer-use",
+        "label": "Action Decision Models for Computer Use"
       },
       {
-        "id": "predicting-final-model-behavior-with-function-coordinates-is-feasible",
-        "label": "Predicting Final Model Behavior with Function Coordinates is Feasible"
+        "id": "evatalk-accurate-and-diverse-speech-driven-3d-facial-animation-synthesis-with-em",
+        "label": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with E"
       },
       {
-        "id": "manifold-weighted-neural-networks",
-        "label": "Manifold-Weighted Neural Networks"
+        "id": "how-should-we-scale-visual-generation-at-test-time-depth-breadth-and-hybrid-stra",
+        "label": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid S"
       },
       {
-        "id": "context-aware-generative-imputation-for-robust-multimodal-learning-in-missing-mo",
-        "label": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Mo"
+        "id": "badgnn-multi-class-adaptive-and-learnable-graph-backdoor-attack",
+        "label": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack"
       },
       {
-        "id": "aopsi-assisted-on-policy-self-improvement-for-world-action-models",
-        "label": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models"
+        "id": "hive-graph-valued-probabilistic-latent-memory-for-cooperative-multi-agent-langua",
+        "label": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Langu"
       },
       {
-        "id": "mirage-vlm-and-ocr-and-detection-and-segment-and-decide-in-22-mb",
-        "label": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB"
+        "id": "neural-deformable-optimizer-a-learned-iterative-solver-for-cloth-simulation",
+        "label": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
       },
       {
-        "id": "learnings-from-running-an-llm-honeypot-network",
-        "label": "Learnings from running an LLM honeypot network"
+        "id": "jeveration-a-frozen-vision-language-model-512-px-image-as-one-decision",
+        "label": "Jeveration: A frozen vision-language model –> 512 px image as one decision"
       },
       {
-        "id": "show-hn-opsh-a-terminal-ai-assistant-for-linux-servers-over-ssh",
-        "label": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH"
+        "id": "show-hn-frostbyte-a-lightweight-linear-alternative-for-you-and-claude-code",
+        "label": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
       },
       {
-        "id": "openais-cfo-reveals-3b-ad-run-rate-was-annualized-off-one-day",
-        "label": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
+        "id": "show-hn-reduce-agent-cost-without-affecting-perfermance-using-typesafes-jev",
+        "label": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev"
       },
       {
-        "id": "mainline-linux-71-on-the-29-cubie-a7z-dual-4-lane-isp-and-open-npu",
-        "label": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU"
+        "id": "show-hngvx-unprivileged-linux-containers-via-gvisor-macos-windows-android",
+        "label": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+      },
+      {
+        "id": "openrouter-has-gpt-4-and-gpt-35-endpoints-but-they-go-to-gpt-41-mini4o",
+        "label": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o"
       }
     ],
-    "date_bj": "2026-12-07 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-07 18:00:52"
+    "date_bj": "2026-12-08 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-08 20:04:28"
   }
 }
