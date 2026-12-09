@@ -1,0 +1,27 @@
+{
+  "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+  "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept \"fast\". Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp",
+  "url": "http://arxiv.org/abs/2612.13645v1",
+  "authors": [
+    "Sweta Jena",
+    "Shruthi Muthukumar",
+    "Adithya Casichetty Addepalli",
+    "Likhit Bhogadi",
+    "Ronit Jalihal"
+  ],
+  "published": "2026-12-08T18:28:55Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "inference",
+    "benchmark",
+    "multimodal",
+    "vision",
+    "training"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

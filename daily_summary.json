@@ -1,19 +1,26 @@
 {
   "daily_summary": {
-    "date": "2026-12-08",
-    "headline": "今日 AI 情报 · 2026-12-08",
+    "date": "2026-12-09",
+    "headline": "今日 AI 情报 · 2026-12-09",
     "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 融资/投资。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 融资/投资, 桌面/本地化。",
         "evidence": [
           {
-            "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
-            "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agent",
+            "id": "nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+            "title": "Nori launches an AI agent to help families manage their everyday lives",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+            "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "amphionlive-an-open-source-full-duplex-voice-interaction-agent",
+            "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.13684v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -22,36 +29,57 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "今日📱 产品模式方向的核心信号集中在安全/漏洞, AI Agent。",
         "evidence": [
           {
-            "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
-            "title": "Instinct and DoorDash team up for agent-led deliveries",
+            "id": "concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+            "title": "Concept raises $18M to teach AI agents how to be good coworkers",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-            "reason": "里程碑式进展"
+            "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "show-hn-reduce-agent-cost-without-affecting-perfermance-using-typesafes-jev",
-            "title": "Show HN: Reduce agent cost without affecting perfermance using typesaf",
+            "id": "microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out-of-human-contro",
+            "title": "Microsoft calls for AI laws, warning that agents are slipping out of h",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "measuring-how-ai-agents-persuade-and-negotiate-outcome-grounded-process-evaluati",
+            "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Proce",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.13673v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents",
+            "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+            "score": 0.2,
+            "url": "https://github.com/riseandignite/minimail",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "asked-coding-agents-to-record-the-problems-while-working-they-recorded-nothing",
+            "title": "Asked coding agents to record the problems while working, they recorde",
             "score": 0.15,
-            "url": "https://contextwaise.com",
+            "url": "https://news.ycombinator.com/item?id=50805448",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       },
       {
-        "pillar": "💰 商业趋势",
-        "pillar_key": "business",
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
         "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
         "evidence": [
           {
-            "id": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
-            "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+            "id": "noise-schedule-tuning-for-flow-matching",
+            "title": "Noise Schedule Tuning for Flow Matching",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "url": "http://arxiv.org/abs/2612.13634v1",
+            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
@@ -60,151 +88,179 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：Inco AI wants to speed up AI inference u, HIVE: Graph-Valued Probabilistic Latent 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日6条情报涉及AI Agent及相关工具生态。典型项目包括：Concept raises $18M to teach AI agents h, Nori launches an AI agent to help famili, Measuring How AI Agents Persuade and Neg。具体信号：AI Agent, 桌面/本地化。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
       },
       {
         "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日2条情报涉及AI商业动态。包括：QIZ Security raises $19 million Series A, Tesla, SpaceX call off merger over disag。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "body": "今日2条情报涉及AI商业动态。包括：FORGE-Bench: Factory-Oriented Reasoning , When Early Offline Evaluation Rejects Be。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
         "type": "validation",
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 27 | 💰 商业趋势: 1 | 📱 产品模式: 4",
-    "total_items": 32,
-    "high_value_count": 26,
+    "stats": "🤖 技术能力: 29 | 📱 产品模式: 8 | 🔧 工具生态: 2",
+    "total_items": 39,
+    "high_value_count": 34,
     "all_today_ids": [
       {
-        "id": "ask-hn-is-ai-skill-irrelevant",
-        "label": "Ask HN: Is AI \"Skill\" Irrelevant?"
+        "id": "on-donald-knuths-lecture-claude-and-the-art-of-computer-programming",
+        "label": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
       },
       {
-        "id": "alpöge-claims-proofs-for-abc-vojta-and-other-major-number-theory-conjectures",
-        "label": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures"
+        "id": "local-llm-development-is-here",
+        "label": "Local LLM development is here?"
       },
       {
-        "id": "little-snitch-7-is-available",
-        "label": "Little Snitch 7 is available"
+        "id": "un-cri-de-cœur-chiffré-restricting-llm-usage-for-cryptography-research-is-bad",
+        "label": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
       },
       {
-        "id": "critical-vulnerability-chain-in-teamviewer-clients",
-        "label": "Critical Vulnerability Chain in TeamViewer Clients"
+        "id": "state-of-ai-2026",
+        "label": "State of AI, 2026"
       },
       {
-        "id": "cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-        "label": "Cohere updates its open-source transcription model, launches a nano version"
+        "id": "i-am-curious-about-the-anti-ai-motivations",
+        "label": "I am curious about the anti-AI motivations"
       },
       {
-        "id": "qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of",
-        "label": "QIZ Security raises $19 million Series A, promising better encryption in a time"
+        "id": "copilot-fusion",
+        "label": "Copilot Fusion"
       },
       {
-        "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
-        "label": "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
+        "id": "anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encrypti",
+        "label": "Anthropic bans use of Claude to research vulnerabilities in widely used encrypti"
       },
       {
-        "id": "cohere-transcribe-2-open-weight-speech-recognition",
-        "label": "Cohere Transcribe 2: Open-Weight Speech Recognition"
+        "id": "concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+        "label": "Concept raises $18M to teach AI agents how to be good coworkers"
       },
       {
-        "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
-        "label": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+        "id": "the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted",
+        "label": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted"
       },
       {
-        "id": "nvidia8217s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-        "label": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch"
+        "id": "roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+        "label": "Roblox brings its AI game creation tool Build to the US"
       },
       {
-        "id": "suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
-        "label": "Suno wants to redefine what counts as AI-generated music with new label"
+        "id": "elon-musk8217s-tesla-spacex-mega-merger-was-never-going-to-add-up",
+        "label": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up"
       },
       {
-        "id": "tesla-spacex-call-off-merger-over-disagreements-on-valuation",
-        "label": "Tesla, SpaceX call off merger over disagreements on valuation"
+        "id": "nothing8217s-199-notetaking-earbuds-are-the-company8217s-first-bet-at-ai-product",
+        "label": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI"
       },
       {
-        "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
-        "label": "Instinct and DoorDash team up for agent-led deliveries"
+        "id": "quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
+        "label": "Quiver debuts a newsreader that uses AI to organize articles by topic"
       },
       {
-        "id": "openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal",
-        "label": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal"
+        "id": "grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+        "label": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million"
       },
       {
-        "id": "learning-one-decision-tree-across-survival-prediction-horizons",
-        "label": "Learning One Decision Tree Across Survival Prediction Horizons"
+        "id": "cloudflare-cli-cf-10-is-now-generally-available",
+        "label": "Cloudflare CLI (cf) 1.0 is now generally available"
       },
       {
-        "id": "credit-without-context-rethinking-execution-accuracy-in-retrieval-augmented-text",
-        "label": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Tex"
+        "id": "google8217s-nano-banana-3-adds-layers-to-take-on-pro-image-editing",
+        "label": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing"
       },
       {
-        "id": "imitation-imports-a-teachers-mistakes-selection-entrenches-the-students-own",
-        "label": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
+        "id": "us-charges-3-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+        "label": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
       },
       {
-        "id": "the-ai-efficient-market-hypothesis-ensemble-arbitrage-and-model-monoculture",
-        "label": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture"
+        "id": "interesting-fact-nvidia-took-enron8217s-place-on-the-s038p-500",
+        "label": "Interesting fact: Nvidia took Enron&#8217;s place on the S&#038;P 500"
       },
       {
-        "id": "pointsplatv2-query-based-feed-forward-4d-gaussian-reconstruction",
-        "label": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction"
+        "id": "canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+        "label": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
       },
       {
-        "id": "data-aware-inductive-miner-extended-version",
-        "label": "Data-Aware Inductive Miner (Extended Version)"
+        "id": "nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+        "label": "Nvidia keeps finding out about chip diversion from journalists"
       },
       {
-        "id": "mednav-navigating-guideline-graphs-for-evidence-grounded-surgical-procedure-codi",
-        "label": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Cod"
+        "id": "microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out-of-human-contro",
+        "label": "Microsoft calls for AI laws, warning that agents are slipping out of human contr"
       },
       {
-        "id": "action-decision-models-for-computer-use",
-        "label": "Action Decision Models for Computer Use"
+        "id": "nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+        "label": "Nori launches an AI agent to help families manage their everyday lives"
       },
       {
-        "id": "evatalk-accurate-and-diverse-speech-driven-3d-facial-animation-synthesis-with-em",
-        "label": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with E"
+        "id": "noise-schedule-tuning-for-flow-matching",
+        "label": "Noise Schedule Tuning for Flow Matching"
       },
       {
-        "id": "how-should-we-scale-visual-generation-at-test-time-depth-breadth-and-hybrid-stra",
-        "label": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid S"
+        "id": "the-g-equivariant-gromov-wasserstein-distance",
+        "label": "The $G$--Equivariant Gromov--Wasserstein distance"
       },
       {
-        "id": "badgnn-multi-class-adaptive-and-learnable-graph-backdoor-attack",
-        "label": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack"
+        "id": "forge-bench-factory-oriented-reasoning-and-generation-evaluation-for-industrial",
+        "label": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial"
       },
       {
-        "id": "hive-graph-valued-probabilistic-latent-memory-for-cooperative-multi-agent-langua",
-        "label": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Langu"
+        "id": "measuring-how-ai-agents-persuade-and-negotiate-outcome-grounded-process-evaluati",
+        "label": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluat"
       },
       {
-        "id": "neural-deformable-optimizer-a-learned-iterative-solver-for-cloth-simulation",
-        "label": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation"
+        "id": "controlling-robot-behavior-at-inference-time-weights-based-sae-steering-in-visio",
+        "label": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Visi"
       },
       {
-        "id": "jeveration-a-frozen-vision-language-model-512-px-image-as-one-decision",
-        "label": "Jeveration: A frozen vision-language model –> 512 px image as one decision"
+        "id": "multitask-every-region-all-at-once-region-conditioned-simulation-based-inference",
+        "label": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Infere"
       },
       {
-        "id": "show-hn-frostbyte-a-lightweight-linear-alternative-for-you-and-claude-code",
-        "label": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code"
+        "id": "why-does-deep-learning-generalize-coherent-fitting",
+        "label": "Why Does Deep Learning Generalize? Coherent Fitting"
       },
       {
-        "id": "show-hn-reduce-agent-cost-without-affecting-perfermance-using-typesafes-jev",
-        "label": "Show HN: Reduce agent cost without affecting perfermance using typesafe's Jev"
+        "id": "oscp-ordered-state-change-prediction-for-reinforcement-learning-of-agents",
+        "label": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"
       },
       {
-        "id": "show-hngvx-unprivileged-linux-containers-via-gvisor-macos-windows-android",
-        "label": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)"
+        "id": "amphionlive-an-open-source-full-duplex-voice-interaction-agent",
+        "label": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
       },
       {
-        "id": "openrouter-has-gpt-4-and-gpt-35-endpoints-but-they-go-to-gpt-41-mini4o",
-        "label": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o"
+        "id": "are-correct-causal-answers-decodable-even-when-model-behavior-is-weak",
+        "label": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?"
+      },
+      {
+        "id": "when-early-offline-evaluation-rejects-better-conversion-models",
+        "label": "When Early Offline Evaluation Rejects Better Conversion Models"
+      },
+      {
+        "id": "program2video-visual-programs-as-a-unified-vocabulary-for-controllable-video-gen",
+        "label": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Ge"
+      },
+      {
+        "id": "our-policy-now-prohibits-using-claude-to-research-ways-to-break-cryptography",
+        "label": "Our policy now prohibits using Claude to research ways to break cryptography"
+      },
+      {
+        "id": "chrome-switched-config-signing-from-p-256-to-hybrid-post-quantum-mldsa-and-p-256",
+        "label": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
+      },
+      {
+        "id": "show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents",
+        "label": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents"
+      },
+      {
+        "id": "asked-coding-agents-to-record-the-problems-while-working-they-recorded-nothing",
+        "label": "Asked coding agents to record the problems while working, they recorded nothing"
+      },
+      {
+        "id": "daemonlessio-over-160-native-freebsd-oci-containers",
+        "label": "Daemonless.io: Over 160 native FreeBSD OCI containers"
       }
     ],
-    "date_bj": "2026-12-08 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-08 20:04:28"
+    "date_bj": "2026-12-09 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-09 16:05:35"
   }
 }

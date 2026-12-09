@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-08T20:05:07.820926+08:00",
-  "days_analyzed": 196,
+  "generated_at": "2026-12-09T16:06:14.030224+08:00",
+  "days_analyzed": 197,
   "pillar_trends": {
     "capabilities": {
-      "trend": "stable",
-      "delta": 0,
-      "current": 1,
-      "previous": 1,
-      "has_data": true
-    },
-    "patterns": {
       "trend": "up",
       "delta": 1,
       "current": 2,
       "previous": 1,
       "has_data": true
     },
+    "patterns": {
+      "trend": "up",
+      "delta": 3,
+      "current": 5,
+      "previous": 2,
+      "has_data": true
+    },
     "ecosystem": {
+      "trend": "up",
+      "delta": 1,
+      "current": 1,
+      "previous": 0,
+      "has_data": true
+    },
+    "business": {
       "trend": "down",
       "delta": -1,
       "current": 0,
       "previous": 1,
       "has_data": false
-    },
-    "business": {
-      "trend": "stable",
-      "delta": 0,
-      "current": 1,
-      "previous": 1,
-      "has_data": true
     }
   },
   "narrative_chains": [
@@ -129,7 +129,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "instances": [
         {
@@ -2763,6 +2764,30 @@
               "pillar": "capabilities"
             }
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "AI Agent 工具链与协作流程快速成熟",
+          "body": "今日6条情报涉及AI Agent及相关工具生态。典型项目包括：Concept raises $18M to teach AI agents h, Nori launches an AI agent to help famili, Measuring How AI Agents Persuade and Neg。具体信号：AI Agent, 桌面/本地化。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+          "type": "paradigm_shift",
+          "evidence": [
+            {
+              "id": "nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+              "title": "Nori launches an AI agent to help families manage their everyday lives",
+              "score": 0.3,
+              "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            },
+            {
+              "id": "amphionlive-an-open-source-full-duplex-voice-interaction-agent",
+              "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.13684v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -2856,7 +2881,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
       "instances": [
         {
@@ -4451,6 +4477,22 @@
               "pillar": "business"
             }
           ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "AI商业动态：资本与市场持续升温",
+          "body": "今日2条情报涉及AI商业动态。包括：FORGE-Bench: Factory-Oriented Reasoning , When Early Offline Evaluation Rejects Be。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+          "type": "validation",
+          "evidence": [
+            {
+              "id": "noise-schedule-tuning-for-flow-matching",
+              "title": "Noise Schedule Tuning for Flow Matching",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.13634v1",
+              "reason": "里程碑式进展",
+              "pillar": "ecosystem"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -5738,5 +5780,5 @@
   ],
   "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-08**（196天），累计 **5677** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：📱 产品模式呈上升趋势"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-09**（197天），累计 **5716** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：🤖 技术能力呈上升趋势；📱 产品模式呈上升趋势；🔧 工具生态呈上升趋势"
 }

@@ -1,0 +1,25 @@
+{
+  "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+  "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately optimizing the region itself, despite all three coming from the same simulation and statistics. We introduce a region-aware framework that conditions a shared backbone on the signal region definition, so that signal detection, parameter inference, and region ranking come from a single model. This is amortized over both candidate regions and candidate parameters, so a single trained model serves any in-distribution candidate region without retraining. Its backbone also provides a starting point that can be adapted to a chosen region by fine-tuning with far less data than training from scratch. We test the approach on an idealized Gaussian bump-hunt, and on a more realistic non-resonant mono-jet dark matter search at the Large Hadron Collider. These results thus motivate a unified learning approach with collider simulations as we head towards building a foundation model for collider analysis in the near future.",
+  "url": "http://arxiv.org/abs/2612.13657v1",
+  "authors": [
+    "Yong Sheng Koay",
+    "Thorsten Glüsenkamp",
+    "Stefano Moretti",
+    "Prashant Singh"
+  ],
+  "published": "2026-12-08T18:38:55Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "inference",
+    "fine-tuning",
+    "training",
+    "parameter"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

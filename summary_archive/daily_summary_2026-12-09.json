@@ -1,0 +1,266 @@
+{
+  "daily_summary": {
+    "date": "2026-12-09",
+    "headline": "今日 AI 情报 · 2026-12-09",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 融资/投资, 桌面/本地化。",
+        "evidence": [
+          {
+            "id": "nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+            "title": "Nori launches an AI agent to help families manage their everyday lives",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "amphionlive-an-open-source-full-duplex-voice-interaction-agent",
+            "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.13684v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向的核心信号集中在安全/漏洞, AI Agent。",
+        "evidence": [
+          {
+            "id": "concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+            "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out-of-human-contro",
+            "title": "Microsoft calls for AI laws, warning that agents are slipping out of h",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "measuring-how-ai-agents-persuade-and-negotiate-outcome-grounded-process-evaluati",
+            "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Proce",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.13673v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents",
+            "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+            "score": 0.2,
+            "url": "https://github.com/riseandignite/minimail",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "asked-coding-agents-to-record-the-problems-while-working-they-recorded-nothing",
+            "title": "Asked coding agents to record the problems while working, they recorde",
+            "score": 0.15,
+            "url": "https://news.ycombinator.com/item?id=50805448",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
+          {
+            "id": "noise-schedule-tuning-for-flow-matching",
+            "title": "Noise Schedule Tuning for Flow Matching",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.13634v1",
+            "reason": "里程碑式进展"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日6条情报涉及AI Agent及相关工具生态。典型项目包括：Concept raises $18M to teach AI agents h, Nori launches an AI agent to help famili, Measuring How AI Agents Persuade and Neg。具体信号：AI Agent, 桌面/本地化。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日2条情报涉及AI商业动态。包括：FORGE-Bench: Factory-Oriented Reasoning , When Early Offline Evaluation Rejects Be。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 29 | 📱 产品模式: 8 | 🔧 工具生态: 2",
+    "total_items": 39,
+    "high_value_count": 34,
+    "all_today_ids": [
+      {
+        "id": "on-donald-knuths-lecture-claude-and-the-art-of-computer-programming",
+        "label": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
+      },
+      {
+        "id": "local-llm-development-is-here",
+        "label": "Local LLM development is here?"
+      },
+      {
+        "id": "un-cri-de-cœur-chiffré-restricting-llm-usage-for-cryptography-research-is-bad",
+        "label": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
+      },
+      {
+        "id": "state-of-ai-2026",
+        "label": "State of AI, 2026"
+      },
+      {
+        "id": "i-am-curious-about-the-anti-ai-motivations",
+        "label": "I am curious about the anti-AI motivations"
+      },
+      {
+        "id": "copilot-fusion",
+        "label": "Copilot Fusion"
+      },
+      {
+        "id": "anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encrypti",
+        "label": "Anthropic bans use of Claude to research vulnerabilities in widely used encrypti"
+      },
+      {
+        "id": "concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+        "label": "Concept raises $18M to teach AI agents how to be good coworkers"
+      },
+      {
+        "id": "the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted",
+        "label": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted"
+      },
+      {
+        "id": "roblox-brings-its-ai-game-creation-tool-build-to-the-us",
+        "label": "Roblox brings its AI game creation tool Build to the US"
+      },
+      {
+        "id": "elon-musk8217s-tesla-spacex-mega-merger-was-never-going-to-add-up",
+        "label": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up"
+      },
+      {
+        "id": "nothing8217s-199-notetaking-earbuds-are-the-company8217s-first-bet-at-ai-product",
+        "label": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI"
+      },
+      {
+        "id": "quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic",
+        "label": "Quiver debuts a newsreader that uses AI to organize articles by topic"
+      },
+      {
+        "id": "grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+        "label": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million"
+      },
+      {
+        "id": "cloudflare-cli-cf-10-is-now-generally-available",
+        "label": "Cloudflare CLI (cf) 1.0 is now generally available"
+      },
+      {
+        "id": "google8217s-nano-banana-3-adds-layers-to-take-on-pro-image-editing",
+        "label": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing"
+      },
+      {
+        "id": "us-charges-3-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+        "label": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed"
+      },
+      {
+        "id": "interesting-fact-nvidia-took-enron8217s-place-on-the-s038p-500",
+        "label": "Interesting fact: Nvidia took Enron&#8217;s place on the S&#038;P 500"
+      },
+      {
+        "id": "canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+        "label": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
+      },
+      {
+        "id": "nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+        "label": "Nvidia keeps finding out about chip diversion from journalists"
+      },
+      {
+        "id": "microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out-of-human-contro",
+        "label": "Microsoft calls for AI laws, warning that agents are slipping out of human contr"
+      },
+      {
+        "id": "nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives",
+        "label": "Nori launches an AI agent to help families manage their everyday lives"
+      },
+      {
+        "id": "noise-schedule-tuning-for-flow-matching",
+        "label": "Noise Schedule Tuning for Flow Matching"
+      },
+      {
+        "id": "the-g-equivariant-gromov-wasserstein-distance",
+        "label": "The $G$--Equivariant Gromov--Wasserstein distance"
+      },
+      {
+        "id": "forge-bench-factory-oriented-reasoning-and-generation-evaluation-for-industrial",
+        "label": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial"
+      },
+      {
+        "id": "measuring-how-ai-agents-persuade-and-negotiate-outcome-grounded-process-evaluati",
+        "label": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluat"
+      },
+      {
+        "id": "controlling-robot-behavior-at-inference-time-weights-based-sae-steering-in-visio",
+        "label": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Visi"
+      },
+      {
+        "id": "multitask-every-region-all-at-once-region-conditioned-simulation-based-inference",
+        "label": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Infere"
+      },
+      {
+        "id": "why-does-deep-learning-generalize-coherent-fitting",
+        "label": "Why Does Deep Learning Generalize? Coherent Fitting"
+      },
+      {
+        "id": "oscp-ordered-state-change-prediction-for-reinforcement-learning-of-agents",
+        "label": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents"
+      },
+      {
+        "id": "amphionlive-an-open-source-full-duplex-voice-interaction-agent",
+        "label": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
+      },
+      {
+        "id": "are-correct-causal-answers-decodable-even-when-model-behavior-is-weak",
+        "label": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?"
+      },
+      {
+        "id": "when-early-offline-evaluation-rejects-better-conversion-models",
+        "label": "When Early Offline Evaluation Rejects Better Conversion Models"
+      },
+      {
+        "id": "program2video-visual-programs-as-a-unified-vocabulary-for-controllable-video-gen",
+        "label": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Ge"
+      },
+      {
+        "id": "our-policy-now-prohibits-using-claude-to-research-ways-to-break-cryptography",
+        "label": "Our policy now prohibits using Claude to research ways to break cryptography"
+      },
+      {
+        "id": "chrome-switched-config-signing-from-p-256-to-hybrid-post-quantum-mldsa-and-p-256",
+        "label": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256"
+      },
+      {
+        "id": "show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents",
+        "label": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents"
+      },
+      {
+        "id": "asked-coding-agents-to-record-the-problems-while-working-they-recorded-nothing",
+        "label": "Asked coding agents to record the problems while working, they recorded nothing"
+      },
+      {
+        "id": "daemonlessio-over-160-native-freebsd-oci-containers",
+        "label": "Daemonless.io: Over 160 native FreeBSD OCI containers"
+      }
+    ],
+    "date_bj": "2026-12-09 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-09 16:05:35"
+  }
+}
