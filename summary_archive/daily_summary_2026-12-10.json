@@ -1,0 +1,203 @@
+{
+  "daily_summary": {
+    "date": "2026-12-10",
+    "headline": "今日 AI 情报 · 2026-12-10",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
+          {
+            "id": "solitaire-shows-ads-on-windows-11-charges-1999-a-year-to-remove-them",
+            "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove the",
+            "score": 0.46,
+            "url": "https://news.ycombinator.com/item?id=50825765",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "evidence": [
+          {
+            "id": "agentphone-raises-45m-to-give-ai-agents-their-own-phone-numbers",
+            "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "as-google-launches-its-ai-agent-8216minis8217-meta8217s-muse-comes-to-messenger",
+            "title": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "AI工具链从通用走向垂直专业化。该方向的具体信号：基础设施, 融资/投资。",
+        "evidence": [
+          {
+            "id": "ais-jevons-paradox-may-be-losing-steam",
+            "title": "AI’s Jevons paradox may be losing steam",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+            "reason": "里程碑式进展"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向的核心信号集中在融资/投资。",
+        "evidence": [
+          {
+            "id": "ai-drug-discovery-startup-valkai-hits-15b-valuation-after-checks-from-sequoia-in",
+            "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks fro",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：AgentPhone raises $4.5M to give AI agent, As Google launches its AI agent &#8216;m。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI工具链从通用走向垂直专业化",
+        "body": "今日2条情报涉及AI工具链与基础设施。包括：AI’s Jevons paradox may be losing steam, Billionaire investor Chamath Palihapitiy。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
+        "type": "maturation",
+        "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日3条情报涉及AI商业动态。包括：Reflection Robotics&#8217; new model aim, AI drug discovery startup Valkai hits $1, Founder who sold Fig to Amazon raises $4。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 17 | 🔧 工具生态: 3 | 📱 产品模式: 4 | 💰 商业趋势: 1",
+    "total_items": 25,
+    "high_value_count": 23,
+    "all_today_ids": [
+      {
+        "id": "solitaire-shows-ads-on-windows-11-charges-1999-a-year-to-remove-them",
+        "label": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them"
+      },
+      {
+        "id": "anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems",
+        "label": "Anthropic tries to block Claude from being used to crack security systems"
+      },
+      {
+        "id": "after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+        "label": "After Oakland installed classroom air purifiers, kids missed less school"
+      },
+      {
+        "id": "theta-a-foundation-model-trained-on-neural-network-weights-directly",
+        "label": "Theta – A foundation model trained on neural network weights directly"
+      },
+      {
+        "id": "lyogavinairllm",
+        "label": "lyogavin/airllm"
+      },
+      {
+        "id": "kimi-k31-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "label": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+      },
+      {
+        "id": "how-much-water-and-electricity-does-ai-use",
+        "label": "How much water and electricity does AI use?"
+      },
+      {
+        "id": "ais-jevons-paradox-may-be-losing-steam",
+        "label": "AI’s Jevons paradox may be losing steam"
+      },
+      {
+        "id": "former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+        "label": "Former product chief at X launches trust infrastructure startup called Foil"
+      },
+      {
+        "id": "chatgpt-is-once-again-apple8217s-most-downloaded-free-iphone-app-in-the-us",
+        "label": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US"
+      },
+      {
+        "id": "reflection-robotics8217-new-model-aims-to-one-shot-electronics-manufacturing",
+        "label": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing"
+      },
+      {
+        "id": "nvidia-has-reduced-ceo-jensen-huang8217s-salary-to-1",
+        "label": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1"
+      },
+      {
+        "id": "world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robot",
+        "label": "World Mechanics launches with $30 million to peer inside the AI that powers robo"
+      },
+      {
+        "id": "ai-drug-discovery-startup-valkai-hits-15b-valuation-after-checks-from-sequoia-in",
+        "label": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia,"
+      },
+      {
+        "id": "agentphone-raises-45m-to-give-ai-agents-their-own-phone-numbers",
+        "label": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+      },
+      {
+        "id": "this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-four-days-and",
+        "label": "This tiny pink gadget from Amazon listened to my conversations for four days, an"
+      },
+      {
+        "id": "billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai",
+        "label": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI"
+      },
+      {
+        "id": "as-google-launches-its-ai-agent-8216minis8217-meta8217s-muse-comes-to-messenger",
+        "label": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to"
+      },
+      {
+        "id": "google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-yo",
+        "label": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help y"
+      },
+      {
+        "id": "founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+        "label": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses"
+      },
+      {
+        "id": "claude8217s-new-explore-page-will-let-you-find-artifacts-created-by-your-colleag",
+        "label": "Claude&#8217;s new explore page will let you find artifacts created by your coll"
+      },
+      {
+        "id": "senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republi",
+        "label": "Senator Hawley introduces a data center moratorium bill, the first from a Republ"
+      },
+      {
+        "id": "safe-deployment-time-learning-from-untrusted-users",
+        "label": "Safe Deployment-Time Learning from Untrusted Users"
+      },
+      {
+        "id": "show-hn-a-modeling-kernel-for-architecture-based-on-paper-surfaces-built-solo",
+        "label": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo"
+      },
+      {
+        "id": "spaceballs-the-new-one-teaser-trailer-video",
+        "label": "Spaceballs: The New One – Teaser Trailer [video]"
+      }
+    ],
+    "date_bj": "2026-12-10 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-10 08:04:58"
+  }
+}

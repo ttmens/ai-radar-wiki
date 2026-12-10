@@ -7174,3 +7174,30 @@
 - create: nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives.md
 - create: nothing8217s-199-notetaking-earbuds-are-the-company8217s-first-bet-at-ai-product.md
 - create: show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.md
+
+## [2026-12-10 08:05] sync v3 | 100 new | pillars: {'patterns': 34, 'ecosystem': 17, 'capabilities': 48, 'business': 1}
+- create: lyogavinairllm.md
+- create: safe-deployment-time-learning-from-untrusted-users.md
+- create: after-oakland-installed-classroom-air-purifiers-kids-missed-less-school.md
+- create: how-much-water-and-electricity-does-ai-use.md
+- create: theta-a-foundation-model-trained-on-neural-network-weights-directly.md
+- create: kimi-k31-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges.md
+- create: anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems.md
+- create: spaceballs-the-new-one-teaser-trailer-video.md
+- create: solitaire-shows-ads-on-windows-11-charges-1999-a-year-to-remove-them.md
+- create: former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil.md
+- create: ai-drug-discovery-startup-valkai-hits-15b-valuation-after-checks-from-sequoia-in.md
+- create: nvidia-has-reduced-ceo-jensen-huang8217s-salary-to-1.md
+- create: world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robot.md
+- create: senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republi.md
+- create: ais-jevons-paradox-may-be-losing-steam.md
+- create: claude8217s-new-explore-page-will-let-you-find-artifacts-created-by-your-colleag.md
+- create: as-google-launches-its-ai-agent-8216minis8217-meta8217s-muse-comes-to-messenger.md
+- create: chatgpt-is-once-again-apple8217s-most-downloaded-free-iphone-app-in-the-us.md
+- create: founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses.md
+- create: billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai.md
+- create: agentphone-raises-45m-to-give-ai-agents-their-own-phone-numbers.md
+- create: google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-yo.md
+- create: this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-four-days-and.md
+- create: reflection-robotics8217-new-model-aims-to-one-shot-electronics-manufacturing.md
+- create: show-hn-a-modeling-kernel-for-architecture-based-on-paper-surfaces-built-solo.md
