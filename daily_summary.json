@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-10",
-    "headline": "今日 AI 情报 · 2026-12-10",
-    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "date": "2026-12-11",
+    "headline": "今日 AI 情报 · 2026-12-11",
+    "overview": "AI商业动态：资本与市场持续升温",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞, AI Agent。",
         "evidence": [
           {
-            "id": "solitaire-shows-ads-on-windows-11-charges-1999-a-year-to-remove-them",
-            "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove the",
-            "score": 0.46,
-            "url": "https://news.ycombinator.com/item?id=50825765",
+            "id": "aha-3d-3d-based-feedback-and-refinement-loop-for-agentic-real2sim",
+            "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.15487v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -22,36 +22,14 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "agentphone-raises-45m-to-give-ai-agents-their-own-phone-numbers",
-            "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+            "id": "sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+            "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
             "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "as-google-launches-its-ai-agent-8216minis8217-meta8217s-muse-comes-to-messenger",
-            "title": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "🔧 工具生态",
-        "pillar_key": "ecosystem",
-        "insight": "AI工具链从通用走向垂直专业化。该方向的具体信号：基础设施, 融资/投资。",
-        "evidence": [
-          {
-            "id": "ais-jevons-paradox-may-be-losing-steam",
-            "title": "AI’s Jevons paradox may be losing steam",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
@@ -59,13 +37,13 @@
       {
         "pillar": "💰 商业趋势",
         "pillar_key": "business",
-        "insight": "今日💰 商业趋势方向的核心信号集中在融资/投资。",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
         "evidence": [
           {
-            "id": "ai-drug-discovery-startup-valkai-hits-15b-valuation-after-checks-from-sequoia-in",
-            "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks fro",
+            "id": "palantir-alums-hit-135b-valuation-betting-on-what-ai-coding-tools-miss",
+            "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools mi",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+            "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -74,130 +52,126 @@
     ],
     "narratives": [
       {
-        "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：AgentPhone raises $4.5M to give AI agent, As Google launches its AI agent &#8216;m。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
-        "type": "paradigm_shift",
-        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
-      },
-      {
-        "title": "AI工具链从通用走向垂直专业化",
-        "body": "今日2条情报涉及AI工具链与基础设施。包括：AI’s Jevons paradox may be losing steam, Billionaire investor Chamath Palihapitiy。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
-        "type": "maturation",
-        "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
-      },
-      {
         "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日3条情报涉及AI商业动态。包括：Reflection Robotics&#8217; new model aim, AI drug discovery startup Valkai hits $1, Founder who sold Fig to Amazon raises $4。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "body": "今日1条情报涉及AI商业动态。包括：Palantir alums hit $1.35B valuation bett。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
         "type": "validation",
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 17 | 🔧 工具生态: 3 | 📱 产品模式: 4 | 💰 商业趋势: 1",
-    "total_items": 25,
-    "high_value_count": 23,
+    "stats": "🤖 技术能力: 23 | 📱 产品模式: 3 | 💰 商业趋势: 1",
+    "total_items": 27,
+    "high_value_count": 26,
     "all_today_ids": [
       {
-        "id": "solitaire-shows-ads-on-windows-11-charges-1999-a-year-to-remove-them",
-        "label": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them"
+        "id": "a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf",
+        "label": "A bill to provide for federal oversight of frontier AI [pdf]"
       },
       {
-        "id": "anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems",
-        "label": "Anthropic tries to block Claude from being used to crack security systems"
+        "id": "ccch1mneyyydsh-go",
+        "label": "ccch1mneyyy/dsh-Go"
       },
       {
-        "id": "after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
-        "label": "After Oakland installed classroom air purifiers, kids missed less school"
+        "id": "metas-universal-brain-model-one-encoder-for-five-brain-devices-113k-hours",
+        "label": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
       },
       {
-        "id": "theta-a-foundation-model-trained-on-neural-network-weights-directly",
-        "label": "Theta – A foundation model trained on neural network weights directly"
+        "id": "cisco-secure-email-gateway-unauthenticated-root-rce-under-active-exploitation",
+        "label": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation"
       },
       {
-        "id": "lyogavinairllm",
-        "label": "lyogavin/airllm"
+        "id": "vevo-is-ending-operations-but-the-music-videos-will-remain",
+        "label": "Vevo Is Ending Operations, but the Music Videos Will Remain"
       },
       {
-        "id": "kimi-k31-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-        "label": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+        "id": "nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
+        "label": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
       },
       {
-        "id": "how-much-water-and-electricity-does-ai-use",
-        "label": "How much water and electricity does AI use?"
+        "id": "oil-wells-hidden-in-plain-sight-in-la",
+        "label": "Oil Wells Hidden in Plain Sight in L.A"
       },
       {
-        "id": "ais-jevons-paradox-may-be-losing-steam",
-        "label": "AI’s Jevons paradox may be losing steam"
+        "id": "sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+        "label": "Sunflower’s AI email app is designed to make your inbox a calmer place"
       },
       {
-        "id": "former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-        "label": "Former product chief at X launches trust infrastructure startup called Foil"
+        "id": "unbricking-six-google-wifi-pucks-for-7-by-rubberducking-claude-past-every-wall",
+        "label": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
       },
       {
-        "id": "chatgpt-is-once-again-apple8217s-most-downloaded-free-iphone-app-in-the-us",
-        "label": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US"
+        "id": "palantir-alums-hit-135b-valuation-betting-on-what-ai-coding-tools-miss",
+        "label": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
       },
       {
-        "id": "reflection-robotics8217-new-model-aims-to-one-shot-electronics-manufacturing",
-        "label": "Reflection Robotics&#8217; new model aims to one-shot electronics manufacturing"
+        "id": "muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+        "label": "Muse now integrates with Adobe, HubSpot, and more business platforms"
       },
       {
-        "id": "nvidia-has-reduced-ceo-jensen-huang8217s-salary-to-1",
-        "label": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1"
+        "id": "nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+        "label": "Nvidia just issued a slew of new warnings about problems with its business"
       },
       {
-        "id": "world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robot",
-        "label": "World Mechanics launches with $30 million to peer inside the AI that powers robo"
+        "id": "google-translate-engineer-resigns-in-protest-of-ai-recursive-self-improvement",
+        "label": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement"
       },
       {
-        "id": "ai-drug-discovery-startup-valkai-hits-15b-valuation-after-checks-from-sequoia-in",
-        "label": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia,"
+        "id": "nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+        "label": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
       },
       {
-        "id": "agentphone-raises-45m-to-give-ai-agents-their-own-phone-numbers",
-        "label": "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+        "id": "training-llms-to-guide-research-by-studying-ai-research-papers",
+        "label": "Training LLMs to Guide Research by Studying AI Research Papers"
       },
       {
-        "id": "this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-four-days-and",
-        "label": "This tiny pink gadget from Amazon listened to my conversations for four days, an"
+        "id": "aha-3d-3d-based-feedback-and-refinement-loop-for-agentic-real2sim",
+        "label": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim"
       },
       {
-        "id": "billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai",
-        "label": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI"
+        "id": "lets-fail-step-by-step-better-contrastive-distillation-with-reliable-worse-teach",
+        "label": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Tea"
       },
       {
-        "id": "as-google-launches-its-ai-agent-8216minis8217-meta8217s-muse-comes-to-messenger",
-        "label": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to"
+        "id": "π2-flow-analyzing-and-improving-π-flow",
+        "label": "$π^2$-Flow: Analyzing and Improving $π$-Flow"
       },
       {
-        "id": "google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-yo",
-        "label": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help y"
+        "id": "mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-co-design",
+        "label": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Desig"
       },
       {
-        "id": "founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
-        "label": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses"
+        "id": "cleer-text-an-empirical-framework-for-estimating-closed-model-inference-energy-f",
+        "label": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy"
       },
       {
-        "id": "claude8217s-new-explore-page-will-let-you-find-artifacts-created-by-your-colleag",
-        "label": "Claude&#8217;s new explore page will let you find artifacts created by your coll"
+        "id": "pretraining-generalizable-optimizers-for-constrained-multi-objective-optimizatio",
+        "label": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimizatio"
       },
       {
-        "id": "senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republi",
-        "label": "Senator Hawley introduces a data center moratorium bill, the first from a Republ"
+        "id": "can-language-models-learn-from-failures-alone-at-test-time",
+        "label": "Can Language Models Learn from Failures Alone at Test Time?"
       },
       {
-        "id": "safe-deployment-time-learning-from-untrusted-users",
-        "label": "Safe Deployment-Time Learning from Untrusted Users"
+        "id": "time-domain-similarity-search-on-a-reconfigurable-cam-with-latch-based-top-1-and",
+        "label": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and"
       },
       {
-        "id": "show-hn-a-modeling-kernel-for-architecture-based-on-paper-surfaces-built-solo",
-        "label": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo"
+        "id": "proof-or-hack-hacks-are-contagious-intelligence-is-less-so",
+        "label": "Proof or Hack? Hacks are Contagious, Intelligence is Less So"
       },
       {
-        "id": "spaceballs-the-new-one-teaser-trailer-video",
-        "label": "Spaceballs: The New One – Teaser Trailer [video]"
+        "id": "on-the-science-of-autonomous-research-and-discovery-i",
+        "label": "On the science of autonomous research and discovery I"
+      },
+      {
+        "id": "phycoder-physical-coding-model-via-efficient-reinforcement-learning-for-generali",
+        "label": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for General"
+      },
+      {
+        "id": "simplefold2-efficient-biomolecular-co-folding-with-transformers",
+        "label": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers"
       }
     ],
-    "date_bj": "2026-12-10 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-10 08:04:58"
+    "date_bj": "2026-12-11 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-11 00:05:40"
   }
 }

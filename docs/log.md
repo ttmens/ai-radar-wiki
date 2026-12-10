@@ -7201,3 +7201,32 @@
 - create: this-tiny-pink-gadget-from-amazon-listened-to-my-conversations-for-four-days-and.md
 - create: reflection-robotics8217-new-model-aims-to-one-shot-electronics-manufacturing.md
 - create: show-hn-a-modeling-kernel-for-architecture-based-on-paper-surfaces-built-solo.md
+
+## [2026-12-11 00:06] sync v3 | 27 new | pillars: {'patterns': 4, 'capabilities': 22, 'business': 1}
+- create: ccch1mneyyydsh-go.md
+- create: lets-fail-step-by-step-better-contrastive-distillation-with-reliable-worse-teach.md
+- create: on-the-science-of-autonomous-research-and-discovery-i.md
+- create: aha-3d-3d-based-feedback-and-refinement-loop-for-agentic-real2sim.md
+- create: cleer-text-an-empirical-framework-for-estimating-closed-model-inference-energy-f.md
+- create: phycoder-physical-coding-model-via-efficient-reinforcement-learning-for-generali.md
+- create: mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-co-design.md
+- create: proof-or-hack-hacks-are-contagious-intelligence-is-less-so.md
+- create: time-domain-similarity-search-on-a-reconfigurable-cam-with-latch-based-top-1-and.md
+- create: pretraining-generalizable-optimizers-for-constrained-multi-objective-optimizatio.md
+- create: training-llms-to-guide-research-by-studying-ai-research-papers.md
+- create: can-language-models-learn-from-failures-alone-at-test-time.md
+- create: π2-flow-analyzing-and-improving-π-flow.md
+- create: vevo-is-ending-operations-but-the-music-videos-will-remain.md
+- create: unbricking-six-google-wifi-pucks-for-7-by-rubberducking-claude-past-every-wall.md
+- create: metas-universal-brain-model-one-encoder-for-five-brain-devices-113k-hours.md
+- create: simplefold2-efficient-biomolecular-co-folding-with-transformers.md
+- create: cisco-secure-email-gateway-unauthenticated-root-rce-under-active-exploitation.md
+- create: google-translate-engineer-resigns-in-protest-of-ai-recursive-self-improvement.md
+- create: oil-wells-hidden-in-plain-sight-in-la.md
+- create: a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf.md
+- create: muse-now-integrates-with-adobe-hubspot-and-more-business-platforms.md
+- create: sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place.md
+- create: nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites.md
+- create: palantir-alums-hit-135b-valuation-betting-on-what-ai-coding-tools-miss.md
+- create: nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei.md
+- create: nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business.md
