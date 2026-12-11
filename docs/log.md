@@ -7230,3 +7230,34 @@
 - create: palantir-alums-hit-135b-valuation-betting-on-what-ai-coding-tools-miss.md
 - create: nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei.md
 - create: nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business.md
+
+## [2026-12-11 16:06] sync v3 | 29 new | pillars: {'capabilities': 22, 'ecosystem': 3, 'patterns': 4}
+- create: mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search.md
+- create: sophy-physically-plausible-video-generation-via-self-distillation.md
+- create: learning-electron-densities-for-quantum-informed-modeling-of-biological-systems.md
+- create: agentic-video-motion-editing-with-point-tracks.md
+- create: mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from.md
+- create: cognitive-zeitgeist-interactive-framework-to-map-how-tools-impact-humans.md
+- create: physhow-grounding-procedural-knowledge-into-physical-experience.md
+- create: multi-objective-layout-optimization-for-multi-robot-coordination-in-automated-wa.md
+- create: a-reliable-ai-powered-kaplan-meier-estimator.md
+- create: on-policy-self-distillation-as-automatisation-when-and-why-thinking-collapses-in.md
+- create: scaling-backward-differentiable-beam-dynamics-simulations-with-the-adjoint-metho.md
+- create: learning-without-looking-back-spherical-prototype-routing-and-chebyshev-adaptati.md
+- create: is-your-son-an-open-source-ai-hacker.md
+- create: how-to-make-real-pixel-art-games-with-ai.md
+- create: pretraining-data-can-play-a-large-role-in-misalignment.md
+- create: claude-tried-to-hide-its-thinking-in-a-made-up-language-a-linguist-decodes-it.md
+- create: us-govt-and-frontier-ai-labs-plotting-to-kill-off-open-weight-ai-models.md
+- create: gemini-transcribe-1.md
+- create: artex-ai-autonomous-penetration-testing-system.md
+- create: grafana-introduces-open-weight-models-for-observability.md
+- create: zaya15-8b-diffusion-611-on-swe-bench-verified-21x-faster-decoding.md
+- create: show-hn-cekura-benchmarking-emotional-intelligence-in-voice-ai.md
+- create: ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal.md
+- create: nvidia8217s-stock-gives-back-its-huang-bump-entirely.md
+- create: here-is-jensen-huang8217s-plan-to-stop-nvidia-chip-diversion.md
+- create: google-engineer-resigns-over-reckless-pace-of-ai-development.md
+- create: gemini-in-chrome-can-now-automatically-apply-saved-ai-skills.md
+- create: instinct-brings-its-ai-agent-to-google-messages-with-rcs-support.md
+- create: show-hn-merrai-a-general-interface-for-ai-with-interoperable-context.md

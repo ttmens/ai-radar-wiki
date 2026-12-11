@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-11T00:06:20.034089+08:00",
+  "generated_at": "2026-12-11T16:06:33.352343+08:00",
   "days_analyzed": 199,
   "pillar_trends": {
     "capabilities": {
+      "trend": "up",
+      "delta": 3,
+      "current": 4,
+      "previous": 1,
+      "has_data": true
+    },
+    "patterns": {
+      "trend": "stable",
+      "delta": 0,
+      "current": 2,
+      "previous": 2,
+      "has_data": true
+    },
+    "ecosystem": {
       "trend": "stable",
       "delta": 0,
       "current": 1,
       "previous": 1,
       "has_data": true
-    },
-    "patterns": {
-      "trend": "down",
-      "delta": -1,
-      "current": 1,
-      "previous": 2,
-      "has_data": true
-    },
-    "ecosystem": {
-      "trend": "down",
-      "delta": -1,
-      "current": 0,
-      "previous": 1,
-      "has_data": false
     },
     "business": {
       "trend": "stable",
@@ -131,7 +131,8 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
       "instances": [
         {
@@ -2811,6 +2812,46 @@
               "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
               "reason": "基于新颖度、影响力、相关性综合评分",
               "pillar": "patterns"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "AI Agent 工具链与协作流程快速成熟",
+          "body": "今日5条情报涉及AI Agent及相关工具生态。典型项目包括：AI agent Instinct rolls out its own app , Instinct brings its AI agent to Google M, AHa-3D: 3D-Based Feedback and Refinement。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+          "type": "paradigm_shift",
+          "evidence": [
+            {
+              "id": "aha-3d-3d-based-feedback-and-refinement-loop-for-agentic-real2sim",
+              "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.15487v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            },
+            {
+              "id": "mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from",
+              "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language ",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.17333v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            },
+            {
+              "id": "mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search",
+              "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agent",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.17347v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            },
+            {
+              "id": "agentic-video-motion-editing-with-point-tracks",
+              "title": "Agentic Video Motion Editing with Point Tracks",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.17336v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
             }
           ]
         }
@@ -5856,5 +5897,5 @@
   ],
   "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-11**（199天），累计 **5768** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-11**（199天），累计 **5797** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：🤖 技术能力呈上升趋势"
 }
