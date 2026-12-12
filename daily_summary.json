@@ -1,41 +1,20 @@
 {
   "daily_summary": {
-    "date": "2026-12-11",
-    "headline": "今日 AI 情报 · 2026-12-11",
-    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "date": "2026-12-12",
+    "headline": "今日 AI 情报 · 2026-12-12",
+    "overview": "AI工具链从通用走向垂直专业化",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：安全/漏洞, AI Agent, 语音交互。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "aha-3d-3d-based-feedback-and-refinement-loop-for-agentic-real2sim",
-            "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.15487v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from",
-            "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language ",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.17333v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search",
-            "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agent",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.17347v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "agentic-video-motion-editing-with-point-tracks",
-            "title": "Agentic Video Motion Editing with Point Tracks",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.17336v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
+            "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50852005",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
@@ -43,50 +22,13 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "AI工具链从通用走向垂直专业化。该方向的具体信号：基础设施。",
         "evidence": [
           {
-            "id": "ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-            "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-            "title": "Instinct brings its AI agent to Google Messages with RCS support",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-            "reason": "里程碑式进展"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "🔧 工具生态",
-        "pillar_key": "ecosystem",
-        "insight": "今日🔧 工具生态方向有新的动态。",
-        "evidence": [
-          {
-            "id": "is-your-son-an-open-source-ai-hacker",
-            "title": "Is your son an open source AI hacker?",
-            "score": 0.35,
-            "url": "https://news.ycombinator.com/item?id=50848787",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "💰 商业趋势",
-        "pillar_key": "business",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
-        "evidence": [
-          {
-            "id": "palantir-alums-hit-135b-valuation-betting-on-what-ai-coding-tools-miss",
-            "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools mi",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "id": "i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes",
+            "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+            "score": 0.2,
+            "url": "https://news.ycombinator.com/item?id=50855832",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -95,248 +37,86 @@
     ],
     "narratives": [
       {
-        "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日5条情报涉及AI Agent及相关工具生态。典型项目包括：AI agent Instinct rolls out its own app , Instinct brings its AI agent to Google M, AHa-3D: 3D-Based Feedback and Refinement。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
-        "type": "paradigm_shift",
-        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
-      },
-      {
-        "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日1条情报涉及AI商业动态。包括：Palantir alums hit $1.35B valuation bett。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
-        "type": "validation",
-        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+        "title": "AI工具链从通用走向垂直专业化",
+        "body": "今日1条情报涉及AI工具链与基础设施。包括：I asked my agent for a Kubernetes cluste。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
+        "type": "maturation",
+        "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
       }
     ],
-    "stats": "🤖 技术能力: 45 | 🔧 工具生态: 3 | 📱 产品模式: 7 | 💰 商业趋势: 1",
-    "total_items": 56,
-    "high_value_count": 51,
+    "stats": "🤖 技术能力: 16 | 📱 产品模式: 1",
+    "total_items": 17,
+    "high_value_count": 13,
     "all_today_ids": [
       {
-        "id": "gemini-transcribe-1",
-        "label": "Gemini Transcribe 1"
+        "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
+        "label": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
       },
       {
-        "id": "a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf",
-        "label": "A bill to provide for federal oversight of frontier AI [pdf]"
+        "id": "gpt-63-astra",
+        "label": "GPT-6.3 Astra"
       },
       {
-        "id": "us-govt-and-frontier-ai-labs-plotting-to-kill-off-open-weight-ai-models",
-        "label": "US govt and frontier AI labs plotting to kill off open-weight AI models?"
+        "id": "openface-a-permanent-archive-for-open-source-ai-models",
+        "label": "OpenFace – A permanent archive for open-source AI models"
       },
       {
-        "id": "ccch1mneyyydsh-go",
-        "label": "ccch1mneyyy/dsh-Go"
+        "id": "claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down",
+        "label": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
       },
       {
-        "id": "metas-universal-brain-model-one-encoder-for-five-brain-devices-113k-hours",
-        "label": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
+        "id": "what-insurance-claims-say-about-waymo-safety",
+        "label": "What insurance claims say about Waymo safety"
       },
       {
-        "id": "cisco-secure-email-gateway-unauthenticated-root-rce-under-active-exploitation",
-        "label": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation"
+        "id": "gpt-63-astra-is-1-point-behind-claude-fable-52-at-4x-lower-cost-per-task",
+        "label": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
       },
       {
-        "id": "pretraining-data-can-play-a-large-role-in-misalignment",
-        "label": "Pretraining data can play a large role in misalignment"
+        "id": "im-back-to-daily-driving-a-blackberry-kind-of",
+        "label": "I'm back to daily-driving a BlackBerry, kind of"
       },
       {
-        "id": "vevo-is-ending-operations-but-the-music-videos-will-remain",
-        "label": "Vevo Is Ending Operations, but the Music Videos Will Remain"
+        "id": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
+        "label": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
       },
       {
-        "id": "is-your-son-an-open-source-ai-hacker",
-        "label": "Is your son an open source AI hacker?"
+        "id": "spacex-is-building-a-64-foot-wall-around-its-data-center-will-it-stop-complaints",
+        "label": "SpaceX is building a 64-foot wall around its data center. Will it stop complaint"
       },
       {
-        "id": "claude-tried-to-hide-its-thinking-in-a-made-up-language-a-linguist-decodes-it",
-        "label": "Claude tried to hide its thinking in a made-up language. A linguist decodes it"
+        "id": "sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+        "label": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
       },
       {
-        "id": "nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei",
-        "label": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
+        "id": "spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+        "label": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
       },
       {
-        "id": "ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-        "label": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+        "id": "jensen-huang-had-another-bad-day-in-congress",
+        "label": "Jensen Huang had another bad day in Congress"
       },
       {
-        "id": "gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-        "label": "Gemini in Chrome can now automatically apply saved AI skills"
+        "id": "ask-hn-technical-books-for-learning-ai",
+        "label": "Ask HN: Technical books for learning AI?"
       },
       {
-        "id": "oil-wells-hidden-in-plain-sight-in-la",
-        "label": "Oil Wells Hidden in Plain Sight in L.A"
+        "id": "i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes",
+        "label": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
       },
       {
-        "id": "grafana-introduces-open-weight-models-for-observability",
-        "label": "Grafana introduces open-weight models for Observability"
+        "id": "tensordyne-is-making-ai-more-efficient-using-logarithms",
+        "label": "Tensordyne is making AI more efficient using logarithms"
       },
       {
-        "id": "sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
-        "label": "Sunflower’s AI email app is designed to make your inbox a calmer place"
+        "id": "snail-box",
+        "label": "Snail Box"
       },
       {
-        "id": "google-engineer-resigns-over-reckless-pace-of-ai-development",
-        "label": "Google engineer resigns over ‘reckless pace of AI development’"
-      },
-      {
-        "id": "unbricking-six-google-wifi-pucks-for-7-by-rubberducking-claude-past-every-wall",
-        "label": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall"
-      },
-      {
-        "id": "nvidia8217s-stock-gives-back-its-huang-bump-entirely",
-        "label": "Nvidia&#8217;s stock gives back its Huang bump entirely"
-      },
-      {
-        "id": "palantir-alums-hit-135b-valuation-betting-on-what-ai-coding-tools-miss",
-        "label": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
-      },
-      {
-        "id": "artex-ai-autonomous-penetration-testing-system",
-        "label": "Artex: AI autonomous penetration testing system"
-      },
-      {
-        "id": "muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
-        "label": "Muse now integrates with Adobe, HubSpot, and more business platforms"
-      },
-      {
-        "id": "instinct-brings-its-ai-agent-to-google-messages-with-rcs-support",
-        "label": "Instinct brings its AI agent to Google Messages with RCS support"
-      },
-      {
-        "id": "nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-        "label": "Nvidia just issued a slew of new warnings about problems with its business"
-      },
-      {
-        "id": "google-translate-engineer-resigns-in-protest-of-ai-recursive-self-improvement",
-        "label": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement"
-      },
-      {
-        "id": "nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-        "label": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
-      },
-      {
-        "id": "here-is-jensen-huang8217s-plan-to-stop-nvidia-chip-diversion",
-        "label": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion"
-      },
-      {
-        "id": "training-llms-to-guide-research-by-studying-ai-research-papers",
-        "label": "Training LLMs to Guide Research by Studying AI Research Papers"
-      },
-      {
-        "id": "scaling-backward-differentiable-beam-dynamics-simulations-with-the-adjoint-metho",
-        "label": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Metho"
-      },
-      {
-        "id": "sophy-physically-plausible-video-generation-via-self-distillation",
-        "label": "SoPhy: Physically Plausible Video Generation via Self-Distillation"
-      },
-      {
-        "id": "on-policy-self-distillation-as-automatisation-when-and-why-thinking-collapses-in",
-        "label": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses i"
-      },
-      {
-        "id": "aha-3d-3d-based-feedback-and-refinement-loop-for-agentic-real2sim",
-        "label": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim"
-      },
-      {
-        "id": "lets-fail-step-by-step-better-contrastive-distillation-with-reliable-worse-teach",
-        "label": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Tea"
-      },
-      {
-        "id": "π2-flow-analyzing-and-improving-π-flow",
-        "label": "$π^2$-Flow: Analyzing and Improving $π$-Flow"
-      },
-      {
-        "id": "mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-co-design",
-        "label": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Desig"
-      },
-      {
-        "id": "cleer-text-an-empirical-framework-for-estimating-closed-model-inference-energy-f",
-        "label": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy"
-      },
-      {
-        "id": "pretraining-generalizable-optimizers-for-constrained-multi-objective-optimizatio",
-        "label": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimizatio"
-      },
-      {
-        "id": "can-language-models-learn-from-failures-alone-at-test-time",
-        "label": "Can Language Models Learn from Failures Alone at Test Time?"
-      },
-      {
-        "id": "learning-electron-densities-for-quantum-informed-modeling-of-biological-systems",
-        "label": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems"
-      },
-      {
-        "id": "a-reliable-ai-powered-kaplan-meier-estimator",
-        "label": "A reliable AI-powered Kaplan-Meier estimator"
-      },
-      {
-        "id": "time-domain-similarity-search-on-a-reconfigurable-cam-with-latch-based-top-1-and",
-        "label": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and"
-      },
-      {
-        "id": "cognitive-zeitgeist-interactive-framework-to-map-how-tools-impact-humans",
-        "label": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans"
-      },
-      {
-        "id": "learning-without-looking-back-spherical-prototype-routing-and-chebyshev-adaptati",
-        "label": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptat"
-      },
-      {
-        "id": "proof-or-hack-hacks-are-contagious-intelligence-is-less-so",
-        "label": "Proof or Hack? Hacks are Contagious, Intelligence is Less So"
-      },
-      {
-        "id": "mini-frontier-lab-can-agents-automate-ai-research-and-train-language-models-from",
-        "label": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models fro"
-      },
-      {
-        "id": "on-the-science-of-autonomous-research-and-discovery-i",
-        "label": "On the science of autonomous research and discovery I"
-      },
-      {
-        "id": "mi-mmsearch-multi-image-vision-centric-benchmark-for-multimodal-agentic-search",
-        "label": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
-      },
-      {
-        "id": "agentic-video-motion-editing-with-point-tracks",
-        "label": "Agentic Video Motion Editing with Point Tracks"
-      },
-      {
-        "id": "physhow-grounding-procedural-knowledge-into-physical-experience",
-        "label": "PhysHow: Grounding Procedural Knowledge into Physical Experience"
-      },
-      {
-        "id": "phycoder-physical-coding-model-via-efficient-reinforcement-learning-for-generali",
-        "label": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for General"
-      },
-      {
-        "id": "multi-objective-layout-optimization-for-multi-robot-coordination-in-automated-wa",
-        "label": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Wa"
-      },
-      {
-        "id": "show-hn-cekura-benchmarking-emotional-intelligence-in-voice-ai",
-        "label": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI"
-      },
-      {
-        "id": "zaya15-8b-diffusion-611-on-swe-bench-verified-21x-faster-decoding",
-        "label": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding"
-      },
-      {
-        "id": "simplefold2-efficient-biomolecular-co-folding-with-transformers",
-        "label": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers"
-      },
-      {
-        "id": "show-hn-merrai-a-general-interface-for-ai-with-interoperable-context",
-        "label": "Show HN: Merrai – A General Interface for AI with Interoperable Context"
-      },
-      {
-        "id": "how-to-make-real-pixel-art-games-with-ai",
-        "label": "How to Make Real Pixel Art Games with AI"
+        "id": "show-hn-trained-a-2b-llm-for-multilingual-grammar-checking",
+        "label": "Show HN: Trained a 2B LLM for multilingual grammar checking"
       }
     ],
-    "date_bj": "2026-12-11 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-11 16:05:57"
+    "date_bj": "2026-12-12 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-12 08:04:08"
   }
 }

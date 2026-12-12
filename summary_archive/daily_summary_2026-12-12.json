@@ -1,0 +1,122 @@
+{
+  "daily_summary": {
+    "date": "2026-12-12",
+    "headline": "今日 AI 情报 · 2026-12-12",
+    "overview": "AI工具链从通用走向垂直专业化",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
+            "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50852005",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "AI工具链从通用走向垂直专业化。该方向的具体信号：基础设施。",
+        "evidence": [
+          {
+            "id": "i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes",
+            "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+            "score": 0.2,
+            "url": "https://news.ycombinator.com/item?id=50855832",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI工具链从通用走向垂直专业化",
+        "body": "今日1条情报涉及AI工具链与基础设施。包括：I asked my agent for a Kubernetes cluste。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
+        "type": "maturation",
+        "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
+      }
+    ],
+    "stats": "🤖 技术能力: 16 | 📱 产品模式: 1",
+    "total_items": 17,
+    "high_value_count": 13,
+    "all_today_ids": [
+      {
+        "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
+        "label": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+      },
+      {
+        "id": "gpt-63-astra",
+        "label": "GPT-6.3 Astra"
+      },
+      {
+        "id": "openface-a-permanent-archive-for-open-source-ai-models",
+        "label": "OpenFace – A permanent archive for open-source AI models"
+      },
+      {
+        "id": "claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down",
+        "label": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
+      },
+      {
+        "id": "what-insurance-claims-say-about-waymo-safety",
+        "label": "What insurance claims say about Waymo safety"
+      },
+      {
+        "id": "gpt-63-astra-is-1-point-behind-claude-fable-52-at-4x-lower-cost-per-task",
+        "label": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+      },
+      {
+        "id": "im-back-to-daily-driving-a-blackberry-kind-of",
+        "label": "I'm back to daily-driving a BlackBerry, kind of"
+      },
+      {
+        "id": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
+        "label": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
+      },
+      {
+        "id": "spacex-is-building-a-64-foot-wall-around-its-data-center-will-it-stop-complaints",
+        "label": "SpaceX is building a 64-foot wall around its data center. Will it stop complaint"
+      },
+      {
+        "id": "sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+        "label": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+      },
+      {
+        "id": "spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+        "label": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
+      },
+      {
+        "id": "jensen-huang-had-another-bad-day-in-congress",
+        "label": "Jensen Huang had another bad day in Congress"
+      },
+      {
+        "id": "ask-hn-technical-books-for-learning-ai",
+        "label": "Ask HN: Technical books for learning AI?"
+      },
+      {
+        "id": "i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes",
+        "label": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
+      },
+      {
+        "id": "tensordyne-is-making-ai-more-efficient-using-logarithms",
+        "label": "Tensordyne is making AI more efficient using logarithms"
+      },
+      {
+        "id": "snail-box",
+        "label": "Snail Box"
+      },
+      {
+        "id": "show-hn-trained-a-2b-llm-for-multilingual-grammar-checking",
+        "label": "Show HN: Trained a 2B LLM for multilingual grammar checking"
+      }
+    ],
+    "date_bj": "2026-12-12 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-12 08:04:08"
+  }
+}

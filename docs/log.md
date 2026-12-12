@@ -7261,3 +7261,22 @@
 - create: gemini-in-chrome-can-now-automatically-apply-saved-ai-skills.md
 - create: instinct-brings-its-ai-agent-to-google-messages-with-rcs-support.md
 - create: show-hn-merrai-a-general-interface-for-ai-with-interoperable-context.md
+
+## [2026-12-12 08:04] sync v3 | 17 new | pillars: {'capabilities': 16, 'patterns': 1}
+- create: gpt-63-astra.md
+- create: openface-a-permanent-archive-for-open-source-ai-models.md
+- create: gpt-63-astra-is-1-point-behind-claude-fable-52-at-4x-lower-cost-per-task.md
+- create: evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning.md
+- create: dario-amodei-wants-to-destroy-open-llms-through-the-trace-act.md
+- create: ask-hn-technical-books-for-learning-ai.md
+- create: claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down.md
+- create: what-insurance-claims-say-about-waymo-safety.md
+- create: i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes.md
+- create: tensordyne-is-making-ai-more-efficient-using-logarithms.md
+- create: im-back-to-daily-driving-a-blackberry-kind-of.md
+- create: snail-box.md
+- create: spacex-is-building-a-64-foot-wall-around-its-data-center-will-it-stop-complaints.md
+- create: spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers.md
+- create: sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai.md
+- create: jensen-huang-had-another-bad-day-in-congress.md
+- create: show-hn-trained-a-2b-llm-for-multilingual-grammar-checking.md
