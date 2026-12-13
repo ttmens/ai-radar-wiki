@@ -1,154 +1,66 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T08:04:42.930381+08:00",
-  "item_count": 13,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:05:05.144925+08:00",
+  "item_count": 5,
   "items": [
     {
-      "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
-      "label": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50852005",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "gpt-63-astra",
-      "label": "GPT-6.3 Astra",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50857431",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "openface-a-permanent-archive-for-open-source-ai-models",
-      "label": "OpenFace – A permanent archive for open-source AI models",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.475,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50850418",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down",
-      "label": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.455,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50855390",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "what-insurance-claims-say-about-waymo-safety",
-      "label": "What insurance claims say about Waymo safety",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.375,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50857341",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "gpt-63-astra-is-1-point-behind-claude-fable-52-at-4x-lower-cost-per-task",
-      "label": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "id": "openai-claims-a-proof-of-schanuels-conjecture-pdf",
+      "label": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
       "summary": "暂无中文摘要",
       "pm_score": 0.355,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50859326",
-      "date": "2026-12-12"
+      "url": "https://news.ycombinator.com/item?id=50869920",
+      "date": "2026-12-13"
     },
     {
-      "id": "im-back-to-daily-driving-a-blackberry-kind-of",
-      "label": "I'm back to daily-driving a BlackBerry, kind of",
-      "summary": "暂无中文摘要",
+      "id": "olisticwarriorjs",
+      "label": "olistic/warriorjs",
+      "summary": "🏰 An exciting game of programming and Artificial Intelligence",
       "pm_score": 0.355,
       "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50799027",
-      "date": "2026-12-12"
+      "type": "github",
+      "source_type": "github",
+      "url": "https://github.com/olistic/warriorjs",
+      "date": "2026-12-13"
     },
     {
-      "id": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
-      "label": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "id": "ask-hn-why-doesnt-anthropic-ship-a-software-factory",
+      "label": "Ask HN: Why doesn't Anthropic ship a software factory?",
       "summary": "暂无中文摘要",
-      "pm_score": 0.305,
+      "pm_score": 0.325,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50855968",
-      "date": "2026-12-12"
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "date": "2026-12-13"
     },
     {
-      "id": "spacex-is-building-a-64-foot-wall-around-its-data-center-will-it-stop-complaints",
-      "label": "SpaceX is building a 64-foot wall around its data center. Will it stop complaint",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "id": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
+      "label": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "date": "2026-12-12"
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "date": "2026-12-13"
     },
     {
-      "id": "sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "label": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "id": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "label": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-      "label": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "jensen-huang-had-another-bad-day-in-congress",
-      "label": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "date": "2026-12-12"
-    },
-    {
-      "id": "ask-hn-technical-books-for-learning-ai",
-      "label": "Ask HN: Technical books for learning AI?",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "date": "2026-12-12"
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "date": "2026-12-13"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11407,
-    "edges": 12816
+    "real_nodes": 11429,
+    "edges": 12838
   }
 }

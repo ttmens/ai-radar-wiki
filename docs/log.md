@@ -7280,3 +7280,18 @@
 - create: sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai.md
 - create: jensen-huang-had-another-bad-day-in-congress.md
 - create: show-hn-trained-a-2b-llm-for-multilingual-grammar-checking.md
+
+## [2026-12-13 08:05] sync v3 | 17 new | pillars: {'capabilities': 15, 'business': 2}
+- create: olisticwarriorjs.md
+- create: openais-proof-of-the-extended-riemann-hypothesis-passes-lean-checks.md
+- create: zinc-an-ocaml-bytecode-cpu-on-fpga.md
+- create: a-brain-tumor-patients-journey.md
+- create: show-hn-fixing-ikeas-locked-air-monitor-by-writing-to-its-sensors-i²c-bus.md
+- create: openai-reportedly-sees-major-revenue-slowdown.md
+- create: openai-claims-a-proof-of-schanuels-conjecture-pdf.md
+- create: railway-websites-host-static-sites-for-free.md
+- create: ask-hn-why-doesnt-anthropic-ship-a-software-factory.md
+- create: phosphor3d-rendering-3d-in-html5-like-its-1996.md
+- create: google-may-have-paused-its-work-with-data-labeling-startup-mercor.md
+- create: ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl.md
+- create: show-hn-offidia-offline-notion-alternative-in-a-single-html-file.md

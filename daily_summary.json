@@ -1,122 +1,99 @@
 {
   "daily_summary": {
-    "date": "2026-12-12",
-    "headline": "今日 AI 情报 · 2026-12-12",
-    "overview": "AI工具链从通用走向垂直专业化",
+    "date": "2026-12-13",
+    "headline": "今日 AI 情报 · 2026-12-13",
+    "overview": "今日共采集 13 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
         "evidence": [
           {
-            "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
-            "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-            "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50852005",
-            "reason": "高价值信号"
+            "id": "openai-claims-a-proof-of-schanuels-conjecture-pdf",
+            "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50869920",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       },
       {
-        "pillar": "📱 产品模式",
-        "pillar_key": "patterns",
-        "insight": "AI工具链从通用走向垂直专业化。该方向的具体信号：基础设施。",
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
         "evidence": [
           {
-            "id": "i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes",
-            "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-            "score": 0.2,
-            "url": "https://news.ycombinator.com/item?id=50855832",
+            "id": "openai-reportedly-sees-major-revenue-slowdown",
+            "title": "OpenAI reportedly sees major revenue slowdown",
+            "score": 0.26,
+            "url": "https://news.ycombinator.com/item?id=50869544",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [
-      {
-        "title": "AI工具链从通用走向垂直专业化",
-        "body": "今日1条情报涉及AI工具链与基础设施。包括：I asked my agent for a Kubernetes cluste。信号：基础设施。AI工具链正从通用框架向垂直场景深化，PM应关注开发者在特定工作流中的未满足需求。",
-        "type": "maturation",
-        "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
-      }
-    ],
-    "stats": "🤖 技术能力: 16 | 📱 产品模式: 1",
-    "total_items": 17,
-    "high_value_count": 13,
+    "narratives": [],
+    "stats": "🤖 技术能力: 12 | 💰 商业趋势: 1",
+    "total_items": 13,
+    "high_value_count": 5,
     "all_today_ids": [
       {
-        "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
-        "label": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+        "id": "openai-claims-a-proof-of-schanuels-conjecture-pdf",
+        "label": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
       },
       {
-        "id": "gpt-63-astra",
-        "label": "GPT-6.3 Astra"
+        "id": "olisticwarriorjs",
+        "label": "olistic/warriorjs"
       },
       {
-        "id": "openface-a-permanent-archive-for-open-source-ai-models",
-        "label": "OpenFace – A permanent archive for open-source AI models"
+        "id": "ask-hn-why-doesnt-anthropic-ship-a-software-factory",
+        "label": "Ask HN: Why doesn't Anthropic ship a software factory?"
       },
       {
-        "id": "claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down",
-        "label": "Claude suspected I was removing DRM from Kindle books I own and shut itself down"
+        "id": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
+        "label": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl"
       },
       {
-        "id": "what-insurance-claims-say-about-waymo-safety",
-        "label": "What insurance claims say about Waymo safety"
+        "id": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "label": "Google may have paused its work with data labeling startup Mercor"
       },
       {
-        "id": "gpt-63-astra-is-1-point-behind-claude-fable-52-at-4x-lower-cost-per-task",
-        "label": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+        "id": "openai-reportedly-sees-major-revenue-slowdown",
+        "label": "OpenAI reportedly sees major revenue slowdown"
       },
       {
-        "id": "im-back-to-daily-driving-a-blackberry-kind-of",
-        "label": "I'm back to daily-driving a BlackBerry, kind of"
+        "id": "a-brain-tumor-patients-journey",
+        "label": "A Brain Tumor Patient's Journey"
       },
       {
-        "id": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
-        "label": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
+        "id": "railway-websites-host-static-sites-for-free",
+        "label": "Railway Websites: host static sites for free"
       },
       {
-        "id": "spacex-is-building-a-64-foot-wall-around-its-data-center-will-it-stop-complaints",
-        "label": "SpaceX is building a 64-foot wall around its data center. Will it stop complaint"
+        "id": "phosphor3d-rendering-3d-in-html5-like-its-1996",
+        "label": "Phosphor3D (rendering 3D in HTML5 like it's 1996)"
       },
       {
-        "id": "sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-        "label": "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+        "id": "zinc-an-ocaml-bytecode-cpu-on-fpga",
+        "label": "Zinc: An OCaml Bytecode CPU on FPGA"
       },
       {
-        "id": "spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-        "label": "SpaceX-inspired heat pump startup raises $320M to cool data centers"
+        "id": "show-hn-offidia-offline-notion-alternative-in-a-single-html-file",
+        "label": "Show HN: Offidia – Offline Notion alternative in a single HTML file"
       },
       {
-        "id": "jensen-huang-had-another-bad-day-in-congress",
-        "label": "Jensen Huang had another bad day in Congress"
+        "id": "openais-proof-of-the-extended-riemann-hypothesis-passes-lean-checks",
+        "label": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
       },
       {
-        "id": "ask-hn-technical-books-for-learning-ai",
-        "label": "Ask HN: Technical books for learning AI?"
-      },
-      {
-        "id": "i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes",
-        "label": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
-      },
-      {
-        "id": "tensordyne-is-making-ai-more-efficient-using-logarithms",
-        "label": "Tensordyne is making AI more efficient using logarithms"
-      },
-      {
-        "id": "snail-box",
-        "label": "Snail Box"
-      },
-      {
-        "id": "show-hn-trained-a-2b-llm-for-multilingual-grammar-checking",
-        "label": "Show HN: Trained a 2B LLM for multilingual grammar checking"
+        "id": "show-hn-fixing-ikeas-locked-air-monitor-by-writing-to-its-sensors-i²c-bus",
+        "label": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
       }
     ],
-    "date_bj": "2026-12-12 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-12 08:04:08"
+    "date_bj": "2026-12-13 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-13 08:04:31"
   }
 }

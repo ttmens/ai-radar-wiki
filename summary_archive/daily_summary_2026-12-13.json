@@ -1,0 +1,99 @@
+{
+  "daily_summary": {
+    "date": "2026-12-13",
+    "headline": "今日 AI 情报 · 2026-12-13",
+    "overview": "今日共采集 13 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
+        "evidence": [
+          {
+            "id": "openai-claims-a-proof-of-schanuels-conjecture-pdf",
+            "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50869920",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "openai-reportedly-sees-major-revenue-slowdown",
+            "title": "OpenAI reportedly sees major revenue slowdown",
+            "score": 0.26,
+            "url": "https://news.ycombinator.com/item?id=50869544",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 12 | 💰 商业趋势: 1",
+    "total_items": 13,
+    "high_value_count": 5,
+    "all_today_ids": [
+      {
+        "id": "openai-claims-a-proof-of-schanuels-conjecture-pdf",
+        "label": "OpenAI claims a proof of Schanuel's conjecture [pdf]"
+      },
+      {
+        "id": "olisticwarriorjs",
+        "label": "olistic/warriorjs"
+      },
+      {
+        "id": "ask-hn-why-doesnt-anthropic-ship-a-software-factory",
+        "label": "Ask HN: Why doesn't Anthropic ship a software factory?"
+      },
+      {
+        "id": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
+        "label": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl"
+      },
+      {
+        "id": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "label": "Google may have paused its work with data labeling startup Mercor"
+      },
+      {
+        "id": "openai-reportedly-sees-major-revenue-slowdown",
+        "label": "OpenAI reportedly sees major revenue slowdown"
+      },
+      {
+        "id": "a-brain-tumor-patients-journey",
+        "label": "A Brain Tumor Patient's Journey"
+      },
+      {
+        "id": "railway-websites-host-static-sites-for-free",
+        "label": "Railway Websites: host static sites for free"
+      },
+      {
+        "id": "phosphor3d-rendering-3d-in-html5-like-its-1996",
+        "label": "Phosphor3D (rendering 3D in HTML5 like it's 1996)"
+      },
+      {
+        "id": "zinc-an-ocaml-bytecode-cpu-on-fpga",
+        "label": "Zinc: An OCaml Bytecode CPU on FPGA"
+      },
+      {
+        "id": "show-hn-offidia-offline-notion-alternative-in-a-single-html-file",
+        "label": "Show HN: Offidia – Offline Notion alternative in a single HTML file"
+      },
+      {
+        "id": "openais-proof-of-the-extended-riemann-hypothesis-passes-lean-checks",
+        "label": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
+      },
+      {
+        "id": "show-hn-fixing-ikeas-locked-air-monitor-by-writing-to-its-sensors-i²c-bus",
+        "label": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
+      }
+    ],
+    "date_bj": "2026-12-13 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-13 08:04:31"
+  }
+}

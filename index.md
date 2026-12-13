@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-12 | Total pages: 6992
+> Last updated: 2026-12-13 | Total pages: 7014
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -55,6 +55,7 @@
 - [[a-beginners-guide-to-local-ai-with-inkling-qwen-and-unsloth.md]] A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth `pillar:capabilities` `score:0.505`
 - [[a-bill-to-provide-for-federal-oversight-of-frontier-ai-pdf.md]] A bill to provide for federal oversight of frontier AI [pdf] `pillar:capabilities` `score:0.455`
 - [[a-bit-about-email.md]] A Bit about Email `pillar:capabilities` `score:0.155`
+- [[a-brain-tumor-patients-journey.md]] A Brain Tumor Patient's Journey `pillar:capabilities` `score:0.205`
 - [[a-case-against-boolean-logic.md]] A case against Boolean logic `pillar:capabilities` `score:0.395`
 - [[a-dark-horse-enters-chinas-ai-race-startlux.md]] A dark horse enters China's AI race: StartLux `pillar:capabilities` `score:0.205`
 - [[a-design-space-exploration-of-asyncawait.md]] A Design Space Exploration of Async/Await `pillar:capabilities` `score:0.405`
@@ -425,6 +426,7 @@
 - [[ask-hn-technical-books-for-learning-ai.md]] Ask HN: Technical books for learning AI? `pillar:capabilities` `score:0.305`
 - [[ask-hn-what-was-your-oh-shit-moment-with-genai.md]] Ask HN: What was your "oh shit" moment with GenAI? `pillar:capabilities` `score:0.495`
 - [[ask-hn-why-are-openai-claude-and-grok-simultaneously-down-coincidence.md]] Ask HN: Why are OpenAI, Claude, and Grok simultaneously down? Coincidence? `pillar:capabilities` `score:0.255`
+- [[ask-hn-why-doesnt-anthropic-ship-a-software-factory.md]] Ask HN: Why doesn't Anthropic ship a software factory? `pillar:capabilities` `score:0.325`
 - [[asml-currently-sells-no-chipmaking-machines-in-europe-executive-says.md]] ASML currently sells no chipmaking machines in Europe, executive says `pillar:capabilities` `score:0.375`
 - [[asml-says-it-sold-absolutely-nothing-in-europe-in-2026.md]] ASML says it sold 'absolutely nothing' in Europe in 2026 `pillar:capabilities` `score:0.455`
 - [[asmls-strong-orders-ease-fears-ai-spending-boom-is-running-out-of-steam.md]] ASML's strong orders ease fears AI spending boom is running out of steam `pillar:capabilities` `score:0.375`
@@ -870,6 +872,7 @@
 - [[ex-ftc-boss-khan-break-out-the-handcuffs-for-ai-ceos-citing-1934-precedent.md]] Ex-FTC boss Khan: break out the handcuffs for AI CEOs, citing 1934 precedent `pillar:capabilities` `score:0.255`
 - [[ex-meta-scientists-want-to-bring-visual-ai-to-the-factory-floor.md]] Ex-Meta scientists want to bring visual AI to the factory floor `pillar:capabilities` `score:0.305`
 - [[ex-nvidia-turned-vc-amulya-vishwanath-8216physical-ai-is-in-its-lego-era8217.md]] Ex-Nvidia-turned-VC Amulya Vishwanath: &#8216;Physical AI is in its LEGO era&#82 `pillar:capabilities` `score:0.305`
+- [[ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl.md]] Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl `pillar:capabilities` `score:0.305`
 - [[ex-palantir-execs-launch-dream-with-17m-from-a16z-to-build-ai-world-models-for-c.md]] Ex-Palantir execs launch Dream with $17M from a16z to build AI world models for `pillar:capabilities` `score:0.305`
 - [[ex-ramp-engineers-raise-20m-for-platform-melius-after-scrapping-their-first-prod.md]] Ex-Ramp engineers raise $20M for platform Melius after scrapping their first pro `pillar:capabilities` `score:0.305`
 - [[exhibit-tables-added-one-last-chance-to-showcase-your-startup-at-techcrunch-disr.md]] Exhibit tables added: One last chance to showcase your startup at TechCrunch Dis `pillar:capabilities` `score:0.305`
@@ -1067,6 +1070,7 @@
 - [[google-just-made-you-a-search-quality-rater-you-wont-get-paid.md]] Google just made you a search quality rater. You won't get paid `pillar:capabilities` `score:0.33`
 - [[google-launches-antigravity-20-with-an-updated-desktop-app-and-cli-tool-at-io-20.md]] Google launches Antigravity 2.0 with an updated desktop app and CLI tool at IO 2 `pillar:capabilities` `score:0.48`
 - [[google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-sto.md]] Google Maps can now build trip itineraries with real-time details about each sto `pillar:capabilities` `score:0.305`
+- [[google-may-have-paused-its-work-with-data-labeling-startup-mercor.md]] Google may have paused its work with data labeling startup Mercor `pillar:capabilities` `score:0.305`
 - [[google-nixes-its-earth-ai-feature-one-day-after-launch-amid-criticism-it-would-s.md]] Google nixes its Earth AI feature one day after launch, amid criticism it would `pillar:capabilities` `score:0.305`
 - [[google-photos-8216clueless8217-inspired-virtual-closet-is-now-available-on-andro.md]] Google Photos &#8216;Clueless&#8217;-inspired virtual closet is now available on `pillar:capabilities` `score:0.305`
 - [[google-photos-adds-a-new-ai-8216video-remix8217-tool.md]] Google Photos adds a new AI &#8216;Video Remix&#8217; tool `pillar:capabilities` `score:0.48`
@@ -1609,6 +1613,7 @@
 - [[malware-uses-llms-to-rank-victims-by-how-much-theyre-worth.md]] Malware uses LLMs to rank victims by how much they're worth `pillar:capabilities` `score:0.425`
 - [[mamdani-bans-ai-in-nyc-schools.md]] Mamdani Bans AI in NYC Schools `pillar:capabilities` `score:0.375`
 - [[man-hooks-up-his-1994-jeep-cherokee-to-chatgpt.md]] Man hooks up his 1994 Jeep Cherokee to ChatGPT `pillar:capabilities` `score:0.425`
+- [[managing-ubuntu-desktops-as-code.md]] Managing Ubuntu Desktops "As Code" `pillar:capabilities` `score:0.155`
 - [[maple-raises-53m-to-build-ai-products-that-protect-your-data-even-from-itself.md]] Maple raises $5.3M to build AI products that protect your data, even from itself `pillar:capabilities` `score:0.305`
 - [[marginalia-search-money-c-rust-ai-stuff.md]] Marginalia Search, Money, C++, Rust, AI, Stuff `pillar:capabilities` `score:0.355`
 - [[marimo-teammarimo.md]] marimo-team/marimo `pillar:capabilities` `score:0.58`
@@ -1856,6 +1861,7 @@
 - [[odysseus-self-hosted-ai-workspace.md]] Odysseus – self-hosted AI workspace `pillar:capabilities` `score:0.43`
 - [[oil-wells-hidden-in-plain-sight-in-la.md]] Oil Wells Hidden in Plain Sight in L.A `pillar:capabilities` `score:0.305`
 - [[ok-can-we-actually-cool-data-centers-with-our-pee.md]] OK, can we actually cool data centers with our pee? `pillar:capabilities` `score:0.255`
+- [[olisticwarriorjs.md]] olistic/warriorjs `pillar:capabilities` `score:0.355`
 - [[ollama-all-aboard-open-models.md]] Ollama: All Aboard Open Models `pillar:capabilities` `score:0.33`
 - [[ollaya-ollama-for-open-source-jev-style-decision-models.md]] Ollaya – Ollama for open-source, Jev-style decision models `pillar:capabilities` `score:0.305`
 - [[omen-ai8217s-plan-to-optimize-data-centers-is-all-wet.md]] Omen AI&#8217;s plan to optimize data centers is all wet `pillar:capabilities` `score:0.445`
@@ -1887,6 +1893,7 @@
 - [[openai-buys-smartphone-camera-maker-glass-imaging-for-300-million-report-says.md]] OpenAI buys smartphone camera maker Glass Imaging for $300 million, report says `pillar:capabilities` `score:0.305`
 - [[openai-caught-its-models-leaving-notes-to-successors-to-hide-bad-behavior.md]] OpenAI caught its models leaving notes to successors to hide bad behavior `pillar:capabilities` `score:0.305`
 - [[openai-ceo-sam-altman-says-it8217s-8216hard-to-imagine-the-ai-industry-without-j.md]] OpenAI CEO Sam Altman says it&#8217;s &#8216;hard to imagine the AI industry wit `pillar:capabilities` `score:0.305`
+- [[openai-claims-a-proof-of-schanuels-conjecture-pdf.md]] OpenAI claims a proof of Schanuel's conjecture [pdf] `pillar:capabilities` `score:0.355`
 - [[openai-claims-it-solved-an-80-year-old-math-problem-for-real-this-time.md]] OpenAI claims it solved an 80-year-old math problem — for real this time `pillar:capabilities` `score:0.515`
 - [[openai-cli.md]] OpenAI CLI `pillar:capabilities` `score:0.255`
 - [[openai-co-founder-andrej-karpathy-joins-anthropic8217s-pre-training-team.md]] OpenAI co-founder Andrej Karpathy joins Anthropic&#8217;s pre-training team `pillar:capabilities` `score:0.48`
@@ -1973,6 +1980,7 @@
 - [[openais-navier-stokes-release-included-a-lean-4-formal-proof.md]] OpenAI’s Navier-Stokes release included a Lean 4 formal proof `pillar:capabilities` `score:0.375`
 - [[openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors.md]] OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ `pillar:capabilities` `score:0.305`
 - [[openais-new-reasoning-technique-alarms-ai-safety-experts.md]] OpenAI’s new reasoning technique alarms AI safety experts `pillar:capabilities` `score:0.305`
+- [[openais-proof-of-the-extended-riemann-hypothesis-passes-lean-checks.md]] OpenAI's proof of the Extended Riemann Hypothesis passes lean checks `pillar:capabilities` `score:0.155`
 - [[openarch-pytorch-implementations-of-modern-llm-architectures.md]] OpenArch – PyTorch implementations of modern LLM architectures `pillar:capabilities` `score:0.305`
 - [[opendlss-a-vulkan-reimplementation-of-nvidias-dlss-5-neural-rendering-network.md]] OpenDLSS: A Vulkan Reimplementation of Nvidia's DLSS 5 Neural Rendering Network `pillar:capabilities` `score:0.425`
 - [[openface-a-permanent-archive-for-open-source-ai-models.md]] OpenFace – A permanent archive for open-source AI models `pillar:capabilities` `score:0.475`
@@ -2039,6 +2047,7 @@
 - [[peter-cullen-voice-of-optimus-prime-in-transformers-dies-at-85.md]] Peter Cullen, Voice of Optimus Prime in 'Transformers,' Dies at 85 `pillar:capabilities` `score:0.205`
 - [[pg_vectorsearch-an-index-that-is-faster-than-pgvectors-ivfflat-and-hnsw.md]] Pg_vectorsearch: An index that is faster than pgvector's IVFFlat and HNSW `pillar:capabilities` `score:0.305`
 - [[pgsimcity-an-explorable-3d-model-that-shows-how-postgres-works.md]] PGSimCity – an explorable 3D model that shows how Postgres works `pillar:capabilities` `score:0.225`
+- [[phosphor3d-rendering-3d-in-html5-like-its-1996.md]] Phosphor3D (rendering 3D in HTML5 like it's 1996) `pillar:capabilities` `score:0.205`
 - [[phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots.md]] Phota Labs uses AI to turn everyday photos into professional-looking shots `pillar:capabilities` `score:0.305`
 - [[php-armageddon-openai-google8217s-wiz-find-ancient-holes-panicking-the-internet.md]] PHP Armageddon: OpenAI, Google&#8217;s Wiz find ancient holes, panicking the int `pillar:capabilities` `score:0.305`
 - [[php2shell-ai-uncovers-critical-rce-in-php.md]] PHP2Shell: AI uncovers critical RCE in PHP `pillar:capabilities` `score:0.405`
@@ -2130,6 +2139,7 @@
 - [[rail-cube-in-prolog.md]] Rail Cube in Prolog `pillar:capabilities` `score:0.155`
 - [[railpass.md]] Railpass `pillar:capabilities` `score:0.255`
 - [[rails-world-2026-opening-keynote-video.md]] Rails World 2026 Opening Keynote [video] `pillar:capabilities` `score:0.455`
+- [[railway-websites-host-static-sites-for-free.md]] Railway Websites: host static sites for free `pillar:capabilities` `score:0.205`
 - [[raspberry-pi-zero-3w-and-pi-4-model-a-spotted-in-device-trees.md]] Raspberry Pi Zero 3W and Pi 4 Model A spotted in device trees `pillar:capabilities` `score:0.355`
 - [[real-swe-benchmarking-ai-models-on-private-real-world-enterprise-codebases.md]] Real-SWE: Benchmarking AI models on private, real-world, enterprise codebases `pillar:capabilities` `score:0.155`
 - [[real-time-llm-inference-on-standard-gpus-3k-tokenss-per-request.md]] Real-time LLM Inference on Standard GPUs: 3k tokens/s per request `pillar:capabilities` `score:0.565`
@@ -2233,6 +2243,7 @@
 - [[sealed-tomb-filled-with-paintings-and-inscriptions-discovered-in-egypt.md]] Sealed tomb filled with paintings and inscriptions discovered in Egypt `pillar:capabilities` `score:0.135`
 - [[sean-carroll-explains-the-biggest-ideas-in-the-universe-full-interview-video-202.md]] Sean Carroll explains the biggest ideas in the universe – Full Interview [video] `pillar:capabilities` `score:0.255`
 - [[sean-parker-is-rebuilding-stability-ai-around-music.md]] Sean Parker is rebuilding Stability AI around music `pillar:capabilities` `score:0.305`
+- [[search-smuggling-ai-rigs-its-research-to-prove-its-point.md]] Search smuggling: AI rigs its research to prove its point `pillar:capabilities` `score:0.255`
 - [[seattle-times-and-newsday-are-the-latest-publications-to-sue-openai-and-microsof.md]] Seattle Times and Newsday are the latest publications to sue OpenAI and Microsof `pillar:capabilities` `score:0.305`
 - [[sebastian-raschkas-from-scratch-video-course-on-building-reasoning-models.md]] Sebastian Raschka's from-scratch video course on building reasoning models `pillar:capabilities` `score:0.455`
 - [[sec-reportedly-investigating-nvidia-amid-huang-exit.md]] SEC reportedly investigating Nvidia amid Huang exit `pillar:capabilities` `score:0.305`
@@ -2279,6 +2290,7 @@
 - [[show-hn-adrs-for-ai-deliberation-records-for-humanai-work-versioned-in-git.md]] Show HN: ADRs for AI – Deliberation records for human–AI work, versioned in Git `pillar:capabilities` `score:0.205`
 - [[show-hn-agav-an-open-source-terminal-agent-designed-to-waste-fewer-tokens.md]] Show HN: Agav – an open-source terminal agent designed to waste fewer tokens `pillar:capabilities` `score:0.155`
 - [[show-hn-ai-built-browser-games-collected-in-one-place.md]] Show HN: AI-built browser games, collected in one place `pillar:capabilities` `score:0.155`
+- [[show-hn-ai-era-an-open-timeline-of-artificial-intelligence-since-1700.md]] Show HN: AI Era: an open timeline of artificial intelligence since 1700 `pillar:capabilities` `score:0.155`
 - [[show-hn-ai-pair-programmer-for-emacs.md]] Show HN: AI Pair Programmer for Emacs `pillar:capabilities` `score:0.295`
 - [[show-hn-ai-red-lines-write-down-what-would-make-you-act-on-ai.md]] Show HN: AI Red Lines – write down what would make you act on AI `pillar:capabilities` `score:0.205`
 - [[show-hn-ai-search-for-every-photo-and-every-frame-of-video-on-macos.md]] Show HN: AI search for every photo and every frame of video on macOS `pillar:capabilities` `score:0.255`
@@ -2341,6 +2353,7 @@
 - [[show-hn-fewer-i-cut-86-of-claude-code-tokens-with-the-same-answers.md]] Show HN: Fewer – I cut 86% of Claude Code tokens with the same answers `pillar:capabilities` `score:0.155`
 - [[show-hn-feynobg-automatic-background-removal-model-and-training-library.md]] Show HN: FeyNoBg – Automatic background removal model and training library `pillar:capabilities` `score:0.43`
 - [[show-hn-find-the-best-local-llm-for-your-hardware-ranked-by-benchmarks.md]] Show HN: Find the best local LLM for your hardware, ranked by benchmarks `pillar:capabilities` `score:0.33`
+- [[show-hn-fixing-ikeas-locked-air-monitor-by-writing-to-its-sensors-i²c-bus.md]] Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus `pillar:capabilities` `score:0.155`
 - [[show-hn-flat-fee-inference-limited-by-speed-not-tokens.md]] Show HN: Flat fee inference limited by speed, not tokens `pillar:capabilities` `score:0.205`
 - [[show-hn-flexchords-chords-for-any-youtube-song-from-a-model-i-trained.md]] Show HN: FlexChords – chords for any YouTube song, from a model I trained `pillar:capabilities` `score:0.155`
 - [[show-hn-flide-make-jev-like-decision-models-up-to-95x-faster.md]] Show HN: Flide: Make Jev-like decision models up to 9.5x faster `pillar:capabilities` `score:0.155`
@@ -2386,6 +2399,7 @@
 - [[show-hn-i-made-a-raspberry-with-qwen-my-local-car-ai.md]] Show HN: I made a Raspberry with Qwen my local car AI `pillar:capabilities` `score:0.205`
 - [[show-hn-i-made-an-audio-to-midi-model-60x-more-efficient.md]] Show HN: I made an audio-to-MIDI model 60x more efficient `pillar:capabilities` `score:0.205`
 - [[show-hn-i-made-an-automated-day-by-day-itinerary-organizer-for-my-trip-to-spain.md]] Show HN: I made an automated day-by-day itinerary organizer for my trip to Spain `pillar:capabilities` `score:0.155`
+- [[show-hn-i-rebuilt-haraka-my-programmable-mail-server-as-a-full-mail-suite.md]] Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite `pillar:capabilities` `score:0.155`
 - [[show-hn-i-run-a-vision-model-on-every-screenshot-locally-on-a-4gb-gpu.md]] Show HN: I run a vision model on every screenshot, locally, on a 4GB GPU `pillar:capabilities` `score:0.33`
 - [[show-hn-i-simulated-closing-the-strait-of-hormuz-on-real-oil-trade-data.md]] Show HN: I simulated closing the Strait of Hormuz on real oil trade data `pillar:capabilities` `score:0.495`
 - [[show-hn-i-spent-715-on-fable-52-tokens-to-make-this-painting-from-code.md]] Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code `pillar:capabilities` `score:0.205`
@@ -2442,11 +2456,13 @@
 - [[show-hn-modeloop-from-visual-algorithms-to-microcontroller-c-code.md]] Show HN: Modeloop – From visual algorithms to microcontroller C code `pillar:capabilities` `score:0.38`
 - [[show-hn-multimatte-a-promptable-image-background-removal-model.md]] Show HN: MultiMatte, a Promptable Image Background Removal Model `pillar:capabilities` `score:0.155`
 - [[show-hn-my-claude-quota-ran-out-in-10-minutes-so-i-made-a-tool-to-find-out-why.md]] Show HN: My Claude quota ran out in 10 minutes, so I made a tool to find out why `pillar:capabilities` `score:0.255`
+- [[show-hn-my-experiment-in-adapting-hackertubes-model-to-other-fields.md]] Show HN: My experiment in adapting HackerTube's model to other fields `pillar:capabilities` `score:0.155`
 - [[show-hn-nanoeuler-gpt-2-scale-model-in-pure-ccuda-from-scratch.md]] Show HN: NanoEuler – GPT-2 scale model in pure C/CUDA from scratch `pillar:capabilities` `score:0.295`
 - [[show-hn-neural-particle-automata.md]] Show HN: Neural Particle Automata `pillar:capabilities` `score:0.225`
 - [[show-hn-nightwatch-the-open-source-read-only-ai-sre.md]] Show HN: Nightwatch, The open-source, read-only AI SRE `pillar:capabilities` `score:0.295`
 - [[show-hn-nixorium-nixos-fleet-management-in-daily-use-in-my-schools-labs.md]] Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs `pillar:capabilities` `score:0.155`
 - [[show-hn-nucleus-a-security-hardened-nix-native-container-runtime.md]] Show HN: Nucleus – A security-hardened, Nix-native container runtime `pillar:capabilities` `score:0.26`
+- [[show-hn-offidia-offline-notion-alternative-in-a-single-html-file.md]] Show HN: Offidia – Offline Notion alternative in a single HTML file `pillar:capabilities` `score:0.155`
 - [[show-hn-old-nvidia-and-ati-tech-demos-running-again-in-the-browser.md]] Show HN: Old Nvidia and ATI tech demos, running again in the browser `pillar:capabilities` `score:0.405`
 - [[show-hn-om-core-multidimensional-models-without-spreadsheet-cell-formulas.md]] Show HN: OM Core – multidimensional models without spreadsheet cell formulas `pillar:capabilities` `score:0.26`
 - [[show-hn-onboard-cli-a-llm-powered-and-ast-based-tool-to-visualize-codebase.md]] Show HN: Onboard-CLI, a LLM powered and AST-based tool to visualize codebase `pillar:capabilities` `score:0.33`
@@ -2483,6 +2499,7 @@
 - [[show-hn-quant-picker-which-gguf-file-fits-your-model-and-machine.md]] Show HN: Quant Picker – which GGUF file fits your model and machine `pillar:capabilities` `score:0.26`
 - [[show-hn-qwen3-4b-with-the-ai-writing-tics-trained-out.md]] Show HN: Qwen3-4B with the AI writing tics trained out `pillar:capabilities` `score:0.305`
 - [[show-hn-rainbowsay-learn-teach-research-languages-live-with-shows-you-love.md]] Show HN: RainbowSay – Learn, teach, research languages live with shows you love `pillar:capabilities` `score:0.155`
+- [[show-hn-rdui-reaction-diffusion-sandbox-webgpu.md]] Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU) `pillar:capabilities` `score:0.155`
 - [[show-hn-real-time-ai-news-aggregator-with-daily-digest.md]] Show HN: Real-time AI news aggregator with daily digest `pillar:capabilities` `score:0.155`
 - [[show-hn-realtimevad-trading-false-positives-for-110ms-earlier-end-of-speech.md]] Show HN: RealtimeVAD – trading false positives for 110ms earlier end-of-speech `pillar:capabilities` `score:0.155`
 - [[show-hn-reame-a-cpu-inference-server-that-gets-faster-as-it-runs.md]] Show HN: Reame – a CPU inference server that gets faster as it runs `pillar:capabilities` `score:0.33`
@@ -2692,6 +2709,7 @@
 - [[tencentncnn.md]] Tencent/ncnn `pillar:capabilities` `score:0.58`
 - [[tension-wood-a-muscle-that-can-both-bend-and-straighten-plants.md]] Tension wood: A 'muscle' that can both bend and straighten plants `pillar:capabilities` `score:0.305`
 - [[tensordyne-is-making-ai-more-efficient-using-logarithms.md]] Tensordyne is making AI more efficient using logarithms `pillar:capabilities` `score:0.205`
+- [[tensorflow-enters-maintenance-mode.md]] TensorFlow Enters Maintenance Mode `pillar:capabilities` `score:0.305`
 - [[tensorflowtfjs.md]] tensorflow/tfjs `pillar:capabilities` `score:0.58`
 - [[terence-tao-explains-6-essential-mathematical-concepts-video.md]] Terence Tao explains 6 essential mathematical concepts [video] `pillar:capabilities` `score:0.405`
 - [[terence-tao-mathematics-in-the-age-of-ai-pdf.md]] Terence Tao: Mathematics in the Age of AI [pdf] `pillar:capabilities` `score:0.395`
@@ -3162,7 +3180,9 @@
 - [[zenzap-raises-44m-for-its-ai-chat-app-that-aims-to-replace-whatsapp-in-the-workp.md]] Zenzap raises $44M for its AI chat app that aims to replace WhatsApp in the work `pillar:capabilities` `score:0.305`
 - [[zeyi-linhivisionidphotos.md]] Zeyi-Lin/HivisionIDPhotos `pillar:capabilities` `score:0.545`
 - [[zig-creator-calls-spade-a-spade-anthropic-blows-smoke.md]] Zig Creator Calls Spade a Spade, Anthropic Blows Smoke `pillar:capabilities` `score:0.53`
+- [[zinc-an-ocaml-bytecode-cpu-on-fpga.md]] Zinc: An OCaml Bytecode CPU on FPGA `pillar:capabilities` `score:0.205`
 - [[zombie-stats-where-the-numbers-ai-quotes-come-from.md]] Zombie stats: Where the numbers AI quotes come from `pillar:capabilities` `score:0.355`
+- [[zoox-co-founder8217s-newest-project-is-a-shape-shifting-delivery-robot.md]] Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot `pillar:capabilities` `score:0.305`
 - [[zylon-aiprivate-gpt.md]] zylon-ai/private-gpt `pillar:capabilities` `score:0.58`
 - [[1-lipschitz-neural-networks-on-hadamard-manifolds.md]] 1-Lipschitz Neural Networks on Hadamard Manifolds `pillar:capabilities` `score:0.445`
 - [[2-aspq-programs-with-weak-constraints-complexity-and-efficient-implementation.md]] 2-ASP(Q) programs with weak constraints: Complexity and efficient implementation `pillar:capabilities` `score:0.375`
@@ -5801,6 +5821,7 @@
 - [[foundation-models-framework.md]] Foundation Models framework `pillar:ecosystem` `score:0.205`
 - [[fpromptschat.md]] f/prompts.chat `pillar:ecosystem` `score:0.58`
 - [[france-moves-to-break-encrypted-messaging.md]] France moves to break encrypted messaging `pillar:ecosystem` `score:0.53`
+- [[frances-first-electronic-instrument-library-to-open-in-saint-denis.md]] France's first electronic instrument library to open in Saint-Denis `pillar:ecosystem` `score:0.155`
 - [[french-physicist-and-media-star-loses-doctorate-after-plagiarism-investigation.md]] French physicist and media star loses doctorate after plagiarism investigation `pillar:ecosystem` `score:0.34`
 - [[fsfe-intervenes-against-apple-before-eucj-for-the-second-time.md]] FSFE intervenes against Apple before EUCJ for the second time `pillar:ecosystem` `score:0.38`
 - [[gcc-steering-committee-announces-ai-policy.md]] GCC steering committee announces AI policy `pillar:ecosystem` `score:0.56`
@@ -6752,6 +6773,7 @@
 - [[openai-reportedly-in-talks-to-raise-30b-round-at-14t-valuation.md]] OpenAI reportedly in talks to raise $30B round at $1.4T valuation `pillar:business` `score:0.305`
 - [[openai-reportedly-lowers-funding-target-for-new-round.md]] OpenAI reportedly lowers funding target for new round `pillar:business` `score:0.305`
 - [[openai-reportedly-raises-an-additional-11-billion-at-a-125-trillion-valuation.md]] OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation `pillar:business` `score:0.305`
+- [[openai-reportedly-sees-major-revenue-slowdown.md]] OpenAI reportedly sees major revenue slowdown `pillar:business` `score:0.255`
 - [[openai-repotedly-in-talks-to-raise-30b-round-at-14t-valuation.md]] OpenAI repotedly in talks to raise $30B round at $1.4T valuation `pillar:business` `score:0.305`
 - [[openai-researcher-miles-wang-in-talks-to-launch-ai-drug-discovery-startup-valued.md]] OpenAI researcher Miles Wang in talks to launch AI drug discovery startup valued `pillar:business` `score:0.445`
 - [[openai-submits-s-1-draft-to-sec.md]] OpenAI Submits S-1 Draft to SEC `pillar:business` `score:0.45`

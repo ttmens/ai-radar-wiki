@@ -33,6 +33,21 @@
           }
         ],
         "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "frances-first-electronic-instrument-library-to-open-in-saint-denis",
+            "title": "France's first electronic instrument library to open in Saint-Denis",
+            "score": 0.15,
+            "url": "https://news.ycombinator.com/item?id=50806671",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
       }
     ],
     "narratives": [
@@ -43,9 +58,9 @@
         "action": "建议：关注工具链发展，考虑引入专用工具或评估自研可行性。行业成熟意味着标准化窗口接近。"
       }
     ],
-    "stats": "🤖 技术能力: 16 | 📱 产品模式: 1",
-    "total_items": 17,
-    "high_value_count": 13,
+    "stats": "🤖 技术能力: 24 | 📱 产品模式: 1 | 🔧 工具生态: 1",
+    "total_items": 26,
+    "high_value_count": 15,
     "all_today_ids": [
       {
         "id": "dario-amodei-wants-to-destroy-open-llms-through-the-trace-act",
@@ -76,6 +91,10 @@
         "label": "I'm back to daily-driving a BlackBerry, kind of"
       },
       {
+        "id": "zoox-co-founder8217s-newest-project-is-a-shape-shifting-delivery-robot",
+        "label": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot"
+      },
+      {
         "id": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
         "label": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning"
       },
@@ -96,8 +115,16 @@
         "label": "Jensen Huang had another bad day in Congress"
       },
       {
+        "id": "tensorflow-enters-maintenance-mode",
+        "label": "TensorFlow Enters Maintenance Mode"
+      },
+      {
         "id": "ask-hn-technical-books-for-learning-ai",
         "label": "Ask HN: Technical books for learning AI?"
+      },
+      {
+        "id": "search-smuggling-ai-rigs-its-research-to-prove-its-point",
+        "label": "Search smuggling: AI rigs its research to prove its point"
       },
       {
         "id": "i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes",
@@ -112,11 +139,35 @@
         "label": "Snail Box"
       },
       {
+        "id": "show-hn-my-experiment-in-adapting-hackertubes-model-to-other-fields",
+        "label": "Show HN: My experiment in adapting HackerTube's model to other fields"
+      },
+      {
+        "id": "show-hn-ai-era-an-open-timeline-of-artificial-intelligence-since-1700",
+        "label": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
+      },
+      {
+        "id": "frances-first-electronic-instrument-library-to-open-in-saint-denis",
+        "label": "France's first electronic instrument library to open in Saint-Denis"
+      },
+      {
         "id": "show-hn-trained-a-2b-llm-for-multilingual-grammar-checking",
         "label": "Show HN: Trained a 2B LLM for multilingual grammar checking"
+      },
+      {
+        "id": "managing-ubuntu-desktops-as-code",
+        "label": "Managing Ubuntu Desktops \"As Code\""
+      },
+      {
+        "id": "show-hn-rdui-reaction-diffusion-sandbox-webgpu",
+        "label": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)"
+      },
+      {
+        "id": "show-hn-i-rebuilt-haraka-my-programmable-mail-server-as-a-full-mail-suite",
+        "label": "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite"
       }
     ],
     "date_bj": "2026-12-12 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-12 08:04:08"
+    "generated_at_bj": "2026-12-12 18:02:19"
   }
 }
