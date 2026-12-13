@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-13 | Total pages: 7014
+> Last updated: 2026-12-14 | Total pages: 7020
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -50,6 +50,7 @@
 - [[93-of-paint-splatters-are-valid-perl-programs-2019.md]] 93% of paint splatters are valid Perl programs (2019) `pillar:capabilities` `score:0.405`
 - [[a-0-click-exploit-chain-for-the-pixel-10.md]] A 0-click exploit chain for the Pixel 10 `pillar:capabilities` `score:0.41`
 - [[a-10-year-old-cnn-outperforms-frontier-llms-for-skin-cancer-diagnosis.md]] A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis `pillar:capabilities` `score:0.505`
+- [[a-11t-parameter-frontier-model-on-a-499-laptop-offline.md]] A 1.1T-parameter Frontier model on a $499 laptop offline `pillar:capabilities` `score:0.155`
 - [[a-1969-camera-operators-strike-created-upstairs-downstairs-multiverse.md]] A 1969 camera operators' strike created Upstairs Downstairs multiverse `pillar:capabilities` `score:0.135`
 - [[a-500-rl-fine-tune-of-a-9b-open-model-beat-frontier-models-on-catalog-review.md]] A $500 RL fine-tune of a 9B open model beat frontier models on catalog review `pillar:capabilities` `score:0.365`
 - [[a-beginners-guide-to-local-ai-with-inkling-qwen-and-unsloth.md]] A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth `pillar:capabilities` `score:0.505`
@@ -236,6 +237,7 @@
 - [[alexnot-is-a-pure-symbolic-arc-agi-12-solver.md]] AlexNot is a pure-symbolic ARC-AGI-1/2 solver `pillar:capabilities` `score:0.205`
 - [[alexsjonesllmfit.md]] AlexsJones/llmfit `pillar:capabilities` `score:0.405`
 - [[algebraic-effects-for-the-rest-of-us.md]] Algebraic Effects for the Rest of Us `pillar:capabilities` `score:0.255`
+- [[algebraic-independence-of-odd-zeta-values-pdf.md]] Algebraic Independence of Odd Zeta Values [pdf] `pillar:capabilities` `score:0.155`
 - [[alibaba-open-sources-ai-model-that-can-detect-cancer-and-nearly-150-conditions.md]] Alibaba open-sources AI model that can detect cancer and nearly 150 conditions `pillar:capabilities` `score:0.255`
 - [[alibabamnn.md]] alibaba/MNN `pillar:capabilities` `score:0.615`
 - [[alignment-pretraining-ai-discourse-creates-self-fulfilling-misalignment.md]] Alignment pretraining: AI discourse creates self-fulfilling (mis)alignment `pillar:capabilities` `score:0.43`
@@ -2165,6 +2167,7 @@
 - [[replit8217s-ceo-says-the-future-of-work-is-the-8216self-driving-company8217.md]] Replit&#8217;s CEO says the future of work is the &#8216;self-driving company&#8 `pillar:capabilities` `score:0.305`
 - [[repository-is-maintained-by-the-new-official-heretic-community.md]] Repository Is Maintained by the New Official Heretic Community `pillar:capabilities` `score:0.155`
 - [[research-acceleration-the-view-inside-openai.md]] Research acceleration: The view inside OpenAI `pillar:capabilities` `score:0.305`
+- [[researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks.md]] Researchers found that video games like Tetris can hinder AI cyberattacks `pillar:capabilities` `score:0.305`
 - [[researchers-used-anthropic8217s-claude-to-hack-into-openai.md]] Researchers used Anthropic&#8217;s Claude to hack into OpenAI `pillar:capabilities` `score:0.305`
 - [[researchers-wanted-preschool-teachers-to-wear-cameras-to-train-ai.md]] Researchers Wanted Preschool Teachers to Wear Cameras to Train AI `pillar:capabilities` `score:0.36`
 - [[resistance-training-prescription-for-muscle-function-hypertrophy-in-health.md]] Resistance Training Prescription for Muscle Function, Hypertrophy in Health `pillar:capabilities` `score:0.205`
@@ -2239,6 +2242,7 @@
 - [[scrapegraphaiscrapegraph-ai.md]] ScrapeGraphAI/Scrapegraph-ai `pillar:capabilities` `score:0.405`
 - [[screenpipescreenpipe.md]] screenpipe/screenpipe `pillar:capabilities` `score:0.615`
 - [[scrolled-wants-to-turn-textbooks-into-tiktok.md]] ScrollEd wants to turn textbooks into TikTok `pillar:capabilities` `score:0.305`
+- [[seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-demand.md]] Seagate has sold out all of next years HDD supply, raising prices to test demand `pillar:capabilities` `score:0.305`
 - [[seagates-new-hybrid-drive-raises-some-old-questions.md]] Seagate's new hybrid drive raises some old questions `pillar:capabilities` `score:0.255`
 - [[sealed-tomb-filled-with-paintings-and-inscriptions-discovered-in-egypt.md]] Sealed tomb filled with paintings and inscriptions discovered in Egypt `pillar:capabilities` `score:0.135`
 - [[sean-carroll-explains-the-biggest-ideas-in-the-universe-full-interview-video-202.md]] Sean Carroll explains the biggest ideas in the universe – Full Interview [video] `pillar:capabilities` `score:0.255`
@@ -2373,6 +2377,7 @@
 - [[show-hn-giving-opus-55-a-simulated-paint-canvas.md]] Show HN: Giving Opus 5.5 a simulated paint canvas `pillar:capabilities` `score:0.155`
 - [[show-hn-glycemicgpt-open-source-ai-powered-diabetes-management.md]] Show HN: GlycemicGPT – Open-source AI-powered diabetes management `pillar:capabilities` `score:0.33`
 - [[show-hn-gomodel-an-open-source-ai-gateway-litellm-alternative.md]] Show HN: GoModel – an open-source AI gateway – LiteLLM alternative `pillar:capabilities` `score:0.255`
+- [[show-hn-gpt-63-astra-and-gemini-made-geb-videos-and-playgrounds.md]] Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds `pillar:capabilities` `score:0.155`
 - [[show-hn-hacker-news-with-ai-stories-filtered-out.md]] Show HN: Hacker News with AI stories filtered out `pillar:capabilities` `score:0.155`
 - [[show-hn-hacker-news-without-ai.md]] Show HN: Hacker News, without AI `pillar:capabilities` `score:0.255`
 - [[show-hn-hackers-for-granny-defense-against-industrialized-elder-fraud.md]] Show HN: Hackers for Granny (defense against industrialized elder fraud) `pillar:capabilities` `score:0.33`
@@ -5249,6 +5254,7 @@
 - [[show-hn-i-built-a-smart-proxy-so-your-coding-agent-can-run-loose.md]] Show HN: I built a smart proxy so your coding agent can run loose `pillar:patterns` `score:0.33`
 - [[show-hn-i-built-otis-a-minimal-ai-agent-that-runs-local-models-out-of-the-box.md]] Show HN: I built Otis, a minimal AI agent that runs local models out of the box `pillar:patterns` `score:0.155`
 - [[show-hn-i-have-been-clawed-index-of-coding-agent-incidents.md]] Show HN: I Have Been Clawed – Index of coding agent incidents `pillar:patterns` `score:0.155`
+- [[show-hn-i-left-ai-agents-running-for-15-days-to-build-a-video-codec.md]] Show HN: I left AI agents running for 15 days to build a video codec `pillar:patterns` `score:0.155`
 - [[show-hn-i-missed-the-moving-blocks-so-i-built-a-real-linux-disk-defragmenter.md]] Show HN: I missed the moving blocks, so I built a real Linux disk defragmenter `pillar:patterns` `score:0.155`
 - [[show-hn-i-put-an-ai-agent-on-a-nokia-110.md]] Show HN: I Put an AI Agent on a Nokia 110 `pillar:patterns` `score:0.155`
 - [[show-hn-i-rl-trained-an-agent-that-trains-models-with-rl-for-13k.md]] Show HN: I RL-trained an agent that trains models with RL (for –$1.3k) `pillar:patterns` `score:0.43`

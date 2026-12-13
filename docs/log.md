@@ -7295,3 +7295,6 @@
 - create: google-may-have-paused-its-work-with-data-labeling-startup-mercor.md
 - create: ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl.md
 - create: show-hn-offidia-offline-notion-alternative-in-a-single-html-file.md
+
+## [2026-12-14 00:02] sync v3 | 3 new | pillars: {'capabilities': 2, 'patterns': 1}
+- create: researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks.md

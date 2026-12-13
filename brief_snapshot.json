@@ -1,66 +1,22 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T08:05:05.144925+08:00",
-  "item_count": 5,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:02:50.651273+08:00",
+  "item_count": 1,
   "items": [
     {
-      "id": "openai-claims-a-proof-of-schanuels-conjecture-pdf",
-      "label": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50869920",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "olisticwarriorjs",
-      "label": "olistic/warriorjs",
-      "summary": "🏰 An exciting game of programming and Artificial Intelligence",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "github",
-      "source_type": "github",
-      "url": "https://github.com/olistic/warriorjs",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "ask-hn-why-doesnt-anthropic-ship-a-software-factory",
-      "label": "Ask HN: Why doesn't Anthropic ship a software factory?",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.325,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50859956",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
-      "label": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "id": "researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "label": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-      "label": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "date": "2026-12-13"
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "date": "2026-12-14"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11429,
-    "edges": 12838
+    "real_nodes": 11435,
+    "edges": 12844
   }
 }

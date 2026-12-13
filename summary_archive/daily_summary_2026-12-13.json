@@ -2,7 +2,7 @@
   "daily_summary": {
     "date": "2026-12-13",
     "headline": "今日 AI 情报 · 2026-12-13",
-    "overview": "今日共采集 13 条情报",
+    "overview": "今日共采集 18 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -14,6 +14,21 @@
             "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
             "score": 0.35,
             "url": "https://news.ycombinator.com/item?id=50869920",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "show-hn-i-left-ai-agents-running-for-15-days-to-build-a-video-codec",
+            "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+            "score": 0.15,
+            "url": "https://cribbinsb.github.io/nanocodec/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -36,9 +51,9 @@
       }
     ],
     "narratives": [],
-    "stats": "🤖 技术能力: 12 | 💰 商业趋势: 1",
-    "total_items": 13,
-    "high_value_count": 5,
+    "stats": "🤖 技术能力: 16 | 💰 商业趋势: 1 | 📱 产品模式: 1",
+    "total_items": 18,
+    "high_value_count": 6,
     "all_today_ids": [
       {
         "id": "openai-claims-a-proof-of-schanuels-conjecture-pdf",
@@ -55,6 +70,10 @@
       {
         "id": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
         "label": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former empl"
+      },
+      {
+        "id": "seagate-has-sold-out-all-of-next-years-hdd-supply-raising-prices-to-test-demand",
+        "label": "Seagate has sold out all of next years HDD supply, raising prices to test demand"
       },
       {
         "id": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
@@ -81,12 +100,28 @@
         "label": "Zinc: An OCaml Bytecode CPU on FPGA"
       },
       {
+        "id": "a-11t-parameter-frontier-model-on-a-499-laptop-offline",
+        "label": "A 1.1T-parameter Frontier model on a $499 laptop offline"
+      },
+      {
+        "id": "show-hn-i-left-ai-agents-running-for-15-days-to-build-a-video-codec",
+        "label": "Show HN: I left AI agents running for 15 days to build a video codec"
+      },
+      {
         "id": "show-hn-offidia-offline-notion-alternative-in-a-single-html-file",
         "label": "Show HN: Offidia – Offline Notion alternative in a single HTML file"
       },
       {
+        "id": "show-hn-gpt-63-astra-and-gemini-made-geb-videos-and-playgrounds",
+        "label": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds"
+      },
+      {
         "id": "openais-proof-of-the-extended-riemann-hypothesis-passes-lean-checks",
         "label": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
+      },
+      {
+        "id": "algebraic-independence-of-odd-zeta-values-pdf",
+        "label": "Algebraic Independence of Odd Zeta Values [pdf]"
       },
       {
         "id": "show-hn-fixing-ikeas-locked-air-monitor-by-writing-to-its-sensors-i²c-bus",
@@ -94,6 +129,6 @@
       }
     ],
     "date_bj": "2026-12-13 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-13 08:04:31"
+    "generated_at_bj": "2026-12-13 18:02:21"
   }
 }
