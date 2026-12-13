@@ -1,8 +1,63 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T00:02:50.651273+08:00",
-  "item_count": 1,
+  "generated_at": "2026-12-14T06:02:46.423106+08:00",
+  "item_count": 7,
   "items": [
+    {
+      "id": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-days",
+      "label": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.425,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "ai-agent-cracks-hdmis-hdcp-2x-encryption-with-keys-from-303-monitors",
+      "label": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "patterns",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50869724",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "deterministic-bittorrent-infohashes-for-open-weight-models",
+      "label": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "claude-users-biggest-request-is-ai-safety",
+      "label": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "label": "Next year, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "date": "2026-12-14"
+    },
     {
       "id": "researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
       "label": "Researchers found that video games like Tetris can hinder AI cyberattacks",
@@ -13,10 +68,21 @@
       "source_type": "techcrunch",
       "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "date": "2026-12-14"
+    },
+    {
+      "id": "there8217s-more-to-the-ai-viking-slop-that8217s-circulating-the-internet",
+      "label": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "date": "2026-12-14"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11435,
-    "edges": 12844
+    "real_nodes": 11442,
+    "edges": 12853
   }
 }

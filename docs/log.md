@@ -7298,3 +7298,12 @@
 
 ## [2026-12-14 00:02] sync v3 | 3 new | pillars: {'capabilities': 2, 'patterns': 1}
 - create: researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks.md
+
+## [2026-12-14 06:02] sync v3 | 7 new | pillars: {'capabilities': 4, 'patterns': 3}
+- create: ai-is-writing-the-equivalent-of-the-public-internet-every-15-days.md
+- create: ai-agent-cracks-hdmis-hdcp-2x-encryption-with-keys-from-303-monitors.md
+- create: deterministic-bittorrent-infohashes-for-open-weight-models.md
+- create: ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading.md
+- create: next-year-apple-could-launch-smart-glasses-and-so-many-iphones.md
+- create: claude-users-biggest-request-is-ai-safety.md
+- create: there8217s-more-to-the-ai-viking-slop-that8217s-circulating-the-internet.md

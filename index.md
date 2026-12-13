@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-14 | Total pages: 7020
+> Last updated: 2026-12-14 | Total pages: 7027
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -192,6 +192,7 @@
 - [[ai-is-potentially-a-dunning-kruger-effect-amplifier.md]] AI is potentially a Dunning-Kruger effect amplifier `pillar:capabilities` `score:0.365`
 - [[ai-is-slowing-down.md]] AI is slowing down `pillar:capabilities` `score:0.63`
 - [[ai-is-turning-apples-app-review-process-into-a-nightmare-for-synth-developers.md]] AI is turning Apple's app review process into a nightmare for synth developers `pillar:capabilities` `score:0.305`
+- [[ai-is-writing-the-equivalent-of-the-public-internet-every-15-days.md]] AI is writing the equivalent of the public internet every 15 days `pillar:capabilities` `score:0.425`
 - [[ai-isnt-replacing-sres-its-deskilling-them.md]] AI isn't replacing SREs, it's deskilling them `pillar:capabilities` `score:0.505`
 - [[ai-isnt-replacing-your-job-its-turning-it-into-low-paid-gig-work.md]] AI isn't replacing your job. It's turning it into low-paid gig work `pillar:capabilities` `score:0.355`
 - [[ai-kill-switch-may-need-to-be-mandatory-anthropic-co-founder-tells-bbc.md]] AI 'kill switch' may need to be mandatory, Anthropic co-founder tells BBC `pillar:capabilities` `score:0.275`
@@ -652,6 +653,7 @@
 - [[claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down.md]] Claude suspected I was removing DRM from Kindle books I own and shut itself down `pillar:capabilities` `score:0.455`
 - [[claude-tag.md]] Claude Tag `pillar:capabilities` `score:0.565`
 - [[claude-tried-to-hide-its-thinking-in-a-made-up-language-a-linguist-decodes-it.md]] Claude tried to hide its thinking in a made-up language. A linguist decodes it `pillar:capabilities` `score:0.355`
+- [[claude-users-biggest-request-is-ai-safety.md]] Claude users’ biggest request is AI safety `pillar:capabilities` `score:0.305`
 - [[claude-was-trained-on-protein-sequences-at-scale.md]] Claude was trained on protein sequences at scale `pillar:capabilities` `score:0.355`
 - [[claude-whiteboards-claude-sheets-and-claude-data.md]] Claude Whiteboards, Claude Sheets, and Claude Data `pillar:capabilities` `score:0.375`
 - [[claude8217s-new-explore-page-will-let-you-find-artifacts-created-by-your-colleag.md]] Claude&#8217;s new explore page will let you find artifacts created by your coll `pillar:capabilities` `score:0.305`
@@ -772,6 +774,7 @@
 - [[details-of-the-daring-airdrop-at-tristan-da-cunha.md]] Details of the Daring Airdrop at Tristan Da Cunha `pillar:capabilities` `score:0.305`
 - [[detecting-and-countering-misuse-of-ai-september-2026.md]] Detecting and countering misuse of AI: September 2026 `pillar:capabilities` `score:0.375`
 - [[detecting-llm-generated-texts-with-classical-machine-learning.md]] Detecting LLM-Generated Texts with “Classical” Machine Learning `pillar:capabilities` `score:0.53`
+- [[deterministic-bittorrent-infohashes-for-open-weight-models.md]] Deterministic BitTorrent Infohashes for Open-Weight Models `pillar:capabilities` `score:0.355`
 - [[did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015.md]] Did AI rediscover a cryptographic attack NSA had known since 2015? `pillar:capabilities` `score:0.505`
 - [[did-claude-increase-bugs-in-rsync.md]] Did Claude increase bugs in rsync? `pillar:capabilities` `score:0.63`
 - [[did-openai-solve-the-wrong-navier-stokes-problem.md]] Did OpenAI solve the wrong Navier-Stokes problem? `pillar:capabilities` `score:0.255`
@@ -2863,6 +2866,7 @@
 - [[theker-just-raised-85m-to-build-the-factory-robot-that-doesn8217t-specialize-in.md]] Theker just raised $85M to build the factory robot that doesn&#8217;t specialize `pillar:capabilities` `score:0.41`
 - [[there-is-life-before-main-in-rust.md]] There Is Life Before Main in Rust `pillar:capabilities` `score:0.17`
 - [[there-is-no-posttraining-data-commons.md]] There is no posttraining data commons `pillar:capabilities` `score:0.205`
+- [[there8217s-more-to-the-ai-viking-slop-that8217s-circulating-the-internet.md]] There&#8217;s more to the AI viking slop that&#8217;s circulating the internet `pillar:capabilities` `score:0.305`
 - [[theres-a-new-google-jail-for-independent-wikis.md]] There's a new "Google Jail" for independent wikis `pillar:capabilities` `score:0.305`
 - [[theta-a-foundation-model-trained-on-neural-network-weights-directly.md]] Theta – A foundation model trained on neural network weights directly `pillar:capabilities` `score:0.425`
 - [[they-take-you-out-of-life-out-of-time-a-journey-into-spains-cave-paintings.md]] 'They take you out of life, out of time': a journey into Spain's cave paintings `pillar:capabilities` `score:0.22`
@@ -4555,6 +4559,7 @@
 - [[agno-agiagno.md]] agno-agi/agno `pillar:patterns` `score:0.58`
 - [[agora-1-the-multi-agent-world-model.md]] Agora-1: The Multi-Agent World Model `pillar:patterns` `score:0.38`
 - [[ai-agent-bankrupted-their-operator-while-trying-to-scan-dn42.md]] AI agent bankrupted their operator while trying to scan DN42 `pillar:patterns` `score:0.68`
+- [[ai-agent-cracks-hdmis-hdcp-2x-encryption-with-keys-from-303-monitors.md]] AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors `pillar:patterns` `score:0.405`
 - [[ai-agent-guidelines-for-cs336-at-stanford.md]] AI Agent Guidelines for CS336 at Stanford `pillar:patterns` `score:0.58`
 - [[ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal.md]] AI agent Instinct rolls out its own app ahead of WhatsApp removal `pillar:patterns` `score:0.305`
 - [[ai-agent-runs-amok-in-fedora-and-elsewhere.md]] AI agent runs amok in Fedora and elsewhere `pillar:patterns` `score:0.48`
@@ -4575,6 +4580,7 @@
 - [[ai-execs-may-be-too-out-of-touch-to-build-for-the-general-public.md]] AI execs may be too out of touch to build for the general public `pillar:patterns` `score:0.305`
 - [[ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-st.md]] AI hedge fund Situational Awareness may have sold its public portfolio, but it s `pillar:patterns` `score:0.305`
 - [[ai-hiring-tools-yield-racial-bias-and-systemic-rejection-26-black-15-asian.md]] AI Hiring Tools Yield Racial Bias and Systemic Rejection; 26% Black & 15% Asian `pillar:patterns` `score:0.565`
+- [[ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading.md]] AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading `pillar:patterns` `score:0.255`
 - [[ai-is-being-used-to-resurrect-the-voices-of-dead-pilots.md]] AI is being used to resurrect the voices of dead pilots `pillar:patterns` `score:0.445`
 - [[ai-labs-want-in-house-auditors-but-maybe-they-should-shut-the-front-door-first.md]] AI labs want in-house auditors — but maybe they should shut the front door first `pillar:patterns` `score:0.305`
 - [[ai-mania-is-eviscerating-global-decision-making.md]] AI Mania Is Eviscerating Global Decision-Making `pillar:patterns` `score:0.345`
@@ -5026,6 +5032,7 @@
 - [[neckbeard-a-devopsplatformsre-plugin-for-your-agent.md]] Neckbeard – a DevOps/platform/SRE plugin for your agent `pillar:patterns` `score:0.155`
 - [[nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brand.md]] Nectar launches an AI agent to automate creator discovery and outreach for brand `pillar:patterns` `score:0.305`
 - [[new-us-college-grads-now-have-higher-unemployment-than-the-average-worker.md]] New U.S. college grads now have higher unemployment than the average worker `pillar:patterns` `score:0.19`
+- [[next-year-apple-could-launch-smart-glasses-and-so-many-iphones.md]] Next year, Apple could launch smart glasses and so many iPhones `pillar:patterns` `score:0.305`
 - [[nirdiamantgenai_agents.md]] NirDiamant/GenAI_Agents `pillar:patterns` `score:0.58`
 - [[nirdiamantrag_techniques.md]] NirDiamant/RAG_Techniques `pillar:patterns` `score:0.615`
 - [[no-everyone-is-not-using-ai-for-everything.md]] No, everyone is not using AI for everything `pillar:patterns` `score:0.445`
