@@ -1,0 +1,25 @@
+{
+  "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+  "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.",
+  "url": "http://arxiv.org/abs/2612.19026v1",
+  "authors": [
+    "Dheeraj Vattikonda",
+    "Michael Noukhovitch",
+    "Haolun Wu",
+    "Quan Shi",
+    "Aaron Courville"
+  ],
+  "published": "2026-12-11T18:58:44Z",
+  "tag": "Paper",
+  "pillar": "patterns",
+  "pillar_keywords": [
+    "agent",
+    "multi-agent",
+    "autonomous"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

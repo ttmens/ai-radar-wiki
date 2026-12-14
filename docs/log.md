@@ -7307,3 +7307,19 @@
 - create: next-year-apple-could-launch-smart-glasses-and-so-many-iphones.md
 - create: claude-users-biggest-request-is-ai-safety.md
 - create: there8217s-more-to-the-ai-viking-slop-that8217s-circulating-the-internet.md
+
+## [2026-12-14 20:04] sync v3 | 14 new | pillars: {'capabilities': 8, 'patterns': 2, 'ecosystem': 4}
+- create: schetch-benchmarking-vlms-for-verifiable-pcb-schematic-reconstruction-from-image.md
+- create: plami-efficient-robot-agents-for-long-horizon-manipulation.md
+- create: beyond-compliance-norm-internalisation-in-multi-agent-systems.md
+- create: eigenmark-robust-and-undetectable-image-watermarking.md
+- create: paradifferential-neural-operators-better-call-bony-for-non-linear-pdes.md
+- create: aτa-a-benchmark-for-multi-agent-interaction-in-agentic-economies.md
+- create: polycosci-a-recurrent-agent-harness-for-polymer-discovery-with-molecular-dynamic.md
+- create: harnesskg-evolving-hypergraph-memory-for-llm-context-engineering.md
+- create: mathematica-incognita-characterizing-open-ended-mathematical-exploration-in-lang.md
+- create: sstc-towards-a-fundamental-understanding-of-sample-specific-and-sample-agnostic.md
+- create: l2ofor2sp-learning-to-optimize-for-two-stage-stochastic-programs-with-continuous.md
+- create: topology-governs-steerability-geometry-and-causal-control-of-physical-variables.md
+- create: tortillagit-tortoisegit-for-everyone.md
+- create: young-viewers-are-losing-interest-in-ai-made-content.md

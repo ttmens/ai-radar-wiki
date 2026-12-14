@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-14 | Total pages: 7027
+> Last updated: 2026-12-14 | Total pages: 7041
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -2901,6 +2901,7 @@
 - [[too-dangerous-or-just-too-expensive-the-real-reason-anthropic-is-hiding-mythos.md]] Too dangerous or just too expensive? The real reason Anthropic is hiding Mythos `pillar:capabilities` `score:0.38`
 - [[tools-for-exploring-the-souls-of-large-language-models.md]] Tools for exploring the souls of large language models `pillar:capabilities` `score:0.155`
 - [[top-open-problems-in-mathematics-ranked-by-llm-assessed-importance.md]] Top open problems in mathematics ranked by LLM-assessed importance `pillar:capabilities` `score:0.255`
+- [[tortillagit-tortoisegit-for-everyone.md]] TortillaGit: TortoiseGit for Everyone! `pillar:capabilities` `score:0.255`
 - [[train-sim-created-by-just-one-person-is-being-called-the-best-ever-made.md]] Train sim created by just one person is being called the best ever made `pillar:capabilities` `score:0.41`
 - [[train-simulator-controller.md]] Train Simulator Controller `pillar:capabilities` `score:0.205`
 - [[training-a-38b-llm-to-0384-core-for-998.md]] Training a 3.8B LLM to 0.384 CORE for $998 `pillar:capabilities` `score:0.205`
@@ -3167,6 +3168,7 @@
 - [[you-don8217t-need-to-believe-in-a-god-to-get-a-religious-exemption-from-using-ai.md]] You don&#8217;t need to believe in a god to get a religious exemption from using `pillar:capabilities` `score:0.305`
 - [[you-dont-align-an-ai-you-align-with-it.md]] You Don't Align an AI, You Align with It `pillar:capabilities` `score:0.43`
 - [[you-only-need-the-frontier-model-for-one-single-edit.md]] You only need the frontier model for one single edit `pillar:capabilities` `score:0.43`
+- [[young-viewers-are-losing-interest-in-ai-made-content.md]] Young viewers are losing interest in AI-made content `pillar:capabilities` `score:0.505`
 - [[your-final-chance-to-grab-your-exhibit-table-at-techcrunch-disrupt-2026-is-octob.md]] Your final chance to grab your exhibit table at TechCrunch Disrupt 2026 is Octob `pillar:capabilities` `score:0.305`
 - [[your-gaming-data-could-be-the-secret-to-agi-according-to-this-bezos-backed-start.md]] Your gaming data could be the secret to AGI, according to this Bezos-backed star `pillar:capabilities` `score:0.305`
 - [[your-intellectual-fly-is-open-when-you-use-an-llm-to-author-a-post-2025.md]] Your intellectual fly is open when you use an LLM to author a post (2025) `pillar:capabilities` `score:0.505`
@@ -3553,6 +3555,7 @@
 - [[efficient-edge-aware-attention-network-for-graph-generation.md]] Efficient Edge-aware Attention Network for Graph Generation `pillar:capabilities` `score:0.305`
 - [[efficient-test-time-finetuning-of-llms-via-convex-reconstruction-and-gradient-ca.md]] Efficient Test-Time Finetuning of LLMs via Convex Reconstruction and Gradient Ca `pillar:capabilities` `score:0.48`
 - [[eg-arsa-an-expert-grounded-open-model-for-visual-road-safety-auditing-in-low-res.md]] EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Re `pillar:capabilities` `score:0.305`
+- [[eigenmark-robust-and-undetectable-image-watermarking.md]] EigenMark : Robust and Undetectable Image Watermarking `pillar:capabilities` `score:0.255`
 - [[elastic-attention-cores-for-scalable-vision-transformers.md]] Elastic Attention Cores for Scalable Vision Transformers `pillar:capabilities` `score:0.305`
 - [[elf-embedded-language-flows.md]] ELF: Embedded Language Flows `pillar:capabilities` `score:0.305`
 - [[elsa3d-elastic-semantic-anchoring-for-unified-3d-understanding-and-generation.md]] ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation `pillar:capabilities` `score:0.48`
@@ -3713,6 +3716,7 @@
 - [[haorfloodalert-deseasonalized-ml-ensemble-for-72-hour-flood-prediction-in-bangla.md]] HaorFloodAlert: Deseasonalized ML Ensemble for 72-Hour Flood Prediction in Bangl `pillar:capabilities` `score:0.445`
 - [[harness-zero-harness-distillation-via-agent-as-harness.md]] Harness-Zero: Harness Distillation via Agent-as-Harness `pillar:capabilities` `score:0.305`
 - [[harnessing-agentic-evolution.md]] Harnessing Agentic Evolution `pillar:capabilities` `score:0.48`
+- [[harnesskg-evolving-hypergraph-memory-for-llm-context-engineering.md]] HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering `pillar:capabilities` `score:0.255`
 - [[heads-of-security-learned-attention-gates-improve-prompt-injection-robustness.md]] Heads of Security: Learned Attention Gates Improve Prompt Injection Robustness `pillar:capabilities` `score:0.305`
 - [[hide-and-seek-hide-concepts-to-seek-explanations-for-black-box-models.md]] Hide and Seek: HIDE Concepts to SEEK explanations for black box models `pillar:capabilities` `score:0.255`
 - [[hierarchical-advantage-weighting-for-online-rl-fine-tuning-of-vlas-from-sparse-e.md]] Hierarchical Advantage Weighting for Online RL Fine-Tuning of VLAs from Sparse E `pillar:capabilities` `score:0.445`
@@ -3801,6 +3805,7 @@
 - [[kv-fold-one-step-kv-cache-recurrence-for-long-context-infer.md]] KV-Fold: One-Step KV-Cache Recurrence for Long-Context Inference `pillar:capabilities` `score:0.305`
 - [[kv-streams-for-efficient-compaction-in-agentic-reinforcement-learning.md]] KV-streams for Efficient Compaction in Agentic Reinforcement Learning `pillar:capabilities` `score:0.305`
 - [[kveraser-learning-to-steer-kv-cache-for-efficient-localized-context-erasing.md]] KVEraser: Learning to Steer KV Cache for Efficient Localized Context Erasing `pillar:capabilities` `score:0.48`
+- [[l2ofor2sp-learning-to-optimize-for-two-stage-stochastic-programs-with-continuous.md]] L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuou `pillar:capabilities` `score:0.255`
 - [[label-wording-augmentation-in-a-typed-decision-encoder-gains-on-unfamiliar-words.md]] Label-Wording Augmentation in a Typed-Decision Encoder: Gains on Unfamiliar Word `pillar:capabilities` `score:0.305`
 - [[lace-layer-wise-compression-for-dynamic-frame-rate-codecs.md]] LACE: Layer-Wise Compression for Dynamic Frame Rate Codecs `pillar:capabilities` `score:0.305`
 - [[lacuna-a-testbed-for-evaluating-localization-precision-for-llm-unlearning.md]] LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning `pillar:capabilities` `score:0.445`
@@ -4024,6 +4029,7 @@
 - [[pairwise-preference-reward-and-group-based-diversity-enhancement-for-superior-op.md]] Pairwise Preference Reward and Group-Based Diversity Enhancement for Superior Op `pillar:capabilities` `score:0.48`
 - [[pandoras-ai-model-routing-box-efficient-allocation-with-costly-value-estimation.md]] Pandora's AI Model Routing Box: Efficient Allocation with Costly Value Estimatio `pillar:capabilities` `score:0.255`
 - [[para-pipe-exploiting-hierarchical-operator-parallelism-of-ml-computational-graph.md]] Para-Pipe: Exploiting Hierarchical Operator Parallelism of ML Computational Grap `pillar:capabilities` `score:0.305`
+- [[paradifferential-neural-operators-better-call-bony-for-non-linear-pdes.md]] Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs `pillar:capabilities` `score:0.255`
 - [[parallel-decoding-distillation-for-fast-image-and-video-generation.md]] Parallel Decoding Distillation for Fast Image and Video Generation `pillar:capabilities` `score:0.48`
 - [[parameter-efficient-hybrid-transformer-peht-for-network-traffic-prediction-via-d.md]] Parameter Efficient Hybrid Transformer (PEHT) for Network Traffic Prediction via `pillar:capabilities` `score:0.395`
 - [[parameterized-complexity-of-l_p-lipschitz-constants-for-input-convex-neural-netw.md]] Parameterized Complexity of $L_p$-Lipschitz Constants for Input Convex Neural Ne `pillar:capabilities` `score:0.305`
@@ -4058,6 +4064,7 @@
 - [[piper-a-programmable-distributed-training-system.md]] Piper: A Programmable Distributed Training System `pillar:capabilities` `score:0.515`
 - [[pivot-sd-efficient-self-distillation-for-masked-diffusion-language-models.md]] Pivot-SD: Efficient Self-Distillation for Masked Diffusion Language Models `pillar:capabilities` `score:0.255`
 - [[pixlrelight-controllable-relighting-via-intrinsic-conditioning.md]] PIXLRelight: Controllable Relighting via Intrinsic Conditioning `pillar:capabilities` `score:0.48`
+- [[plami-efficient-robot-agents-for-long-horizon-manipulation.md]] PLAMI: Efficient Robot Agents for Long-Horizon Manipulation `pillar:capabilities` `score:0.255`
 - [[planetary-prediction-engine-autonomous-geospatial-prediction-via-intelligent-dat.md]] Planetary Prediction Engine: Autonomous Geospatial Prediction via Intelligent Da `pillar:capabilities` `score:0.305`
 - [[planning-to-learn.md]] Planning to Learn `pillar:capabilities` `score:0.255`
 - [[planning-under-noise-with-neural-operators.md]] Planning under Noise with Neural Operators `pillar:capabilities` `score:0.305`
@@ -4209,6 +4216,7 @@
 - [[scaling-near-optimal-sft-rl-annotation-budget-allocation-from-small-to-large-llm.md]] Scaling Near-Optimal SFT-RL Annotation Budget Allocation from Small to Large LLM `pillar:capabilities` `score:0.305`
 - [[scenebind-binding-what-and-where-across-vision-audio-and-language.md]] SceneBind: Binding What and Where Across Vision, Audio and Language `pillar:capabilities` `score:0.48`
 - [[scenebloom-agentic-indoor-environment-generation-with-realistic-and-diverse-layo.md]] SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Lay `pillar:capabilities` `score:0.255`
+- [[schetch-benchmarking-vlms-for-verifiable-pcb-schematic-reconstruction-from-image.md]] SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Imag `pillar:capabilities` `score:0.255`
 - [[schgen-pcb-schematic-generation-with-semantic-grounded-code-representations.md]] SchGen: PCB Schematic Generation with Semantic-Grounded Code Representations `pillar:capabilities` `score:0.305`
 - [[scholarcatalyst-a-benchmark-for-retrieving-papers-that-inspire-new-research.md]] ScholarCatalyst: A Benchmark for Retrieving Papers That Inspire New Research `pillar:capabilities` `score:0.305`
 - [[scidiagramedit-learning-to-edit-scientific-diagrams-from-paper-revisions.md]] SciDiagramEdit: Learning to Edit Scientific Diagrams from Paper Revisions `pillar:capabilities` `score:0.445`
@@ -5557,6 +5565,8 @@
 - [[an-empirical-study-of-harness-design-for-coding-agents.md]] An Empirical Study of Harness Design for Coding Agents `pillar:patterns` `score:0.305`
 - [[auditing-asset-specific-preferences-in-financial-large-language-models-evidence.md]] Auditing Asset-Specific Preferences in Financial Large Language Models: Evidence `pillar:patterns` `score:0.515`
 - [[autosynthesis-an-agentic-system-for-automated-meta-analysis.md]] AutoSynthesis: An agentic system for automated meta-analysis `pillar:patterns` `score:0.48`
+- [[aτa-a-benchmark-for-multi-agent-interaction-in-agentic-economies.md]] A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies `pillar:patterns` `score:0.255`
+- [[beyond-compliance-norm-internalisation-in-multi-agent-systems.md]] Beyond Compliance: Norm Internalisation in Multi-Agent Systems `pillar:patterns` `score:0.255`
 - [[bias-induced-crossover-in-absolute-capacity-of-dense-associative-memory.md]] Bias-Induced Crossover in Absolute Capacity of Dense Associative Memory `pillar:patterns` `score:0.305`
 - [[calibrating-conservatism-for-scalable-oversight.md]] Calibrating Conservatism for Scalable Oversight `pillar:patterns` `score:0.48`
 - [[choosing-the-lens-strategic-perspective-activation-in-context-dependent-argument.md]] Choosing the Lens: Strategic Perspective Activation in Context-Dependent Argumen `pillar:patterns` `score:0.395`
@@ -6333,6 +6343,7 @@
 - [[locally-coherent-globally-incoherent-bounding-compositional-incoherence-in-multi.md]] Locally Coherent, Globally Incoherent: Bounding Compositional Incoherence in Mul `pillar:ecosystem` `score:0.305`
 - [[long-term-power-grid-planning-via-answer-set-programming.md]] Long-term Power Grid Planning via Answer Set Programming `pillar:ecosystem` `score:0.445`
 - [[mapping-the-ai-supply-chain-dependencies-vulnerabilities-and-market-concentratio.md]] Mapping the AI Supply Chain: Dependencies, Vulnerabilities, and Market Concentra `pillar:ecosystem` `score:0.305`
+- [[mathematica-incognita-characterizing-open-ended-mathematical-exploration-in-lang.md]] Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Lan `pillar:ecosystem` `score:0.255`
 - [[measuring-the-gap-between-human-and-llm-research-ideas.md]] Measuring the Gap Between Human and LLM Research Ideas `pillar:ecosystem` `score:0.305`
 - [[mechanism-design-for-alignment-and-control.md]] Mechanism Design for Alignment and Control `pillar:ecosystem` `score:0.305`
 - [[medphysbench-a-benchmark-for-evaluating-language-models-on-medical-physics-calcu.md]] MedPhysBench: A Benchmark for Evaluating Language Models on Medical Physics Calc `pillar:ecosystem` `score:0.305`
@@ -6367,6 +6378,7 @@
 - [[piper-content-based-table-search-via-profiling-and-llm-generated-pseudoqueries.md]] PIPER: Content-Based Table Search via profiling and LLM-Generated Pseudoqueries `pillar:ecosystem` `score:0.48`
 - [[pixel-a-co-designed-full-stack-robot-system-for-learning-general-purpose-mobile.md]] Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile `pillar:ecosystem` `score:0.305`
 - [[pixel-umi-learning-environment-aware-whole-body-manipulation-from-sensorized-hum.md]] Pixel-UMI: Learning Environment-Aware Whole-Body Manipulation from Sensorized Hu `pillar:ecosystem` `score:0.305`
+- [[polycosci-a-recurrent-agent-harness-for-polymer-discovery-with-molecular-dynamic.md]] PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynami `pillar:ecosystem` `score:0.255`
 - [[position-behavioural-assurance-cannot-verify-the-safety-claims-governance-now-de.md]] Position: Behavioural Assurance Cannot Verify the Safety Claims Governance Now D `pillar:ecosystem` `score:0.48`
 - [[prepared-or-unprepared-evaluating-healthcare-workforce-readiness-for-clinical-ad.md]] Prepared Or Unprepared? Evaluating Healthcare Workforce Readiness for Clinical A `pillar:ecosystem` `score:0.305`
 - [[prisa-proactive-infrastructure-lidar-framework-for-intersection-safety-assessmen.md]] PRISA: Proactive Infrastructure LiDAR Framework for Intersection Safety Assessme `pillar:ecosystem` `score:0.43`
@@ -6396,6 +6408,7 @@
 - [[skillcenter-a-large-scale-source-grounded-skill-library-for-autonomous-ai-agents.md]] SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agent `pillar:ecosystem` `score:0.48`
 - [[skillful-forecasting-of-offshore-winds-from-satellite-scatterometer-constellatio.md]] Skillful forecasting of offshore winds from satellite scatterometer constellatio `pillar:ecosystem` `score:0.305`
 - [[spectra-synthetic-ir-test-collections-with-relevance-oracles-and-controlled-dist.md]] SPECTRA: Synthetic IR Test Collections with Relevance Oracles and Controlled Dis `pillar:ecosystem` `score:0.395`
+- [[sstc-towards-a-fundamental-understanding-of-sample-specific-and-sample-agnostic.md]] SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic `pillar:ecosystem` `score:0.255`
 - [[star-panoptic-quality-selectively-evaluating-split-and-merged-instances.md]] Star Panoptic Quality: Selectively Evaluating Split and Merged Instances `pillar:ecosystem` `score:0.255`
 - [[stateful-online-monitoring-catches-distributed-agent-attacks.md]] Stateful Online Monitoring Catches Distributed Agent Attacks `pillar:ecosystem` `score:0.43`
 - [[statistical-learning-of-contractive-dynamical-representations-for-composite-adap.md]] Statistical Learning of Contractive Dynamical Representations for Composite Adap `pillar:ecosystem` `score:0.305`
@@ -6411,6 +6424,7 @@
 - [[the-theoretical-foundation-of-socratic-tests-dynamic-multimodal-conversational-e.md]] The Theoretical Foundation of Socratic Tests: Dynamic, Multimodal, Conversationa `pillar:ecosystem` `score:0.43`
 - [[thought-deciphering-via-hierarchical-eeg-to-text-alignment.md]] Thought-deciphering via hierarchical EEG-to-text alignment `pillar:ecosystem` `score:0.305`
 - [[toolcua-towards-optimal-gui-tool-path-orchestration-for-com.md]] ToolCUA: Towards Optimal GUI-Tool Path Orchestration for Computer Use Agents `pillar:ecosystem` `score:0.305`
+- [[topology-governs-steerability-geometry-and-causal-control-of-physical-variables.md]] Topology Governs Steerability: Geometry and Causal Control of Physical Variables `pillar:ecosystem` `score:0.255`
 - [[topology-preserving-neural-operator-learning-via-hodge-decomposition.md]] Topology-Preserving Neural Operator Learning via Hodge Decomposition `pillar:ecosystem` `score:0.41`
 - [[torchcurves-differentiable-parametric-curves.md]] TorchCurves: Differentiable Parametric Curves `pillar:ecosystem` `score:0.305`
 - [[toward-a-science-of-rl-dynamics-introducing-trait-selection-decomposition.md]] Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition `pillar:ecosystem` `score:0.305`

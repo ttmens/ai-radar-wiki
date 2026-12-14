@@ -10,11 +10,11 @@
         "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
         "evidence": [
           {
-            "id": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-days",
-            "title": "AI is writing the equivalent of the public internet every 15 days",
-            "score": 0.42,
-            "url": "https://news.ycombinator.com/item?id=50879862",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "young-viewers-are-losing-interest-in-ai-made-content",
+            "title": "Young viewers are losing interest in AI-made content",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50883914",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
@@ -22,7 +22,7 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 融资/投资。",
         "evidence": [
           {
             "id": "ai-agent-cracks-hdmis-hdcp-2x-encryption-with-keys-from-303-monitors",
@@ -37,6 +37,35 @@
             "score": 0.26,
             "url": "https://news.ycombinator.com/item?id=50879674",
             "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "aτa-a-benchmark-for-multi-agent-interaction-in-agentic-economies",
+            "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2612.19026v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "beyond-compliance-norm-internalisation-in-multi-agent-systems",
+            "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2612.19031v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
+          {
+            "id": "mathematica-incognita-characterizing-open-ended-mathematical-exploration-in-lang",
+            "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Explorat",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2612.19017v1",
+            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
@@ -45,15 +74,25 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：AI agent cracks HDMI's HDCP 2.x encrypti, AI Hulud: A Live Malicious Campaign Targ。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日4条情报涉及AI Agent及相关工具生态。典型项目包括：AI agent cracks HDMI's HDCP 2.x encrypti, AI Hulud: A Live Malicious Campaign Targ, A$τ$A: A Benchmark for Multi-Agent Inter。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日2条情报涉及AI商业动态。包括：A$τ$A: A Benchmark for Multi-Agent Inter, SSTC: Towards a Fundamental Understandin。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 5 | 📱 产品模式: 3",
-    "total_items": 8,
-    "high_value_count": 7,
+    "stats": "🤖 技术能力: 13 | 📱 产品模式: 5 | 🔧 工具生态: 4",
+    "total_items": 22,
+    "high_value_count": 8,
     "all_today_ids": [
+      {
+        "id": "young-viewers-are-losing-interest-in-ai-made-content",
+        "label": "Young viewers are losing interest in AI-made content"
+      },
       {
         "id": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-days",
         "label": "AI is writing the equivalent of the public internet every 15 days"
@@ -85,9 +124,61 @@
       {
         "id": "ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading",
         "label": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+      },
+      {
+        "id": "tortillagit-tortoisegit-for-everyone",
+        "label": "TortillaGit: TortoiseGit for Everyone!"
+      },
+      {
+        "id": "mathematica-incognita-characterizing-open-ended-mathematical-exploration-in-lang",
+        "label": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Lan"
+      },
+      {
+        "id": "aτa-a-benchmark-for-multi-agent-interaction-in-agentic-economies",
+        "label": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies"
+      },
+      {
+        "id": "schetch-benchmarking-vlms-for-verifiable-pcb-schematic-reconstruction-from-image",
+        "label": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Imag"
+      },
+      {
+        "id": "beyond-compliance-norm-internalisation-in-multi-agent-systems",
+        "label": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"
+      },
+      {
+        "id": "polycosci-a-recurrent-agent-harness-for-polymer-discovery-with-molecular-dynamic",
+        "label": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynami"
+      },
+      {
+        "id": "topology-governs-steerability-geometry-and-causal-control-of-physical-variables",
+        "label": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables"
+      },
+      {
+        "id": "eigenmark-robust-and-undetectable-image-watermarking",
+        "label": "EigenMark : Robust and Undetectable Image Watermarking"
+      },
+      {
+        "id": "paradifferential-neural-operators-better-call-bony-for-non-linear-pdes",
+        "label": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs"
+      },
+      {
+        "id": "sstc-towards-a-fundamental-understanding-of-sample-specific-and-sample-agnostic",
+        "label": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic"
+      },
+      {
+        "id": "l2ofor2sp-learning-to-optimize-for-two-stage-stochastic-programs-with-continuous",
+        "label": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuou"
+      },
+      {
+        "id": "harnesskg-evolving-hypergraph-memory-for-llm-context-engineering",
+        "label": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
+      },
+      {
+        "id": "plami-efficient-robot-agents-for-long-horizon-manipulation",
+        "label": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
       }
     ],
     "date_bj": "2026-12-14 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-14 06:02:14"
+    "generated_at_bj": "2026-12-14 20:03:28"
   }
 }
