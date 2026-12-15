@@ -1,0 +1,25 @@
+{
+  "title": "FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion Shift",
+  "summary": "In personalized federated learning with intermittent client participation, dynamic class proportion shift affects current predictions and changes class contributions to shared backbone gradients. We propose FedPDS (Federated Proportion-Guided Dual-Path Supervision) for federated classification with changing class proportions and approximately stable class-conditional distributions. Built on a shared backbone and private classification heads, FedPDS combines shared semantic prototype construction with local class-frequency-guided semantic transfer. Progressive federated prototype geometric debiasing (P-FGD) constructs shared semantic prototypes through fast-slow prototype fusion, progressive correction along the common mean direction, and reliability control. Fisher Hellinger Semantic Transfer (FHST) combines smoothed class frequencies from the current round with these prototypes to construct teacher distributions over non-target classes. It supervises private heads by minimizing a weighted sum of squared differences between the square roots of teacher and student probabilities. The shared backbone receives prototype-based discriminative supervision, with an additional margin regulated by the currently measured class-frequency change and self-normalized feature residuals. The two paths share semantic prototypes, with additional gradients applied separately to the backbone and private heads. Cross entropy jointly trains both components. We evaluate personalized accuracy over predefined round windows under four controlled class-proportion drift scenarios on CIFAR-10, CINIC-10, and UCI Human Activity Recognition (HAR). The results support the effectiveness of FedPDS across the evaluated datasets and controlled drift scenarios.",
+  "url": "http://arxiv.org/abs/2612.22223v1",
+  "authors": [
+    "Junhao Xu",
+    "Zhengwei Ni",
+    "Zhengguo Sheng",
+    "Victor C. M. Leung"
+  ],
+  "published": "2026-12-14T13:18:25Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "vision",
+    "accuracy",
+    "gradient",
+    "dataset"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

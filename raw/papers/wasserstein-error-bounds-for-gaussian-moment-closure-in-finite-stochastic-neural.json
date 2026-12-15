@@ -1,0 +1,24 @@
+{
+  "title": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural Networks",
+  "summary": "Gaussian moment closure (GMC) provides a compact representation of uncertainty in finite stochastic neural networks through layerwise means and full covariances. We establish finite-network Wasserstein error bounds for independent Gaussian parameter blocks, allowing within-layer correlation and singular covariance. An orthogonal activation projection identifies the nonlinear and random-weight contributions to closure error, while Gaussian covariance transport sharpens the bound without changing the approximation. The analysis propagates through depth and numerical moment discrepancies. At fixed architecture, we prove second-order small-noise accuracy for bounded-curvature activations and ReLU networks with nonzero deterministic gate margins. Scalar constructions establish sharpness, and a complementary conditional covariance bound captures width averaging in identity layers. Controlled studies and regression tasks demonstrate the value of covariance preservation. On five classification data sets, GMC achieves 8.4--16.8-fold lower mean empirical raw-logit sliced-Wasserstein scores than validation-selected Adams grid-signature mixtures in our implementation, with 10.1--20.2-fold faster warm construction and 12.1--28.0-fold smaller retained representations. Full ten-dimensional empirical transport supports the same ordering. Compared with conditional Sobol mixtures, GMC offers comparable sliced fidelity with 9.2--16.1-fold faster construction and 193.7-fold lower retained storage. These results support full-covariance GMC as an efficient, theoretically grounded approach to finite-network distribution propagation.",
+  "url": "http://arxiv.org/abs/2612.22212v1",
+  "authors": [
+    "Mohammed El-Amine Azz",
+    "Emilio Porcu",
+    "Antonello Maruotti",
+    "Marcos López de Prado"
+  ],
+  "published": "2026-12-14T13:14:39Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "neural network",
+    "parameter",
+    "accuracy"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

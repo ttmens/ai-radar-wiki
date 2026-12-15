@@ -1,0 +1,25 @@
+{
+  "title": "Kirchhoff-inspired Graph Neural Network for Building Energy Modeling",
+  "summary": "Accurate multi-zone indoor temperature prediction supports energy-efficient building operation, but requires capturing thermal interactions whose effective behavior is difficult to specify in real buildings. Building topology identifies which zones exchange heat, while outdoor conditions, solar radiation, HVAC systems, and occupancy contribute through distinct physical mechanisms. Representing a building as a graph captures its connectivity, but does not by itself describe how different sources contribute to temperature evolution. Prescribing heat-transfer equations introduces additional assumptions that may limit the model's ability to capture unresolved or partially observed effects. The challenge is therefore to preserve the structure of thermal interactions while retaining sufficient flexibility to learn their behavior from measurements. We propose Kirchhoff-inspired Graph Neural Network (KGNN) that preserves building topology, typed thermal interactions, and additive temperature updates within a heat-balance formulation, while learning edge-level heat-flow functions directly from data. Rooms, outdoor environment, HVAC heating and cooling, HVAC ventilation, solar gains, and occupancy are represented as structured graph components, enabling distinct interaction mechanisms to be learned for different physical sources. We evaluate on an extensive real-world building dataset under varying data availability and operating conditions, comparing it against data-driven and physics-constrained baselines and conducting architectural ablations. The results demonstrate accurate and physically plausible predictions and show that more restrictive physical constraints can reduce predictive accuracy without improving physical consistency. These findings support preserving topology, interaction types, and heat-balance structure while learning the functions governing individual thermal contributions.",
+  "url": "http://arxiv.org/abs/2612.22185v1",
+  "authors": [
+    "Leandro Von Krannichfeldt",
+    "Vinay Sharma",
+    "Ján Drgoňa",
+    "Kristina Orehounig",
+    "Olga Fink"
+  ],
+  "published": "2026-12-14T13:03:53Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "neural network",
+    "accuracy",
+    "dataset"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

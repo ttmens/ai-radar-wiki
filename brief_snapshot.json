@@ -1,99 +1,319 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T20:04:01.862471+08:00",
-  "item_count": 8,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T16:06:17.470109+08:00",
+  "item_count": 28,
   "items": [
     {
-      "id": "young-viewers-are-losing-interest-in-ai-made-content",
-      "label": "Young viewers are losing interest in AI-made content",
+      "id": "gemini-agent",
+      "label": "Gemini Agent",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "patterns",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+      "label": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "date": "2026-12-14"
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "date": "2026-12-15"
     },
     {
-      "id": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-days",
-      "label": "AI is writing the equivalent of the public internet every 15 days",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.425,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "ai-agent-cracks-hdmis-hdcp-2x-encryption-with-keys-from-303-monitors",
-      "label": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "id": "wait-till-ai-turns-its-attention-to-papers-in-the-humanities-and-social-sciences",
+      "label": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
-      "pillar": "patterns",
+      "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50869724",
-      "date": "2026-12-14"
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "date": "2026-12-15"
     },
     {
-      "id": "deterministic-bittorrent-infohashes-for-open-weight-models",
-      "label": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "id": "tell-congress-no-id-checks-for-open-models",
+      "label": "Tell Congress: No ID Checks for Open Models",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50892409",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "ask-hn-how-do-you-deal-with-ai-anxiety",
+      "label": "Ask HN: How do you deal with AI anxiety?",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.375,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "agent-orange-associated-with-higher-myelodysplastic-syndromes-in-vietnam-vets",
+      "label": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
       "summary": "暂无中文摘要",
       "pm_score": 0.355,
+      "pillar": "patterns",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50892628",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "how-ai-is-impacting-math-55-at-harvard",
+      "label": "How AI is impacting Math 55 at Harvard",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.325,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "date": "2026-12-14"
+      "url": "https://news.ycombinator.com/item?id=50886353",
+      "date": "2026-12-15"
     },
     {
-      "id": "claude-users-biggest-request-is-ai-safety",
-      "label": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "id": "apple-says-siri-recap-and-live-rewind-won8217t-ship-with-its-latest-software-upd",
+      "label": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "date": "2026-12-14"
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "date": "2026-12-15"
     },
     {
-      "id": "next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "label": "Next year, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "id": "force-people-to-form-models",
+      "label": "Force People to Form Models",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50890881",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "verification-of-the-alpögeanonymousclaude-lean-proofs",
+      "label": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50899093",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "oracle-thumbs-its-nose-at-ai-bears-says-it8217s-8216fully-funded8217-through-203",
+      "label": "Oracle thumbs its nose at AI bears, says it&#8217;s &#8216;fully funded&#8217; t",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "openai8217s-skydive-offers-high-speed-voice-controlled-computer-use",
+      "label": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
       "pm_score": 0.305,
       "pillar": "patterns",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "date": "2026-12-14"
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "date": "2026-12-15"
     },
     {
-      "id": "researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-      "label": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "id": "show-hn-grad-open-source-post-training-stack-for-developers",
+      "label": "Show HN: Grad – open-source post-training stack for developers",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50893397",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "kara-raises-82m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "label": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "date": "2026-12-14"
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "date": "2026-12-15"
     },
     {
-      "id": "there8217s-more-to-the-ai-viking-slop-that8217s-circulating-the-internet",
-      "label": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "id": "perplexity-raises-at-35b-valuation-with-participation-from-nvidia",
+      "label": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
       "pm_score": 0.305,
-      "pillar": "capabilities",
+      "pillar": "business",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "date": "2026-12-14"
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "google8217s-new-gemini-agent-takes-on-muse-and-instinct",
+      "label": "Google&#8217;s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "gpu-accelerated-differentiable-wake-modeling-and-reinforcement-learning-guided-m",
+      "label": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided M",
+      "summary": "Planning floating offshore wind farms requires jointly optimizing annual energy production, balance of system (BoS) cost, and damage equivalent load (DEL) under mooring and site constraints. However, existing wake solvers are CPU-bound without differentiable floating coupling, discrete cable routing",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22140v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "who-guards-the-guard-measuring-and-enforcing-execution-integrity-of-ai-coding-ag",
+      "label": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-A",
+      "summary": "A guard can deny a coding agent's tool call after making an unauthorized change. The host can honor the denial while the change persists.\n  The Agent Enforcement Integrity Framework (AEIF) evaluates guard effects, host mediation, and tool effects per invocation. An evaluator's manifest specifies the",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22175v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "stream-sentiment-enhanced-dynamic-policy-optimization-for-multimodal-early-depre",
+      "label": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depr",
+      "summary": "Multimodal early depression detection (MEDD) from social media streams aims to identify depressed users as early as possible by chronologically observing their posted videos. Unlike static video-level depression detection, MEDD requires models to handle noisy longitudinal multimodal signals and dyna",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22203v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "a-specification-driven-framework-for-ai-assisted-legacy-software-modernization-u",
+      "label": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization:",
+      "summary": "AI coding agents can multiply the coding activity without comparable gains in the shipped software. Legacy modernization compounds this challenge: teams must recover institutional knowledge and establish which behaviors to preserve before they can trust a replacement. We present an innovative specif",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22166v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "evaluation-of-transformer-empowered-channel-prediction-for-5g-and-beyond-communi",
+      "label": "Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communi",
+      "summary": "Correctly predicting the channel is crucial for tackling the issue of channel aging in mobile communications, where channels change quickly over time. Current methods for predicting channels mostly rely on processing signals in sequence, meaning the channel for the upcoming frame is predicted one at",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22179v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "when-can-patient-models-support-virtual-control-arms-a-world-model-and-a-clinica",
+      "label": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinic",
+      "summary": "Early in a trial, few control patients are available, yet the treatment effect still has to be estimated. In this paper, we study when virtual control patients from a patient model give a reliable treatment effect. We judge them by the hazard ratio of the trial rather than by patient-level accuracy.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22219v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "cohpb-blocking-hallucination-propagation-via-counterfactual-guided-attention-int",
+      "label": "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention In",
+      "summary": "Long-form multimodal generation can drift from visual evidence once an unsupported premise enters the context and later tokens elaborate on it. This propagation is consequential in detailed captions, accessibility descriptions, and agentic pipelines, where generated text becomes evidence for subsequ",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22157v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "kirchhoff-inspired-graph-neural-network-for-building-energy-modeling",
+      "label": "Kirchhoff-inspired Graph Neural Network for Building Energy Modeling",
+      "summary": "Accurate multi-zone indoor temperature prediction supports energy-efficient building operation, but requires capturing thermal interactions whose effective behavior is difficult to specify in real buildings. Building topology identifies which zones exchange heat, while outdoor conditions, solar radi",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22185v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "fedpds-dual-path-personalized-federated-learning-under-dynamic-class-proportion",
+      "label": "FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion",
+      "summary": "In personalized federated learning with intermittent client participation, dynamic class proportion shift affects current predictions and changes class contributions to shared backbone gradients. We propose FedPDS (Federated Proportion-Guided Dual-Path Supervision) for federated classification with",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22223v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "the-round-complexity-of-exact-sampling-with-interval-weights",
+      "label": "The Round Complexity of Exact Sampling with Interval Weights",
+      "summary": "An algorithm knows positive intervals $[L_i, U_i]$ for $n$ weights $w_1,\\dots,w_n$. It must return $m$ independent samples from $w/w(N)$ and acquire every returned item, paying $C(S)$ for distinct items queried. Exactness constrains only the output law on each $w$, leaving cross-input coupling and c",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22215v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "endless-harness-parallel-context-management-and-on-demand-skill-routing-for-long",
+      "label": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Lon",
+      "summary": "An agent may realize that an observation matters only after it has disappeared from context. We introduce Endless-Context-Manager, a DeepSeek Harness (DSH) plugin that delegates memory management to a long-lived subagent. While the main agent works, the Context Manager records findings, tracks which",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22220v1",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "wasserstein-error-bounds-for-gaussian-moment-closure-in-finite-stochastic-neural",
+      "label": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural",
+      "summary": "Gaussian moment closure (GMC) provides a compact representation of uncertainty in finite stochastic neural networks through layerwise means and full covariances. We establish finite-network Wasserstein error bounds for independent Gaussian parameter blocks, allowing within-layer correlation and sing",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.22212v1",
+      "date": "2026-12-15"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11456,
-    "edges": 12874
+    "real_nodes": 11491,
+    "edges": 12916
   }
 }

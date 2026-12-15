@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-14",
-    "headline": "今日 AI 情报 · 2026-12-14",
+    "date": "2026-12-15",
+    "headline": "今日 AI 情报 · 2026-12-15",
     "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：融资/投资, 信任/合规, AI Agent。",
         "evidence": [
           {
-            "id": "young-viewers-are-losing-interest-in-ai-made-content",
-            "title": "Young viewers are losing interest in AI-made content",
+            "id": "gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+            "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50883914",
+            "url": "https://news.ycombinator.com/item?id=50899404",
             "reason": "高价值信号"
           }
         ],
@@ -22,34 +22,41 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 融资/投资。",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
         "evidence": [
           {
-            "id": "ai-agent-cracks-hdmis-hdcp-2x-encryption-with-keys-from-303-monitors",
-            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-            "score": 0.41,
-            "url": "https://news.ycombinator.com/item?id=50869724",
+            "id": "gemini-agent",
+            "title": "Gemini Agent",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50893169",
+            "reason": "高价值信号"
+          },
+          {
+            "id": "agent-orange-associated-with-higher-myelodysplastic-syndromes-in-vietnam-vets",
+            "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietn",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50892628",
             "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading",
-            "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+            "id": "google8217s-new-gemini-agent-takes-on-muse-and-instinct",
+            "title": "Google&#8217;s new Gemini agent takes on Muse and Instinct",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+            "reason": "里程碑式进展"
+          },
+          {
+            "id": "launch-hn-agentjam-yc-w25-allow-your-agent-to-speak-to-any-agent-on-the-web",
+            "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent ",
             "score": 0.26,
-            "url": "https://news.ycombinator.com/item?id=50879674",
+            "url": "https://news.ycombinator.com/item?id=50891739",
             "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "aτa-a-benchmark-for-multi-agent-interaction-in-agentic-economies",
-            "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-            "score": 0.26,
-            "url": "http://arxiv.org/abs/2612.19026v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "beyond-compliance-norm-internalisation-in-multi-agent-systems",
-            "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-            "score": 0.26,
-            "url": "http://arxiv.org/abs/2612.19031v1",
+            "id": "brazils-nubank-will-provide-an-mcp-server-for-ai-agents",
+            "title": "Brazil's Nubank will provide an MCP server for AI agents",
+            "score": 0.15,
+            "url": "https://news.ycombinator.com/item?id=50899739",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -58,14 +65,29 @@
       {
         "pillar": "🔧 工具生态",
         "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "oracle-thumbs-its-nose-at-ai-bears-says-it8217s-8216fully-funded8217-through-203",
+            "title": "Oracle thumbs its nose at AI bears, says it&#8217;s &#8216;fully funde",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
         "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
         "evidence": [
           {
-            "id": "mathematica-incognita-characterizing-open-ended-mathematical-exploration-in-lang",
-            "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Explorat",
-            "score": 0.26,
-            "url": "http://arxiv.org/abs/2612.19017v1",
-            "reason": "里程碑式进展"
+            "id": "perplexity-raises-at-35b-valuation-with-participation-from-nvidia",
+            "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
@@ -74,111 +96,163 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日4条情报涉及AI Agent及相关工具生态。典型项目包括：AI agent cracks HDMI's HDCP 2.x encrypti, AI Hulud: A Live Malicious Campaign Targ, A$τ$A: A Benchmark for Multi-Agent Inter。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：COHPB: Blocking Hallucination Propagatio, Brazil's Nubank will provide an MCP serv。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
       },
       {
         "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日2条情报涉及AI商业动态。包括：A$τ$A: A Benchmark for Multi-Agent Inter, SSTC: Towards a Fundamental Understandin。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "body": "今日2条情报涉及AI商业动态。包括：Perplexity raises at $35B valuation with, Evaluation of Transformer Empowered Chan。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
         "type": "validation",
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 13 | 📱 产品模式: 5 | 🔧 工具生态: 4",
-    "total_items": 22,
-    "high_value_count": 8,
+    "stats": "📱 产品模式: 8 | 🤖 技术能力: 24 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
+    "total_items": 35,
+    "high_value_count": 28,
     "all_today_ids": [
       {
-        "id": "young-viewers-are-losing-interest-in-ai-made-content",
-        "label": "Young viewers are losing interest in AI-made content"
+        "id": "gemini-agent",
+        "label": "Gemini Agent"
       },
       {
-        "id": "ai-is-writing-the-equivalent-of-the-public-internet-every-15-days",
-        "label": "AI is writing the equivalent of the public internet every 15 days"
+        "id": "gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
+        "label": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
       },
       {
-        "id": "ai-agent-cracks-hdmis-hdcp-2x-encryption-with-keys-from-303-monitors",
-        "label": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+        "id": "wait-till-ai-turns-its-attention-to-papers-in-the-humanities-and-social-sciences",
+        "label": "Wait till AI turns its attention to papers in the humanities and social sciences"
       },
       {
-        "id": "deterministic-bittorrent-infohashes-for-open-weight-models",
-        "label": "Deterministic BitTorrent Infohashes for Open-Weight Models"
+        "id": "tell-congress-no-id-checks-for-open-models",
+        "label": "Tell Congress: No ID Checks for Open Models"
       },
       {
-        "id": "claude-users-biggest-request-is-ai-safety",
-        "label": "Claude users’ biggest request is AI safety"
+        "id": "ask-hn-how-do-you-deal-with-ai-anxiety",
+        "label": "Ask HN: How do you deal with AI anxiety?"
       },
       {
-        "id": "next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-        "label": "Next year, Apple could launch smart glasses and so many iPhones"
+        "id": "agent-orange-associated-with-higher-myelodysplastic-syndromes-in-vietnam-vets",
+        "label": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets"
       },
       {
-        "id": "researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-        "label": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+        "id": "how-ai-is-impacting-math-55-at-harvard",
+        "label": "How AI is impacting Math 55 at Harvard"
       },
       {
-        "id": "there8217s-more-to-the-ai-viking-slop-that8217s-circulating-the-internet",
-        "label": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet"
+        "id": "apple-says-siri-recap-and-live-rewind-won8217t-ship-with-its-latest-software-upd",
+        "label": "Apple says Siri Recap and Live Rewind won&#8217;t ship with its latest software"
       },
       {
-        "id": "ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-spreading",
-        "label": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+        "id": "force-people-to-form-models",
+        "label": "Force People to Form Models"
       },
       {
-        "id": "tortillagit-tortoisegit-for-everyone",
-        "label": "TortillaGit: TortoiseGit for Everyone!"
+        "id": "verification-of-the-alpögeanonymousclaude-lean-proofs",
+        "label": "Verification of the Alpöge–Anonymous–Claude Lean Proofs"
       },
       {
-        "id": "mathematica-incognita-characterizing-open-ended-mathematical-exploration-in-lang",
-        "label": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Lan"
+        "id": "oracle-thumbs-its-nose-at-ai-bears-says-it8217s-8216fully-funded8217-through-203",
+        "label": "Oracle thumbs its nose at AI bears, says it&#8217;s &#8216;fully funded&#8217; t"
       },
       {
-        "id": "aτa-a-benchmark-for-multi-agent-interaction-in-agentic-economies",
-        "label": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies"
+        "id": "openai8217s-skydive-offers-high-speed-voice-controlled-computer-use",
+        "label": "OpenAI&#8217;s Skydive offers high-speed voice-controlled computer use"
       },
       {
-        "id": "schetch-benchmarking-vlms-for-verifiable-pcb-schematic-reconstruction-from-image",
-        "label": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Imag"
+        "id": "show-hn-grad-open-source-post-training-stack-for-developers",
+        "label": "Show HN: Grad – open-source post-training stack for developers"
       },
       {
-        "id": "beyond-compliance-norm-internalisation-in-multi-agent-systems",
-        "label": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems"
+        "id": "kara-raises-82m-to-cool-ai-chips-with-lab-grown-diamonds",
+        "label": "Kara raises $8.2M to cool AI chips with lab-grown diamonds"
       },
       {
-        "id": "polycosci-a-recurrent-agent-harness-for-polymer-discovery-with-molecular-dynamic",
-        "label": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynami"
+        "id": "perplexity-raises-at-35b-valuation-with-participation-from-nvidia",
+        "label": "Perplexity raises at $35B valuation with participation from Nvidia"
       },
       {
-        "id": "topology-governs-steerability-geometry-and-causal-control-of-physical-variables",
-        "label": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables"
+        "id": "google8217s-new-gemini-agent-takes-on-muse-and-instinct",
+        "label": "Google&#8217;s new Gemini agent takes on Muse and Instinct"
       },
       {
-        "id": "eigenmark-robust-and-undetectable-image-watermarking",
-        "label": "EigenMark : Robust and Undetectable Image Watermarking"
+        "id": "gpu-accelerated-differentiable-wake-modeling-and-reinforcement-learning-guided-m",
+        "label": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided M"
       },
       {
-        "id": "paradifferential-neural-operators-better-call-bony-for-non-linear-pdes",
-        "label": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs"
+        "id": "who-guards-the-guard-measuring-and-enforcing-execution-integrity-of-ai-coding-ag",
+        "label": "Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-A"
       },
       {
-        "id": "sstc-towards-a-fundamental-understanding-of-sample-specific-and-sample-agnostic",
-        "label": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic"
+        "id": "stream-sentiment-enhanced-dynamic-policy-optimization-for-multimodal-early-depre",
+        "label": "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depr"
       },
       {
-        "id": "l2ofor2sp-learning-to-optimize-for-two-stage-stochastic-programs-with-continuous",
-        "label": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuou"
+        "id": "a-specification-driven-framework-for-ai-assisted-legacy-software-modernization-u",
+        "label": "A Specification-Driven Framework for AI-Assisted Legacy Software Modernization:"
       },
       {
-        "id": "harnesskg-evolving-hypergraph-memory-for-llm-context-engineering",
-        "label": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
+        "id": "evaluation-of-transformer-empowered-channel-prediction-for-5g-and-beyond-communi",
+        "label": "Evaluation of Transformer Empowered Channel Prediction for 5G and Beyond Communi"
       },
       {
-        "id": "plami-efficient-robot-agents-for-long-horizon-manipulation",
-        "label": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation"
+        "id": "when-can-patient-models-support-virtual-control-arms-a-world-model-and-a-clinica",
+        "label": "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinic"
+      },
+      {
+        "id": "cohpb-blocking-hallucination-propagation-via-counterfactual-guided-attention-int",
+        "label": "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention In"
+      },
+      {
+        "id": "kirchhoff-inspired-graph-neural-network-for-building-energy-modeling",
+        "label": "Kirchhoff-inspired Graph Neural Network for Building Energy Modeling"
+      },
+      {
+        "id": "fedpds-dual-path-personalized-federated-learning-under-dynamic-class-proportion",
+        "label": "FedPDS: Dual-Path Personalized Federated Learning Under Dynamic Class-Proportion"
+      },
+      {
+        "id": "the-round-complexity-of-exact-sampling-with-interval-weights",
+        "label": "The Round Complexity of Exact Sampling with Interval Weights"
+      },
+      {
+        "id": "endless-harness-parallel-context-management-and-on-demand-skill-routing-for-long",
+        "label": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Lon"
+      },
+      {
+        "id": "wasserstein-error-bounds-for-gaussian-moment-closure-in-finite-stochastic-neural",
+        "label": "Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural"
+      },
+      {
+        "id": "there8217s-more-to-the-ai-viking-slop-that8217s-circulating-on-the-internet",
+        "label": "There&#8217;s more to the AI Viking slop that&#8217;s circulating on the interne"
+      },
+      {
+        "id": "launch-hn-agentjam-yc-w25-allow-your-agent-to-speak-to-any-agent-on-the-web",
+        "label": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web"
+      },
+      {
+        "id": "llm-memory-calculator",
+        "label": "LLM Memory Calculator"
+      },
+      {
+        "id": "haiku-activity-and-contract-report-november-2026",
+        "label": "Haiku Activity and Contract Report, November 2026"
+      },
+      {
+        "id": "generating-images-without-neural-networks-a-probabilistic-approach",
+        "label": "Generating Images Without Neural Networks: A Probabilistic Approach"
+      },
+      {
+        "id": "radio-ga-ga-replaces-screens-with-analog-dials-and-e-ink-display-for-ai-audio",
+        "label": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio"
+      },
+      {
+        "id": "brazils-nubank-will-provide-an-mcp-server-for-ai-agents",
+        "label": "Brazil's Nubank will provide an MCP server for AI agents"
       }
     ],
-    "date_bj": "2026-12-14 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-14 20:03:28"
+    "date_bj": "2026-12-15 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-15 16:05:40"
   }
 }
