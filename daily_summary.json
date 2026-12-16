@@ -1,7 +1,7 @@
 {
   "daily_summary": {
-    "date": "2026-12-16",
-    "headline": "今日 AI 情报 · 2026-12-16",
+    "date": "2026-12-17",
+    "headline": "今日 AI 情报 · 2026-12-17",
     "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
@@ -10,25 +10,18 @@
         "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
         "evidence": [
           {
-            "id": "atomharness-atomic-level-harnessing-for-efficient-agentic-robots",
-            "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+            "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
+            "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines w",
             "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.22959v1",
+            "url": "http://arxiv.org/abs/2612.25099v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "provenance-tracing-for-world-models-was-this-agent-trained-in-my-world-model",
-            "title": "Provenance Tracing for World Models: Was This Agent Trained in My Worl",
+            "id": "resight-agentic-tracking-for-referring-video-object-segmentation",
+            "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
             "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.22953v1",
+            "url": "http://arxiv.org/abs/2612.25148v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "just-in-time-worlds-an-agentic-world-model-that-grows-where-you-go",
-            "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.22951v1",
-            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
@@ -36,34 +29,13 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "a-new-kind-of-cyberattack-is-targeting-coding-agents",
-            "title": "A new kind of cyberattack is targeting coding agents",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "browser-in-the-agent-api",
-            "title": "Browser in the Agent API",
-            "score": 0.3,
-            "url": "https://news.ycombinator.com/item?id=50905922",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "ai-agents-are-running-into-a-busywork-problem",
-            "title": "AI agents are running into a busywork problem",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "uk8217s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
-            "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it block",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+            "id": "new-deepseek-flash-gains-12-points-on-the-artificial-analysis-coding-agent-index",
+            "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding A",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50916885",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -75,10 +47,10 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb",
-            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-            "score": 0.35,
-            "url": "https://news.ycombinator.com/item?id=50906767",
+            "id": "roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents",
+            "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agen",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.25122v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -87,14 +59,14 @@
       {
         "pillar": "💰 商业趋势",
         "pillar_key": "business",
-        "insight": "今日💰 商业趋势方向有新的动态。",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
         "evidence": [
           {
-            "id": "goodfire-one-of-openai8217s-safety-auditors-raises-200m-at-21b-valuation",
-            "title": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1",
+            "id": "ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+            "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-            "reason": "里程碑式进展"
+            "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
@@ -103,145 +75,131 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日6条情报涉及AI Agent及相关工具生态。典型项目包括：A new kind of cyberattack is targeting c, AI agents are running into a busywork pr, UK&#8217;s CMA orders WhatsApp to allow 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：CPGLM: An Agentic Workflow for Drafting , ReSight: Agentic Tracking for Referring 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日1条情报涉及AI商业动态。包括：Ramp’s valuation nearly doubles in six m。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 22 | 🔧 工具生态: 2 | 📱 产品模式: 7 | 💰 商业趋势: 1",
-    "total_items": 32,
-    "high_value_count": 29,
+    "stats": "🤖 技术能力: 24 | 📱 产品模式: 1 | 💰 商业趋势: 1 | 🔧 工具生态: 1",
+    "total_items": 27,
+    "high_value_count": 24,
     "all_today_ids": [
       {
-        "id": "go-contributions-in-the-llm-era",
-        "label": "Go Contributions in the LLM Era"
+        "id": "ai-was-cheap-until-we-couldnt-work-without-it",
+        "label": "AI was cheap until we couldn't work without it"
       },
       {
-        "id": "cvss-mandatory-prescription-app-trains-aisells-ads-based-on-your-health-info",
-        "label": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info"
+        "id": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
+        "label": "AI attack tools are making margin calls on tech debt"
       },
       {
-        "id": "wisdom-believed-to-be-the-oldest-wild-bird-spotted-on-hawaiian-island",
-        "label": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island"
+        "id": "microsofttokeneconomizer",
+        "label": "microsoft/TokenEconomizer"
       },
       {
-        "id": "the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb",
-        "label": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+        "id": "way-faster-lossless-compression-with-llms",
+        "label": "Way faster lossless compression with LLMs"
       },
       {
-        "id": "chatgpt-chat-work-and-codex-now-share-usage-limits",
-        "label": "ChatGPT: Chat, Work and Codex now share usage limits"
+        "id": "new-deepseek-flash-gains-12-points-on-the-artificial-analysis-coding-agent-index",
+        "label": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index"
       },
       {
-        "id": "nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-        "label": "Nvidia is latest to challenge Jev with its first open weight decision model"
+        "id": "can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+        "label": "Can AI models think creatively? Scientists fed them fake universes to find out"
       },
       {
-        "id": "claude-now-lets-you-create-widgets-on-ios-and-android",
-        "label": "Claude now lets you create widgets on iOS and Android"
+        "id": "meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+        "label": "Meta brings Muse to India after forcing Instinct off WhatsApp"
       },
       {
-        "id": "a-new-kind-of-cyberattack-is-targeting-coding-agents",
-        "label": "A new kind of cyberattack is targeting coding agents"
+        "id": "meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-set",
+        "label": "Meta adds teen safety features, including 15-minute break reminders, after $18B"
       },
       {
-        "id": "neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres",
-        "label": "Neuralwatt says it can double inference capacity without new power plants — here"
+        "id": "show-hn-undertone-offline-encrypted-messaging-using-near-ultrasonic-sound",
+        "label": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound"
       },
       {
-        "id": "browser-in-the-agent-api",
-        "label": "Browser in the Agent API"
+        "id": "adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+        "label": "Adobe will let Photoshop and Lightroom users turn off generative AI"
       },
       {
-        "id": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
-        "label": "Freebuff raises $15M as it bets ads can pay for free AI tools"
+        "id": "ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+        "label": "Ramp’s valuation nearly doubles in six months with $3B raise"
       },
       {
-        "id": "nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-        "label": "Nvidia reportedly pauses AI chip shipments to China"
+        "id": "the-magical-shell-history-atuin",
+        "label": "The 'magical' Shell history: Atuin"
       },
       {
-        "id": "ai-agents-are-running-into-a-busywork-problem",
-        "label": "AI agents are running into a busywork problem"
+        "id": "hearing-notes-missing-melodies-why-frontier-audio-models-need-relational-pitch-g",
+        "label": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch"
       },
       {
-        "id": "goodfire-one-of-openai8217s-safety-auditors-raises-200m-at-21b-valuation",
-        "label": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuatio"
+        "id": "oblivion-resistant-continual-model-merging-via-streaming-subspace-tracking",
+        "label": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking"
       },
       {
-        "id": "allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-        "label": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+        "id": "the-case-for-machine-cognition",
+        "label": "The Case for Machine Cognition"
       },
       {
-        "id": "will-a-cuter-robot-get-physical-ai-into-homes-faster",
-        "label": "Will a cuter robot get physical AI into homes faster?"
+        "id": "bandit-pruning-frozen-diffusion-transformers-once-for-any-budget",
+        "label": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
       },
       {
-        "id": "uk8217s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
-        "label": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinc"
+        "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
+        "label": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minima"
       },
       {
-        "id": "silent-completion-what-language-models-do-with-unstated-physical-premises",
-        "label": "Silent Completion: What Language Models Do with Unstated Physical Premises"
+        "id": "computing-or-even-approximating-planning-width-is-hard-really",
+        "label": "Computing, or Even Approximating, Planning Width Is Hard, Really"
       },
       {
-        "id": "atomharness-atomic-level-harnessing-for-efficient-agentic-robots",
-        "label": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
+        "id": "pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke",
+        "label": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
       },
       {
-        "id": "provenance-tracing-for-world-models-was-this-agent-trained-in-my-world-model",
-        "label": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"
+        "id": "tokenizer-choice-and-the-measured-adamw-sgd-gap-in-small-language-models",
+        "label": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
       },
       {
-        "id": "the-metacognitive-anatomy-of-multi-turn-failures-in-llms",
-        "label": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs"
+        "id": "training-for-track-field-a-benchmark-of-machine-learning-based-track-finders-in",
+        "label": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders"
       },
       {
-        "id": "from-zero-to-evolved-autonomous-model-development-for-self-improvement-with-zevo",
-        "label": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zev"
+        "id": "resight-agentic-tracking-for-referring-video-object-segmentation",
+        "label": "ReSight: Agentic Tracking for Referring Video Object Segmentation"
       },
       {
-        "id": "just-in-time-worlds-an-agentic-world-model-that-grows-where-you-go",
-        "label": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+        "id": "roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents",
+        "label": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
       },
       {
-        "id": "private-adapters-can-forget-without-changing-shared-drift-and-private-repair-in",
-        "label": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in"
+        "id": "neogfm-a-prior-fitted-graph-foundation-model-for-node-and-link-tasks",
+        "label": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
       },
       {
-        "id": "the-minimax-regret-of-convex-bandits-on-an-interval",
-        "label": "The minimax regret of convex bandits on an interval"
+        "id": "opensky-the-best-open-source-alternative-to-openai-skydive",
+        "label": "Opensky – The best open-source alternative to OpenAI Skydive"
       },
       {
-        "id": "where-does-forgetting-live-in-actor-critic-component-wise-diagnosis-and-targeted",
-        "label": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targete"
+        "id": "show-hn-localgpt-a-chatgpt-style-iosandroid-app-for-your-own-llm-server",
+        "label": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server"
       },
       {
-        "id": "jacobian-based-versus-unscented-nonlinear-recursive-input-rejection-estimation-j",
-        "label": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation:"
-      },
-      {
-        "id": "bigrabbit-concurrent-local-moe-serving-with-dynamic-right-sized-batching",
-        "label": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching"
-      },
-      {
-        "id": "supersafe-safe-humanoid-whole-body-control-via-constrained-reinforcement-learnin",
-        "label": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learni"
-      },
-      {
-        "id": "gemini-decision-2",
-        "label": "Gemini Decision 2"
-      },
-      {
-        "id": "harnesskg-evolving-hypergraph-memory-for-llm-context-engineering",
-        "label": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
-      },
-      {
-        "id": "show-hn-deskdive-16-mb-rust-open-source-alternative-to-openai-skydive",
-        "label": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive"
+        "id": "show-hn-ocelot-compiled-programming-language-for-modelling-programs-with-fsp",
+        "label": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP"
       }
     ],
-    "date_bj": "2026-12-16 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-16 08:04:33"
+    "date_bj": "2026-12-17 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-17 00:04:48"
   }
 }

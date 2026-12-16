@@ -1,0 +1,21 @@
+{
+  "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+  "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals collapses as later task-specific models are merged. In this study, we propose an oblivion-resistant continual merging method called Streaming Subspace Tracking (SST) to overcome this issue. In a \"Merging-then-Reconstruction\" framework, SST maintains a shared cumulative task vector and task-specific compact state matrices for each parameter matrix. When a new model arrives, SST updates these rank-$r$ subspaces of the cumulative task vector and transforms all previously stored state matrices so that their represented task-specific components remain consistent with the updated shared components, allowing early task vectors to be reconstructed with lower error. Comprehensive experiments show that SST outperforms existing methods consistently and significantly in continual model merging scenarios.",
+  "url": "http://arxiv.org/abs/2612.25108v1",
+  "authors": [
+    "Yuxin Wu",
+    "Hongteng Xu"
+  ],
+  "published": "2026-12-15T18:50:03Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "parameter",
+    "accuracy"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

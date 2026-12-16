@@ -7392,3 +7392,32 @@
 - create: claude-now-lets-you-create-widgets-on-ios-and-android.md
 - create: neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres.md
 - create: show-hn-deskdive-16-mb-rust-open-source-alternative-to-openai-skydive.md
+
+## [2026-12-17 00:05] sync v3 | 27 new | pillars: {'patterns': 2, 'capabilities': 23, 'ecosystem': 1, 'business': 1}
+- create: microsofttokeneconomizer.md
+- create: resight-agentic-tracking-for-referring-video-object-segmentation.md
+- create: pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke.md
+- create: bandit-pruning-frozen-diffusion-transformers-once-for-any-budget.md
+- create: the-case-for-machine-cognition.md
+- create: training-for-track-field-a-benchmark-of-machine-learning-based-track-finders-in.md
+- create: hearing-notes-missing-melodies-why-frontier-audio-models-need-relational-pitch-g.md
+- create: roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents.md
+- create: neogfm-a-prior-fitted-graph-foundation-model-for-node-and-link-tasks.md
+- create: oblivion-resistant-continual-model-merging-via-streaming-subspace-tracking.md
+- create: cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal.md
+- create: tokenizer-choice-and-the-measured-adamw-sgd-gap-in-small-language-models.md
+- create: computing-or-even-approximating-planning-width-is-hard-really.md
+- create: opensky-the-best-open-source-alternative-to-openai-skydive.md
+- create: ai-attack-tools-are-making-margin-calls-on-tech-debt.md
+- create: way-faster-lossless-compression-with-llms.md
+- create: show-hn-undertone-offline-encrypted-messaging-using-near-ultrasonic-sound.md
+- create: ai-was-cheap-until-we-couldnt-work-without-it.md
+- create: new-deepseek-flash-gains-12-points-on-the-artificial-analysis-coding-agent-index.md
+- create: show-hn-localgpt-a-chatgpt-style-iosandroid-app-for-your-own-llm-server.md
+- create: the-magical-shell-history-atuin.md
+- create: can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out.md
+- create: ramps-valuation-nearly-doubles-in-six-months-with-3b-raise.md
+- create: meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-set.md
+- create: adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai.md
+- create: meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp.md
+- create: show-hn-ocelot-compiled-programming-language-for-modelling-programs-with-fsp.md

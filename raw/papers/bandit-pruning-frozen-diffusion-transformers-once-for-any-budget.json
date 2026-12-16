@@ -1,0 +1,26 @@
+{
+  "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+  "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.",
+  "url": "http://arxiv.org/abs/2612.25139v1",
+  "authors": [
+    "Walter Simoncini",
+    "Dheeraj Varghese",
+    "Pedro M. P. Curvo",
+    "Gertjan J. Burghouts",
+    "Cees G. M. Snoek"
+  ],
+  "published": "2026-12-15T18:58:23Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "inference",
+    "dpo",
+    "transformer",
+    "parameter"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

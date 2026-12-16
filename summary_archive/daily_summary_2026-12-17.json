@@ -1,0 +1,205 @@
+{
+  "daily_summary": {
+    "date": "2026-12-17",
+    "headline": "今日 AI 情报 · 2026-12-17",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "evidence": [
+          {
+            "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
+            "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines w",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.25099v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "resight-agentic-tracking-for-referring-video-object-segmentation",
+            "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.25148v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "new-deepseek-flash-gains-12-points-on-the-artificial-analysis-coding-agent-index",
+            "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding A",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50916885",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents",
+            "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agen",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.25122v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "evidence": [
+          {
+            "id": "ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+            "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：CPGLM: An Agentic Workflow for Drafting , ReSight: Agentic Tracking for Referring 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      },
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日1条情报涉及AI商业动态。包括：Ramp’s valuation nearly doubles in six m。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 24 | 📱 产品模式: 1 | 💰 商业趋势: 1 | 🔧 工具生态: 1",
+    "total_items": 27,
+    "high_value_count": 24,
+    "all_today_ids": [
+      {
+        "id": "ai-was-cheap-until-we-couldnt-work-without-it",
+        "label": "AI was cheap until we couldn't work without it"
+      },
+      {
+        "id": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
+        "label": "AI attack tools are making margin calls on tech debt"
+      },
+      {
+        "id": "microsofttokeneconomizer",
+        "label": "microsoft/TokenEconomizer"
+      },
+      {
+        "id": "way-faster-lossless-compression-with-llms",
+        "label": "Way faster lossless compression with LLMs"
+      },
+      {
+        "id": "new-deepseek-flash-gains-12-points-on-the-artificial-analysis-coding-agent-index",
+        "label": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index"
+      },
+      {
+        "id": "can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+        "label": "Can AI models think creatively? Scientists fed them fake universes to find out"
+      },
+      {
+        "id": "meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+        "label": "Meta brings Muse to India after forcing Instinct off WhatsApp"
+      },
+      {
+        "id": "meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-set",
+        "label": "Meta adds teen safety features, including 15-minute break reminders, after $18B"
+      },
+      {
+        "id": "show-hn-undertone-offline-encrypted-messaging-using-near-ultrasonic-sound",
+        "label": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound"
+      },
+      {
+        "id": "adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+        "label": "Adobe will let Photoshop and Lightroom users turn off generative AI"
+      },
+      {
+        "id": "ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+        "label": "Ramp’s valuation nearly doubles in six months with $3B raise"
+      },
+      {
+        "id": "the-magical-shell-history-atuin",
+        "label": "The 'magical' Shell history: Atuin"
+      },
+      {
+        "id": "hearing-notes-missing-melodies-why-frontier-audio-models-need-relational-pitch-g",
+        "label": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch"
+      },
+      {
+        "id": "oblivion-resistant-continual-model-merging-via-streaming-subspace-tracking",
+        "label": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking"
+      },
+      {
+        "id": "the-case-for-machine-cognition",
+        "label": "The Case for Machine Cognition"
+      },
+      {
+        "id": "bandit-pruning-frozen-diffusion-transformers-once-for-any-budget",
+        "label": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
+      },
+      {
+        "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
+        "label": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minima"
+      },
+      {
+        "id": "computing-or-even-approximating-planning-width-is-hard-really",
+        "label": "Computing, or Even Approximating, Planning Width Is Hard, Really"
+      },
+      {
+        "id": "pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke",
+        "label": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
+      },
+      {
+        "id": "tokenizer-choice-and-the-measured-adamw-sgd-gap-in-small-language-models",
+        "label": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
+      },
+      {
+        "id": "training-for-track-field-a-benchmark-of-machine-learning-based-track-finders-in",
+        "label": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders"
+      },
+      {
+        "id": "resight-agentic-tracking-for-referring-video-object-segmentation",
+        "label": "ReSight: Agentic Tracking for Referring Video Object Segmentation"
+      },
+      {
+        "id": "roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents",
+        "label": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
+      },
+      {
+        "id": "neogfm-a-prior-fitted-graph-foundation-model-for-node-and-link-tasks",
+        "label": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
+      },
+      {
+        "id": "opensky-the-best-open-source-alternative-to-openai-skydive",
+        "label": "Opensky – The best open-source alternative to OpenAI Skydive"
+      },
+      {
+        "id": "show-hn-localgpt-a-chatgpt-style-iosandroid-app-for-your-own-llm-server",
+        "label": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server"
+      },
+      {
+        "id": "show-hn-ocelot-compiled-programming-language-for-modelling-programs-with-fsp",
+        "label": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP"
+      }
+    ],
+    "date_bj": "2026-12-17 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-17 00:04:48"
+  }
+}
