@@ -1,0 +1,18 @@
+{
+  "title": "The minimax regret of convex bandits on an interval",
+  "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals.",
+  "url": "http://arxiv.org/abs/2612.22929v1",
+  "authors": [
+    "Andrew Gao",
+    "William Gao"
+  ],
+  "published": "2026-12-14T18:56:14Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

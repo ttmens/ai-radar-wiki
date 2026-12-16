@@ -7358,3 +7358,37 @@
 - create: kara-raises-82m-to-cool-ai-chips-with-lab-grown-diamonds.md
 - create: google8217s-new-gemini-agent-takes-on-muse-and-instinct.md
 - create: there8217s-more-to-the-ai-viking-slop-that8217s-circulating-on-the-internet.md
+
+## [2026-12-16 08:05] sync v3 | 32 new | pillars: {'capabilities': 22, 'ecosystem': 2, 'patterns': 7, 'business': 1}
+- create: supersafe-safe-humanoid-whole-body-control-via-constrained-reinforcement-learnin.md
+- create: jacobian-based-versus-unscented-nonlinear-recursive-input-rejection-estimation-j.md
+- create: atomharness-atomic-level-harnessing-for-efficient-agentic-robots.md
+- create: provenance-tracing-for-world-models-was-this-agent-trained-in-my-world-model.md
+- create: silent-completion-what-language-models-do-with-unstated-physical-premises.md
+- create: just-in-time-worlds-an-agentic-world-model-that-grows-where-you-go.md
+- create: the-metacognitive-anatomy-of-multi-turn-failures-in-llms.md
+- create: bigrabbit-concurrent-local-moe-serving-with-dynamic-right-sized-batching.md
+- create: from-zero-to-evolved-autonomous-model-development-for-self-improvement-with-zevo.md
+- create: the-minimax-regret-of-convex-bandits-on-an-interval.md
+- create: where-does-forgetting-live-in-actor-critic-component-wise-diagnosis-and-targeted.md
+- create: private-adapters-can-forget-without-changing-shared-drift-and-private-repair-in.md
+- create: cvss-mandatory-prescription-app-trains-aisells-ads-based-on-your-health-info.md
+- create: gemini-decision-2.md
+- create: go-contributions-in-the-llm-era.md
+- create: the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb.md
+- create: wisdom-believed-to-be-the-oldest-wild-bird-spotted-on-hawaiian-island.md
+- create: browser-in-the-agent-api.md
+- create: harnesskg-evolving-hypergraph-memory-for-llm-context-engineering.md
+- create: chatgpt-chat-work-and-codex-now-share-usage-limits.md
+- create: allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks.md
+- create: goodfire-one-of-openai8217s-safety-auditors-raises-200m-at-21b-valuation.md
+- create: nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model.md
+- create: a-new-kind-of-cyberattack-is-targeting-coding-agents.md
+- create: will-a-cuter-robot-get-physical-ai-into-homes-faster.md
+- create: ai-agents-are-running-into-a-busywork-problem.md
+- create: nvidia-reportedly-pauses-ai-chip-shipments-to-china.md
+- create: freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools.md
+- create: uk8217s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct.md
+- create: claude-now-lets-you-create-widgets-on-ios-and-android.md
+- create: neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres.md
+- create: show-hn-deskdive-16-mb-rust-open-source-alternative-to-openai-skydive.md

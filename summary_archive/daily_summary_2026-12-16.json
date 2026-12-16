@@ -1,0 +1,247 @@
+{
+  "daily_summary": {
+    "date": "2026-12-16",
+    "headline": "今日 AI 情报 · 2026-12-16",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "evidence": [
+          {
+            "id": "atomharness-atomic-level-harnessing-for-efficient-agentic-robots",
+            "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.22959v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "provenance-tracing-for-world-models-was-this-agent-trained-in-my-world-model",
+            "title": "Provenance Tracing for World Models: Was This Agent Trained in My Worl",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.22953v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "just-in-time-worlds-an-agentic-world-model-that-grows-where-you-go",
+            "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.22951v1",
+            "reason": "里程碑式进展"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "a-new-kind-of-cyberattack-is-targeting-coding-agents",
+            "title": "A new kind of cyberattack is targeting coding agents",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "browser-in-the-agent-api",
+            "title": "Browser in the Agent API",
+            "score": 0.3,
+            "url": "https://news.ycombinator.com/item?id=50905922",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "ai-agents-are-running-into-a-busywork-problem",
+            "title": "AI agents are running into a busywork problem",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "uk8217s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+            "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it block",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb",
+            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+            "score": 0.35,
+            "url": "https://news.ycombinator.com/item?id=50906767",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "goodfire-one-of-openai8217s-safety-auditors-raises-200m-at-21b-valuation",
+            "title": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+            "reason": "里程碑式进展"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日6条情报涉及AI Agent及相关工具生态。典型项目包括：A new kind of cyberattack is targeting c, AI agents are running into a busywork pr, UK&#8217;s CMA orders WhatsApp to allow 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      }
+    ],
+    "stats": "🤖 技术能力: 22 | 🔧 工具生态: 2 | 📱 产品模式: 7 | 💰 商业趋势: 1",
+    "total_items": 32,
+    "high_value_count": 29,
+    "all_today_ids": [
+      {
+        "id": "go-contributions-in-the-llm-era",
+        "label": "Go Contributions in the LLM Era"
+      },
+      {
+        "id": "cvss-mandatory-prescription-app-trains-aisells-ads-based-on-your-health-info",
+        "label": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info"
+      },
+      {
+        "id": "wisdom-believed-to-be-the-oldest-wild-bird-spotted-on-hawaiian-island",
+        "label": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island"
+      },
+      {
+        "id": "the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb",
+        "label": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB"
+      },
+      {
+        "id": "chatgpt-chat-work-and-codex-now-share-usage-limits",
+        "label": "ChatGPT: Chat, Work and Codex now share usage limits"
+      },
+      {
+        "id": "nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+        "label": "Nvidia is latest to challenge Jev with its first open weight decision model"
+      },
+      {
+        "id": "claude-now-lets-you-create-widgets-on-ios-and-android",
+        "label": "Claude now lets you create widgets on iOS and Android"
+      },
+      {
+        "id": "a-new-kind-of-cyberattack-is-targeting-coding-agents",
+        "label": "A new kind of cyberattack is targeting coding agents"
+      },
+      {
+        "id": "neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres",
+        "label": "Neuralwatt says it can double inference capacity without new power plants — here"
+      },
+      {
+        "id": "browser-in-the-agent-api",
+        "label": "Browser in the Agent API"
+      },
+      {
+        "id": "freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+        "label": "Freebuff raises $15M as it bets ads can pay for free AI tools"
+      },
+      {
+        "id": "nvidia-reportedly-pauses-ai-chip-shipments-to-china",
+        "label": "Nvidia reportedly pauses AI chip shipments to China"
+      },
+      {
+        "id": "ai-agents-are-running-into-a-busywork-problem",
+        "label": "AI agents are running into a busywork problem"
+      },
+      {
+        "id": "goodfire-one-of-openai8217s-safety-auditors-raises-200m-at-21b-valuation",
+        "label": "Goodfire, one of OpenAI&#8217;s safety auditors,  raises $200M at $2.1B valuatio"
+      },
+      {
+        "id": "allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+        "label": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+      },
+      {
+        "id": "will-a-cuter-robot-get-physical-ai-into-homes-faster",
+        "label": "Will a cuter robot get physical AI into homes faster?"
+      },
+      {
+        "id": "uk8217s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+        "label": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinc"
+      },
+      {
+        "id": "silent-completion-what-language-models-do-with-unstated-physical-premises",
+        "label": "Silent Completion: What Language Models Do with Unstated Physical Premises"
+      },
+      {
+        "id": "atomharness-atomic-level-harnessing-for-efficient-agentic-robots",
+        "label": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots"
+      },
+      {
+        "id": "provenance-tracing-for-world-models-was-this-agent-trained-in-my-world-model",
+        "label": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?"
+      },
+      {
+        "id": "the-metacognitive-anatomy-of-multi-turn-failures-in-llms",
+        "label": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs"
+      },
+      {
+        "id": "from-zero-to-evolved-autonomous-model-development-for-self-improvement-with-zevo",
+        "label": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zev"
+      },
+      {
+        "id": "just-in-time-worlds-an-agentic-world-model-that-grows-where-you-go",
+        "label": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go"
+      },
+      {
+        "id": "private-adapters-can-forget-without-changing-shared-drift-and-private-repair-in",
+        "label": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in"
+      },
+      {
+        "id": "the-minimax-regret-of-convex-bandits-on-an-interval",
+        "label": "The minimax regret of convex bandits on an interval"
+      },
+      {
+        "id": "where-does-forgetting-live-in-actor-critic-component-wise-diagnosis-and-targeted",
+        "label": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targete"
+      },
+      {
+        "id": "jacobian-based-versus-unscented-nonlinear-recursive-input-rejection-estimation-j",
+        "label": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation:"
+      },
+      {
+        "id": "bigrabbit-concurrent-local-moe-serving-with-dynamic-right-sized-batching",
+        "label": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching"
+      },
+      {
+        "id": "supersafe-safe-humanoid-whole-body-control-via-constrained-reinforcement-learnin",
+        "label": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learni"
+      },
+      {
+        "id": "gemini-decision-2",
+        "label": "Gemini Decision 2"
+      },
+      {
+        "id": "harnesskg-evolving-hypergraph-memory-for-llm-context-engineering",
+        "label": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering"
+      },
+      {
+        "id": "show-hn-deskdive-16-mb-rust-open-source-alternative-to-openai-skydive",
+        "label": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive"
+      }
+    ],
+    "date_bj": "2026-12-16 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-16 08:04:33"
+  }
+}
