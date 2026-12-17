@@ -7457,3 +7457,5 @@
 - create: google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement.md
 - create: show-hn-arden-open-source-local-first-personal-agent-for-mac.md
 - create: show-hn-media-search-offline-semantic-search-for-android-embeddinggemma-2.md
+
+## [2026-12-17 18:01] sync v3 | 0 new | pillars: {}
