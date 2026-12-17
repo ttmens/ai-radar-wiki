@@ -1,8 +1,52 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T00:05:23.518309+08:00",
-  "item_count": 24,
+  "generated_at": "2026-12-17T16:05:41.726233+08:00",
+  "item_count": 54,
   "items": [
+    {
+      "id": "i-dont-want-your-goddamn-claude-output",
+      "label": "I don't want your goddamn Claude output",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement",
+      "label": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "gemini-titanium",
+      "label": "Gemini Titanium",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "ai-undermines-decades-of-research-on-effective-problem-solving",
+      "label": "AI undermines decades of research on effective problem solving",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.455,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50921804",
+      "date": "2026-12-17"
+    },
     {
       "id": "ai-was-cheap-until-we-couldnt-work-without-it",
       "label": "AI was cheap until we couldn't work without it",
@@ -26,6 +70,39 @@
       "date": "2026-12-17"
     },
     {
+      "id": "allstate-has-been-attacked-almost-continuously-by-ai-tools",
+      "label": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.455,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "gemini-live-1-and-gemini-live-duplex-1",
+      "label": "Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.425,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50925298",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "show-hn-im-80-and-built-a-wisdom-playground-with-ai",
+      "label": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "date": "2026-12-17"
+    },
+    {
       "id": "microsofttokeneconomizer",
       "label": "microsoft/TokenEconomizer",
       "summary": "Experience-Driven Black-Box Cost Control for Coding Agents",
@@ -34,6 +111,17 @@
       "type": "github",
       "source_type": "github",
       "url": "https://github.com/microsoft/TokenEconomizer",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "further-theorems-beyond-the-41-dropped-by-alpögeanonclaude",
+      "label": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.375,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50924467",
       "date": "2026-12-17"
     },
     {
@@ -67,6 +155,39 @@
       "type": "hn",
       "source_type": "hn",
       "url": "https://news.ycombinator.com/item?id=50913292",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "label": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "muse-arrives-on-meta-ai-glasses-in-the-us",
+      "label": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier",
+      "label": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50897442",
       "date": "2026-12-17"
     },
     {
@@ -125,6 +246,50 @@
       "date": "2026-12-17"
     },
     {
+      "id": "cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+      "label": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "label": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "label": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay",
+      "label": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "date": "2026-12-17"
+    },
+    {
       "id": "the-magical-shell-history-atuin",
       "label": "The 'magical' Shell history: Atuin",
       "summary": "暂无中文摘要",
@@ -133,6 +298,50 @@
       "type": "hn",
       "source_type": "hn",
       "url": "https://news.ycombinator.com/item?id=50900295",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+      "label": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "meta8217s-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "label": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+      "label": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "causal-parallel-decoding-distillation-for-few-step-autoregressive-video-generati",
+      "label": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generati",
+      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While exis",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27215v1",
       "date": "2026-12-17"
     },
     {
@@ -158,6 +367,17 @@
       "date": "2026-12-17"
     },
     {
+      "id": "noisy-latent-semantics-matter-pushing-the-reconstruction-diffusability-frontier",
+      "label": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27231v1",
+      "date": "2026-12-17"
+    },
+    {
       "id": "the-case-for-machine-cognition",
       "label": "The Case for Machine Cognition",
       "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with",
@@ -180,6 +400,39 @@
       "date": "2026-12-17"
     },
     {
+      "id": "prior-beliefs-about-causal-structure-on-the-consequences-of-assuming-exchangeabi",
+      "label": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeab",
+      "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirement",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27143v1",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "mind-and-hand-unifying-visual-imagination-and-tool-use-for-visual-reasoning",
+      "label": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely o",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27115v1",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "conformal-prediction-under-calibration-data-leakage-in-language-models",
+      "label": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly underst",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27189v1",
+      "date": "2026-12-17"
+    },
+    {
       "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
       "label": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minima",
       "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs",
@@ -191,6 +444,17 @@
       "date": "2026-12-17"
     },
     {
+      "id": "deformer-latent-based-music-source-separation-beyond-four-stems",
+      "label": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27220v1",
+      "date": "2026-12-17"
+    },
+    {
       "id": "computing-or-even-approximating-planning-width-is-hard-really",
       "label": "Computing, or Even Approximating, Planning Width Is Hard, Really",
       "summary": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance has width at most $ω$ is PSPACE-complete in general, and coNP-complete for every f",
@@ -199,6 +463,17 @@
       "type": "papers",
       "source_type": "papers",
       "url": "http://arxiv.org/abs/2612.25088v1",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development",
+      "label": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27214v1",
       "date": "2026-12-17"
     },
     {
@@ -224,6 +499,39 @@
       "date": "2026-12-17"
     },
     {
+      "id": "unit-tests-for-circuit-boards-closing-the-feedback-loop-for-ai-hardware-design",
+      "label": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gi",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27211v1",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "mosaic-benchmarking-late-bound-robotic-manipulation",
+      "label": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27226v1",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "sampling-a-language-model-by-perturbing-its-weights",
+      "label": "Sampling a Language Model by Perturbing Its Weights",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect dra",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27227v1",
+      "date": "2026-12-17"
+    },
+    {
       "id": "training-for-track-field-a-benchmark-of-machine-learning-based-track-finders-in",
       "label": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders",
       "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different d",
@@ -243,6 +551,28 @@
       "type": "papers",
       "source_type": "papers",
       "url": "http://arxiv.org/abs/2612.25148v1",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "data-free-training-of-neural-network-subgrid-scale-models-via-online-optimizatio",
+      "label": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimizatio",
+      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to s",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27198v1",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "prediction-powered-corpus-mining-coverage-valid-statistics-from-scarce-labels",
+      "label": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.27149v1",
       "date": "2026-12-17"
     },
     {
@@ -269,7 +599,7 @@
     }
   ],
   "graph_totals": {
-    "real_nodes": 11549,
-    "edges": 13001
+    "real_nodes": 11583,
+    "edges": 13043
   }
 }

@@ -7,7 +7,7 @@
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 安全/漏洞。",
         "evidence": [
           {
             "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
@@ -29,13 +29,20 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向有新的动态。",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
         "evidence": [
           {
-            "id": "new-deepseek-flash-gains-12-points-on-the-artificial-analysis-coding-agent-index",
-            "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding A",
-            "score": 0.35,
-            "url": "https://news.ycombinator.com/item?id=50916885",
+            "id": "cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+            "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "show-hn-arden-open-source-local-first-personal-agent-for-mac",
+            "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+            "score": 0.15,
+            "url": "https://github.com/arden-hq/arden",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -47,10 +54,10 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents",
-            "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agen",
+            "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
+            "title": "How Higgsfield built a fast-growing business around AI video",
             "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.25122v1",
+            "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -75,7 +82,7 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：CPGLM: An Agentic Workflow for Drafting , ReSight: Agentic Tracking for Referring 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：CPGLM: An Agentic Workflow for Drafting , Unit Tests for Circuit Boards: Closing t, ReSight: Agentic Tracking for Referring 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
       },
@@ -86,10 +93,26 @@
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 24 | 📱 产品模式: 1 | 💰 商业趋势: 1 | 🔧 工具生态: 1",
-    "total_items": 27,
-    "high_value_count": 24,
+    "stats": "🤖 技术能力: 51 | 📱 产品模式: 6 | 💰 商业趋势: 1 | 🔧 工具生态: 3",
+    "total_items": 61,
+    "high_value_count": 54,
     "all_today_ids": [
+      {
+        "id": "i-dont-want-your-goddamn-claude-output",
+        "label": "I don't want your goddamn Claude output"
+      },
+      {
+        "id": "google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement",
+        "label": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+      },
+      {
+        "id": "gemini-titanium",
+        "label": "Gemini Titanium"
+      },
+      {
+        "id": "ai-undermines-decades-of-research-on-effective-problem-solving",
+        "label": "AI undermines decades of research on effective problem solving"
+      },
       {
         "id": "ai-was-cheap-until-we-couldnt-work-without-it",
         "label": "AI was cheap until we couldn't work without it"
@@ -99,8 +122,24 @@
         "label": "AI attack tools are making margin calls on tech debt"
       },
       {
+        "id": "allstate-has-been-attacked-almost-continuously-by-ai-tools",
+        "label": "Allstate has been attacked almost continuously by AI tools"
+      },
+      {
+        "id": "gemini-live-1-and-gemini-live-duplex-1",
+        "label": "Gemini Live 1 and Gemini Live Duplex 1"
+      },
+      {
+        "id": "show-hn-im-80-and-built-a-wisdom-playground-with-ai",
+        "label": "Show HN: I'm 80 and built a wisdom playground with AI"
+      },
+      {
         "id": "microsofttokeneconomizer",
         "label": "microsoft/TokenEconomizer"
+      },
+      {
+        "id": "further-theorems-beyond-the-41-dropped-by-alpögeanonclaude",
+        "label": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude"
       },
       {
         "id": "way-faster-lossless-compression-with-llms",
@@ -113,6 +152,18 @@
       {
         "id": "can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
         "label": "Can AI models think creatively? Scientists fed them fake universes to find out"
+      },
+      {
+        "id": "state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+        "label": "State AGs say they don’t need new laws to rein in frontier AI"
+      },
+      {
+        "id": "muse-arrives-on-meta-ai-glasses-in-the-us",
+        "label": "Muse arrives on Meta AI glasses in the US"
+      },
+      {
+        "id": "neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier",
+        "label": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier"
       },
       {
         "id": "meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
@@ -135,8 +186,40 @@
         "label": "Ramp’s valuation nearly doubles in six months with $3B raise"
       },
       {
+        "id": "cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
+        "label": "Cognition acquires Zellic, its second cyber acquisition in as many months"
+      },
+      {
+        "id": "cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+        "label": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
+      },
+      {
+        "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
+        "label": "How Higgsfield built a fast-growing business around AI video"
+      },
+      {
+        "id": "former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay",
+        "label": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay"
+      },
+      {
         "id": "the-magical-shell-history-atuin",
         "label": "The 'magical' Shell history: Atuin"
+      },
+      {
+        "id": "google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
+        "label": "Google will let schools switch off AI in Search after $1B FTC settlement"
+      },
+      {
+        "id": "meta8217s-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+        "label": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop"
+      },
+      {
+        "id": "google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+        "label": "Google launches Titanium, its first dedicated frontier cyber model"
+      },
+      {
+        "id": "causal-parallel-decoding-distillation-for-few-step-autoregressive-video-generati",
+        "label": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generati"
       },
       {
         "id": "hearing-notes-missing-melodies-why-frontier-audio-models-need-relational-pitch-g",
@@ -147,6 +230,10 @@
         "label": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking"
       },
       {
+        "id": "noisy-latent-semantics-matter-pushing-the-reconstruction-diffusability-frontier",
+        "label": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier"
+      },
+      {
         "id": "the-case-for-machine-cognition",
         "label": "The Case for Machine Cognition"
       },
@@ -155,12 +242,32 @@
         "label": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
       },
       {
+        "id": "prior-beliefs-about-causal-structure-on-the-consequences-of-assuming-exchangeabi",
+        "label": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeab"
+      },
+      {
+        "id": "mind-and-hand-unifying-visual-imagination-and-tool-use-for-visual-reasoning",
+        "label": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning"
+      },
+      {
+        "id": "conformal-prediction-under-calibration-data-leakage-in-language-models",
+        "label": "Conformal Prediction Under Calibration Data Leakage in Language Models"
+      },
+      {
         "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
         "label": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minima"
       },
       {
+        "id": "deformer-latent-based-music-source-separation-beyond-four-stems",
+        "label": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+      },
+      {
         "id": "computing-or-even-approximating-planning-width-is-hard-really",
         "label": "Computing, or Even Approximating, Planning Width Is Hard, Really"
+      },
+      {
+        "id": "reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development",
+        "label": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development"
       },
       {
         "id": "pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke",
@@ -171,12 +278,32 @@
         "label": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
       },
       {
+        "id": "unit-tests-for-circuit-boards-closing-the-feedback-loop-for-ai-hardware-design",
+        "label": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
+      },
+      {
+        "id": "mosaic-benchmarking-late-bound-robotic-manipulation",
+        "label": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
+      },
+      {
+        "id": "sampling-a-language-model-by-perturbing-its-weights",
+        "label": "Sampling a Language Model by Perturbing Its Weights"
+      },
+      {
         "id": "training-for-track-field-a-benchmark-of-machine-learning-based-track-finders-in",
         "label": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders"
       },
       {
         "id": "resight-agentic-tracking-for-referring-video-object-segmentation",
         "label": "ReSight: Agentic Tracking for Referring Video Object Segmentation"
+      },
+      {
+        "id": "data-free-training-of-neural-network-subgrid-scale-models-via-online-optimizatio",
+        "label": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimizatio"
+      },
+      {
+        "id": "prediction-powered-corpus-mining-coverage-valid-statistics-from-scarce-labels",
+        "label": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels"
       },
       {
         "id": "roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents",
@@ -187,6 +314,10 @@
         "label": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
       },
       {
+        "id": "loomnano-three-tiny-transformers-you-can-train-from-scratch",
+        "label": "LoomNano: Three tiny transformers you can train from scratch"
+      },
+      {
         "id": "opensky-the-best-open-source-alternative-to-openai-skydive",
         "label": "Opensky – The best open-source alternative to OpenAI Skydive"
       },
@@ -195,11 +326,23 @@
         "label": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server"
       },
       {
+        "id": "show-hn-media-search-offline-semantic-search-for-android-embeddinggemma-2",
+        "label": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)"
+      },
+      {
+        "id": "show-hn-arden-open-source-local-first-personal-agent-for-mac",
+        "label": "Show HN: Arden, open-source, local-first personal agent for Mac"
+      },
+      {
         "id": "show-hn-ocelot-compiled-programming-language-for-modelling-programs-with-fsp",
         "label": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP"
+      },
+      {
+        "id": "rilke-in-spain-and-the-spirit-world",
+        "label": "Rilke in Spain and the Spirit World"
       }
     ],
     "date_bj": "2026-12-17 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-17 00:04:48"
+    "generated_at_bj": "2026-12-17 16:05:03"
   }
 }
