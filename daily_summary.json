@@ -1,26 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-17",
-    "headline": "今日 AI 情报 · 2026-12-17",
-    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "date": "2026-12-18",
+    "headline": "今日 AI 情报 · 2026-12-18",
+    "overview": "AI商业动态：资本与市场持续升温",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 安全/漏洞。",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：AI Agent, 融资/投资, 安全/漏洞。",
         "evidence": [
           {
-            "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
-            "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines w",
+            "id": "frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creat",
+            "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editin",
             "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.25099v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "resight-agentic-tracking-for-referring-video-object-segmentation",
-            "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.25148v1",
+            "url": "http://arxiv.org/abs/2612.29424v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -29,20 +22,13 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
-            "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+            "id": "pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-aut",
+            "title": "Pocket says it has sold 600K devices as it preps to launch an agent fo",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          },
-          {
-            "id": "show-hn-arden-open-source-local-first-personal-agent-for-mac",
-            "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
-            "score": 0.15,
-            "url": "https://github.com/arden-hq/arden",
+            "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -54,11 +40,11 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
-            "title": "How Higgsfield built a fast-growing business around AI video",
+            "id": "small-pipes-could-be-a-big-businessif-autofac-can-automate-it",
+            "title": "Small pipes could be a big business—if Autofac can automate it",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
@@ -66,13 +52,13 @@
       {
         "pillar": "💰 商业趋势",
         "pillar_key": "business",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "insight": "今日💰 商业趋势方向有新的动态。",
         "evidence": [
           {
-            "id": "ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
-            "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+            "id": "mercor-acknowledges-customers-paused-projects-after-security-incident",
+            "title": "Mercor acknowledges customers paused projects after security incident",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -81,268 +67,178 @@
     ],
     "narratives": [
       {
-        "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：CPGLM: An Agentic Workflow for Drafting , Unit Tests for Circuit Boards: Closing t, ReSight: Agentic Tracking for Referring 。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
-        "type": "paradigm_shift",
-        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
-      },
-      {
         "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日1条情报涉及AI商业动态。包括：Ramp’s valuation nearly doubles in six m。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "body": "今日2条情报涉及AI商业动态。包括：Accelerating Video World Models at the E, Ask Twice: Bidirectional Cross-Encoder S。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
         "type": "validation",
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 51 | 📱 产品模式: 6 | 💰 商业趋势: 1 | 🔧 工具生态: 3",
-    "total_items": 61,
-    "high_value_count": 54,
+    "stats": "🤖 技术能力: 31 | 📱 产品模式: 6 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
+    "total_items": 40,
+    "high_value_count": 35,
     "all_today_ids": [
       {
-        "id": "i-dont-want-your-goddamn-claude-output",
-        "label": "I don't want your goddamn Claude output"
+        "id": "claude-conjectures",
+        "label": "Claude Conjectures"
       },
       {
-        "id": "google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement",
-        "label": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+        "id": "mistral-5-nano-and-flash",
+        "label": "Mistral 5 Nano and Flash"
       },
       {
-        "id": "gemini-titanium",
-        "label": "Gemini Titanium"
+        "id": "1password-autofill-leaked-name-email-and-partial-card-numbers",
+        "label": "1Password autofill leaked name, email and partial card numbers"
       },
       {
-        "id": "ai-undermines-decades-of-research-on-effective-problem-solving",
-        "label": "AI undermines decades of research on effective problem solving"
+        "id": "opus55-safeguards-trigger-when-asking-about-huawei-gpu-and-local-models",
+        "label": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
       },
       {
-        "id": "ai-was-cheap-until-we-couldnt-work-without-it",
-        "label": "AI was cheap until we couldn't work without it"
+        "id": "gmail-send-as-for-third-party-accounts-is-staying",
+        "label": "Gmail \"Send as\" for third-party accounts is staying"
       },
       {
-        "id": "ai-attack-tools-are-making-margin-calls-on-tech-debt",
-        "label": "AI attack tools are making margin calls on tech debt"
+        "id": "if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+        "label": "If AI takes all the jobs, what will people do all day?"
       },
       {
-        "id": "allstate-has-been-attacked-almost-continuously-by-ai-tools",
-        "label": "Allstate has been attacked almost continuously by AI tools"
+        "id": "pangram-bounty-claimed",
+        "label": "Pangram Bounty Claimed"
       },
       {
-        "id": "gemini-live-1-and-gemini-live-duplex-1",
-        "label": "Gemini Live 1 and Gemini Live Duplex 1"
+        "id": "gmail-is-still-locking-accounts-out-of-the-blue",
+        "label": "Gmail is still locking accounts out of the blue"
       },
       {
-        "id": "show-hn-im-80-and-built-a-wisdom-playground-with-ai",
-        "label": "Show HN: I'm 80 and built a wisdom playground with AI"
+        "id": "thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven",
+        "label": "Thinking Machines launches its real-time AI model in limited preview, about seve"
       },
       {
-        "id": "microsofttokeneconomizer",
-        "label": "microsoft/TokenEconomizer"
+        "id": "frontier-labs-aren8217t-opening-up-ai-chatbots-for-user-safety-testing",
+        "label": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing"
       },
       {
-        "id": "further-theorems-beyond-the-41-dropped-by-alpögeanonclaude",
-        "label": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude"
+        "id": "pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-aut",
+        "label": "Pocket says it has sold 600K devices as it preps to launch an agent for work aut"
       },
       {
-        "id": "way-faster-lossless-compression-with-llms",
-        "label": "Way faster lossless compression with LLMs"
+        "id": "indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+        "label": "India’s deep tech ambitions collide with its VCs’ risk appetite"
       },
       {
-        "id": "new-deepseek-flash-gains-12-points-on-the-artificial-analysis-coding-agent-index",
-        "label": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index"
+        "id": "lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+        "label": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
       },
       {
-        "id": "can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
-        "label": "Can AI models think creatively? Scientists fed them fake universes to find out"
+        "id": "lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+        "label": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
       },
       {
-        "id": "state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-        "label": "State AGs say they don’t need new laws to rein in frontier AI"
+        "id": "small-pipes-could-be-a-big-businessif-autofac-can-automate-it",
+        "label": "Small pipes could be a big business—if Autofac can automate it"
       },
       {
-        "id": "muse-arrives-on-meta-ai-glasses-in-the-us",
-        "label": "Muse arrives on Meta AI glasses in the US"
+        "id": "claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+        "label": "Claude will now let you trigger tasks and write emails by voice"
       },
       {
-        "id": "neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier",
-        "label": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier"
+        "id": "mercor-acknowledges-customers-paused-projects-after-security-incident",
+        "label": "Mercor acknowledges customers paused projects after security incident"
       },
       {
-        "id": "meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
-        "label": "Meta brings Muse to India after forcing Instinct off WhatsApp"
+        "id": "meta8217s-muse-wants-to-be-the-voice-of-your-app",
+        "label": "Meta&#8217;s Muse wants to be the voice of your app"
       },
       {
-        "id": "meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-set",
-        "label": "Meta adds teen safety features, including 15-minute break reminders, after $18B"
+        "id": "nvidia8217s-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+        "label": "Nvidia&#8217;s board told to testify publicly about chip smuggling next year"
       },
       {
-        "id": "show-hn-undertone-offline-encrypted-messaging-using-near-ultrasonic-sound",
-        "label": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound"
+        "id": "lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+        "label": "Lovable now lets you vibe-code native iOS and Android apps"
       },
       {
-        "id": "adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-        "label": "Adobe will let Photoshop and Lightroom users turn off generative AI"
+        "id": "grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+        "label": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
       },
       {
-        "id": "ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
-        "label": "Ramp’s valuation nearly doubles in six months with $3B raise"
+        "id": "lutnick-testifies-on-megaspeed-delay-as-senators-ask-8216who-knew-what-and-when8",
+        "label": "Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and w"
       },
       {
-        "id": "cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
-        "label": "Cognition acquires Zellic, its second cyber acquisition in as many months"
+        "id": "mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+        "label": "Mistral takes aim at China’s open AI dominance with two new models"
       },
       {
-        "id": "cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
-        "label": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
+        "id": "self-sparsifying-representations-in-joint-embedding-predictive-architectures",
+        "label": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"
       },
       {
-        "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
-        "label": "How Higgsfield built a fast-growing business around AI video"
+        "id": "executable-annotations-of-sae-features",
+        "label": "Executable annotations of SAE features"
       },
       {
-        "id": "former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay",
-        "label": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay"
+        "id": "frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creat",
+        "label": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Crea"
       },
       {
-        "id": "the-magical-shell-history-atuin",
-        "label": "The 'magical' Shell history: Atuin"
+        "id": "joint-discrete-diffusion",
+        "label": "Joint Discrete Diffusion"
       },
       {
-        "id": "google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
-        "label": "Google will let schools switch off AI in Search after $1B FTC settlement"
+        "id": "minimal-front-door-adjustment-sets-fast-algorithms-for-a-generalized-complete-cr",
+        "label": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete C"
       },
       {
-        "id": "meta8217s-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-        "label": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop"
+        "id": "accelerating-video-world-models-at-the-edge-via-defect-adaptive-reanchoring",
+        "label": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"
       },
       {
-        "id": "google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-        "label": "Google launches Titanium, its first dedicated frontier cyber model"
+        "id": "inside-a-visual-token-modeling-bit-dependencies-with-walsh-amplitudes",
+        "label": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes"
       },
       {
-        "id": "causal-parallel-decoding-distillation-for-few-step-autoregressive-video-generati",
-        "label": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generati"
+        "id": "hybrid-analytic-differentiability-for-physics-simulation",
+        "label": "Hybrid Analytic Differentiability for Physics Simulation"
       },
       {
-        "id": "hearing-notes-missing-melodies-why-frontier-audio-models-need-relational-pitch-g",
-        "label": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch"
+        "id": "ask-twice-bidirectional-cross-encoder-scoring-for-faithfulness-evaluation",
+        "label": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation"
       },
       {
-        "id": "oblivion-resistant-continual-model-merging-via-streaming-subspace-tracking",
-        "label": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking"
+        "id": "tokens-where-it-matters-surprise-driven-adaptive-tokenization-for-3d-masked-auto",
+        "label": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Aut"
       },
       {
-        "id": "noisy-latent-semantics-matter-pushing-the-reconstruction-diffusability-frontier",
-        "label": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier"
+        "id": "duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-mode",
+        "label": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Mod"
       },
       {
-        "id": "the-case-for-machine-cognition",
-        "label": "The Case for Machine Cognition"
+        "id": "what-your-policy-cannot-see-robot-data-curation-via-observability-estimation",
+        "label": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation"
       },
       {
-        "id": "bandit-pruning-frozen-diffusion-transformers-once-for-any-budget",
-        "label": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget"
+        "id": "open-source-30-mb-go-alternative-to-openai-skydive",
+        "label": "Open-source ~30 MB Go alternative to OpenAI Skydive"
       },
       {
-        "id": "prior-beliefs-about-causal-structure-on-the-consequences-of-assuming-exchangeabi",
-        "label": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeab"
+        "id": "macos-securityd-hands-the-system-keychain-master-key-to-any-process",
+        "label": "macOS securityd hands the System keychain master key to any process"
       },
       {
-        "id": "mind-and-hand-unifying-visual-imagination-and-tool-use-for-visual-reasoning",
-        "label": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning"
+        "id": "show-hn-my-deepseek-harness-plugins-kanban-handoff-sidecar-yaml-workflows",
+        "label": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
       },
       {
-        "id": "conformal-prediction-under-calibration-data-leakage-in-language-models",
-        "label": "Conformal Prediction Under Calibration Data Leakage in Language Models"
+        "id": "show-hn-we-built-an-ml-engineer-agent-that-topped-openais-mle-bench",
+        "label": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench"
       },
       {
-        "id": "cpglm-an-agentic-workflow-for-drafting-clinical-practice-guidelines-with-minimal",
-        "label": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minima"
-      },
-      {
-        "id": "deformer-latent-based-music-source-separation-beyond-four-stems",
-        "label": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
-      },
-      {
-        "id": "computing-or-even-approximating-planning-width-is-hard-really",
-        "label": "Computing, or Even Approximating, Planning Width Is Hard, Really"
-      },
-      {
-        "id": "reckless-self-improvement-measuring-if-ais-can-be-trusted-with-ai-development",
-        "label": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development"
-      },
-      {
-        "id": "pokebot-physics-ready-digital-twins-from-a-phone-and-a-poke",
-        "label": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
-      },
-      {
-        "id": "tokenizer-choice-and-the-measured-adamw-sgd-gap-in-small-language-models",
-        "label": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models"
-      },
-      {
-        "id": "unit-tests-for-circuit-boards-closing-the-feedback-loop-for-ai-hardware-design",
-        "label": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design"
-      },
-      {
-        "id": "mosaic-benchmarking-late-bound-robotic-manipulation",
-        "label": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation"
-      },
-      {
-        "id": "sampling-a-language-model-by-perturbing-its-weights",
-        "label": "Sampling a Language Model by Perturbing Its Weights"
-      },
-      {
-        "id": "training-for-track-field-a-benchmark-of-machine-learning-based-track-finders-in",
-        "label": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders"
-      },
-      {
-        "id": "resight-agentic-tracking-for-referring-video-object-segmentation",
-        "label": "ReSight: Agentic Tracking for Referring Video Object Segmentation"
-      },
-      {
-        "id": "data-free-training-of-neural-network-subgrid-scale-models-via-online-optimizatio",
-        "label": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimizatio"
-      },
-      {
-        "id": "prediction-powered-corpus-mining-coverage-valid-statistics-from-scarce-labels",
-        "label": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels"
-      },
-      {
-        "id": "roborsibench-benchmarking-recursive-self-improvement-in-embodied-agents",
-        "label": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
-      },
-      {
-        "id": "neogfm-a-prior-fitted-graph-foundation-model-for-node-and-link-tasks",
-        "label": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks"
-      },
-      {
-        "id": "loomnano-three-tiny-transformers-you-can-train-from-scratch",
-        "label": "LoomNano: Three tiny transformers you can train from scratch"
-      },
-      {
-        "id": "opensky-the-best-open-source-alternative-to-openai-skydive",
-        "label": "Opensky – The best open-source alternative to OpenAI Skydive"
-      },
-      {
-        "id": "show-hn-localgpt-a-chatgpt-style-iosandroid-app-for-your-own-llm-server",
-        "label": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server"
-      },
-      {
-        "id": "show-hn-media-search-offline-semantic-search-for-android-embeddinggemma-2",
-        "label": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)"
-      },
-      {
-        "id": "show-hn-arden-open-source-local-first-personal-agent-for-mac",
-        "label": "Show HN: Arden, open-source, local-first personal agent for Mac"
-      },
-      {
-        "id": "show-hn-ocelot-compiled-programming-language-for-modelling-programs-with-fsp",
-        "label": "Show HN: Ocelot – Compiled programming language for modelling programs with FSP"
-      },
-      {
-        "id": "rilke-in-spain-and-the-spirit-world",
-        "label": "Rilke in Spain and the Spirit World"
+        "id": "show-hn-we-ported-our-full-desktop-email-client-to-terminal-because-why-not",
+        "label": "Show HN: We ported our full desktop email client to terminal, because why not?"
       }
     ],
-    "date_bj": "2026-12-17 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-17 18:00:43"
+    "date_bj": "2026-12-18 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-18 16:04:56"
   }
 }

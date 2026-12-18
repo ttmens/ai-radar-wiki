@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-17T18:01:16.092822+08:00",
-  "days_analyzed": 205,
+  "generated_at": "2026-12-18T16:05:34.018048+08:00",
+  "days_analyzed": 206,
   "pillar_trends": {
     "capabilities": {
       "trend": "down",
       "delta": -1,
-      "current": 2,
-      "previous": 3,
+      "current": 1,
+      "previous": 2,
       "has_data": true
     },
     "patterns": {
       "trend": "down",
-      "delta": -2,
-      "current": 2,
-      "previous": 4,
+      "delta": -1,
+      "current": 1,
+      "previous": 2,
       "has_data": true
     },
     "ecosystem": {
@@ -3069,7 +3069,8 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "instances": [
         {
@@ -4760,6 +4761,22 @@
               "pillar": "business"
             }
           ]
+        },
+        {
+          "date": "2026-12-18",
+          "title": "AI商业动态：资本与市场持续升温",
+          "body": "今日2条情报涉及AI商业动态。包括：Accelerating Video World Models at the E, Ask Twice: Bidirectional Cross-Encoder S。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+          "type": "validation",
+          "evidence": [
+            {
+              "id": "frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creat",
+              "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editin",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.29424v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "capabilities"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -6081,5 +6098,5 @@
   ],
   "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-17**（205天），累计 **5992** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-18**（206天），累计 **6032** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
 }

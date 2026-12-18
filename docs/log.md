@@ -7459,3 +7459,41 @@
 - create: show-hn-media-search-offline-semantic-search-for-android-embeddinggemma-2.md
 
 ## [2026-12-17 18:01] sync v3 | 0 new | pillars: {}
+
+## [2026-12-18 16:05] sync v3 | 36 new | pillars: {'capabilities': 27, 'ecosystem': 2, 'patterns': 6, 'business': 1}
+- create: self-sparsifying-representations-in-joint-embedding-predictive-architectures.md
+- create: accelerating-video-world-models-at-the-edge-via-defect-adaptive-reanchoring.md
+- create: joint-discrete-diffusion.md
+- create: inside-a-visual-token-modeling-bit-dependencies-with-walsh-amplitudes.md
+- create: hybrid-analytic-differentiability-for-physics-simulation.md
+- create: frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creat.md
+- create: tokens-where-it-matters-surprise-driven-adaptive-tokenization-for-3d-masked-auto.md
+- create: executable-annotations-of-sae-features.md
+- create: duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-mode.md
+- create: what-your-policy-cannot-see-robot-data-curation-via-observability-estimation.md
+- create: ask-twice-bidirectional-cross-encoder-scoring-for-faithfulness-evaluation.md
+- create: minimal-front-door-adjustment-sets-fast-algorithms-for-a-generalized-complete-cr.md
+- create: mistral-5-nano-and-flash.md
+- create: open-source-30-mb-go-alternative-to-openai-skydive.md
+- create: gmail-send-as-for-third-party-accounts-is-staying.md
+- create: 1password-autofill-leaked-name-email-and-partial-card-numbers.md
+- create: claude-conjectures.md
+- create: macos-securityd-hands-the-system-keychain-master-key-to-any-process.md
+- create: show-hn-my-deepseek-harness-plugins-kanban-handoff-sidecar-yaml-workflows.md
+- create: if-ai-takes-all-the-jobs-what-will-people-do-all-day.md
+- create: pangram-bounty-claimed.md
+- create: thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven.md
+- create: indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite.md
+- create: grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says.md
+- create: mercor-acknowledges-customers-paused-projects-after-security-incident.md
+- create: lutnick-stands-by-embattled-nvidia-ceo-jensen-huang.md
+- create: lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china.md
+- create: small-pipes-could-be-a-big-businessif-autofac-can-automate-it.md
+- create: mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models.md
+- create: lovable-now-lets-you-vibe-code-native-ios-and-android-apps.md
+- create: meta8217s-muse-wants-to-be-the-voice-of-your-app.md
+- create: claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice.md
+- create: nvidia8217s-board-told-to-testify-publicly-about-chip-smuggling-next-year.md
+- create: pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-aut.md
+- create: show-hn-we-built-an-ml-engineer-agent-that-topped-openais-mle-bench.md
+- create: show-hn-we-ported-our-full-desktop-email-client-to-terminal-because-why-not.md

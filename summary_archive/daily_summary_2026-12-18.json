@@ -1,0 +1,244 @@
+{
+  "daily_summary": {
+    "date": "2026-12-18",
+    "headline": "今日 AI 情报 · 2026-12-18",
+    "overview": "AI商业动态：资本与市场持续升温",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：AI Agent, 融资/投资, 安全/漏洞。",
+        "evidence": [
+          {
+            "id": "frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creat",
+            "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editin",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.29424v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-aut",
+            "title": "Pocket says it has sold 600K devices as it preps to launch an agent fo",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "small-pipes-could-be-a-big-businessif-autofac-can-automate-it",
+            "title": "Small pipes could be a big business—if Autofac can automate it",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+            "reason": "里程碑式进展"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "mercor-acknowledges-customers-paused-projects-after-security-incident",
+            "title": "Mercor acknowledges customers paused projects after security incident",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日2条情报涉及AI商业动态。包括：Accelerating Video World Models at the E, Ask Twice: Bidirectional Cross-Encoder S。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 31 | 📱 产品模式: 6 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
+    "total_items": 40,
+    "high_value_count": 35,
+    "all_today_ids": [
+      {
+        "id": "claude-conjectures",
+        "label": "Claude Conjectures"
+      },
+      {
+        "id": "mistral-5-nano-and-flash",
+        "label": "Mistral 5 Nano and Flash"
+      },
+      {
+        "id": "1password-autofill-leaked-name-email-and-partial-card-numbers",
+        "label": "1Password autofill leaked name, email and partial card numbers"
+      },
+      {
+        "id": "opus55-safeguards-trigger-when-asking-about-huawei-gpu-and-local-models",
+        "label": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models"
+      },
+      {
+        "id": "gmail-send-as-for-third-party-accounts-is-staying",
+        "label": "Gmail \"Send as\" for third-party accounts is staying"
+      },
+      {
+        "id": "if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+        "label": "If AI takes all the jobs, what will people do all day?"
+      },
+      {
+        "id": "pangram-bounty-claimed",
+        "label": "Pangram Bounty Claimed"
+      },
+      {
+        "id": "gmail-is-still-locking-accounts-out-of-the-blue",
+        "label": "Gmail is still locking accounts out of the blue"
+      },
+      {
+        "id": "thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven",
+        "label": "Thinking Machines launches its real-time AI model in limited preview, about seve"
+      },
+      {
+        "id": "frontier-labs-aren8217t-opening-up-ai-chatbots-for-user-safety-testing",
+        "label": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing"
+      },
+      {
+        "id": "pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-aut",
+        "label": "Pocket says it has sold 600K devices as it preps to launch an agent for work aut"
+      },
+      {
+        "id": "indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+        "label": "India’s deep tech ambitions collide with its VCs’ risk appetite"
+      },
+      {
+        "id": "lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+        "label": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+      },
+      {
+        "id": "lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+        "label": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+      },
+      {
+        "id": "small-pipes-could-be-a-big-businessif-autofac-can-automate-it",
+        "label": "Small pipes could be a big business—if Autofac can automate it"
+      },
+      {
+        "id": "claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
+        "label": "Claude will now let you trigger tasks and write emails by voice"
+      },
+      {
+        "id": "mercor-acknowledges-customers-paused-projects-after-security-incident",
+        "label": "Mercor acknowledges customers paused projects after security incident"
+      },
+      {
+        "id": "meta8217s-muse-wants-to-be-the-voice-of-your-app",
+        "label": "Meta&#8217;s Muse wants to be the voice of your app"
+      },
+      {
+        "id": "nvidia8217s-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+        "label": "Nvidia&#8217;s board told to testify publicly about chip smuggling next year"
+      },
+      {
+        "id": "lovable-now-lets-you-vibe-code-native-ios-and-android-apps",
+        "label": "Lovable now lets you vibe-code native iOS and Android apps"
+      },
+      {
+        "id": "grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+        "label": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+      },
+      {
+        "id": "lutnick-testifies-on-megaspeed-delay-as-senators-ask-8216who-knew-what-and-when8",
+        "label": "Lutnick testifies on Megaspeed delay as senators ask, &#8216;Who knew what and w"
+      },
+      {
+        "id": "mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+        "label": "Mistral takes aim at China’s open AI dominance with two new models"
+      },
+      {
+        "id": "self-sparsifying-representations-in-joint-embedding-predictive-architectures",
+        "label": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"
+      },
+      {
+        "id": "executable-annotations-of-sae-features",
+        "label": "Executable annotations of SAE features"
+      },
+      {
+        "id": "frontiercutbench-benchmarking-ai-agents-for-professional-video-editing-and-creat",
+        "label": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Crea"
+      },
+      {
+        "id": "joint-discrete-diffusion",
+        "label": "Joint Discrete Diffusion"
+      },
+      {
+        "id": "minimal-front-door-adjustment-sets-fast-algorithms-for-a-generalized-complete-cr",
+        "label": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete C"
+      },
+      {
+        "id": "accelerating-video-world-models-at-the-edge-via-defect-adaptive-reanchoring",
+        "label": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring"
+      },
+      {
+        "id": "inside-a-visual-token-modeling-bit-dependencies-with-walsh-amplitudes",
+        "label": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes"
+      },
+      {
+        "id": "hybrid-analytic-differentiability-for-physics-simulation",
+        "label": "Hybrid Analytic Differentiability for Physics Simulation"
+      },
+      {
+        "id": "ask-twice-bidirectional-cross-encoder-scoring-for-faithfulness-evaluation",
+        "label": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation"
+      },
+      {
+        "id": "tokens-where-it-matters-surprise-driven-adaptive-tokenization-for-3d-masked-auto",
+        "label": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Aut"
+      },
+      {
+        "id": "duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-speech-mode",
+        "label": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Mod"
+      },
+      {
+        "id": "what-your-policy-cannot-see-robot-data-curation-via-observability-estimation",
+        "label": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation"
+      },
+      {
+        "id": "open-source-30-mb-go-alternative-to-openai-skydive",
+        "label": "Open-source ~30 MB Go alternative to OpenAI Skydive"
+      },
+      {
+        "id": "macos-securityd-hands-the-system-keychain-master-key-to-any-process",
+        "label": "macOS securityd hands the System keychain master key to any process"
+      },
+      {
+        "id": "show-hn-my-deepseek-harness-plugins-kanban-handoff-sidecar-yaml-workflows",
+        "label": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"
+      },
+      {
+        "id": "show-hn-we-built-an-ml-engineer-agent-that-topped-openais-mle-bench",
+        "label": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench"
+      },
+      {
+        "id": "show-hn-we-ported-our-full-desktop-email-client-to-terminal-because-why-not",
+        "label": "Show HN: We ported our full desktop email client to terminal, because why not?"
+      }
+    ],
+    "date_bj": "2026-12-18 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-18 16:04:56"
+  }
+}
