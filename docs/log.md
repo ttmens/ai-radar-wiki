@@ -7511,3 +7511,5 @@
 - create: a16z-star-martin-casado-on-why-we-shouldn8217t-fear-an-ai-security-apocalypse.md
 - create: eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removin.md
 - create: anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration.md
+
+## [2026-12-19 18:01] sync v3 | 0 new | pillars: {}
