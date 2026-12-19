@@ -73,8 +73,8 @@
         "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "stats": "🤖 技术能力: 31 | 📱 产品模式: 6 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
-    "total_items": 40,
+    "stats": "🤖 技术能力: 34 | 📱 产品模式: 6 | 🔧 工具生态: 2 | 💰 商业趋势: 1",
+    "total_items": 43,
     "high_value_count": 35,
     "all_today_ids": [
       {
@@ -218,6 +218,10 @@
         "label": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation"
       },
       {
+        "id": "relic-y2k-is-a-new-model-trained-with-a-knowledge-cutoff-of-31st-december-1999",
+        "label": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999"
+      },
+      {
         "id": "open-source-30-mb-go-alternative-to-openai-skydive",
         "label": "Open-source ~30 MB Go alternative to OpenAI Skydive"
       },
@@ -234,11 +238,19 @@
         "label": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench"
       },
       {
+        "id": "what-should-students-of-machine-learning-still-learn",
+        "label": "What Should Students of Machine Learning Still Learn?"
+      },
+      {
         "id": "show-hn-we-ported-our-full-desktop-email-client-to-terminal-because-why-not",
         "label": "Show HN: We ported our full desktop email client to terminal, because why not?"
+      },
+      {
+        "id": "show-hn-flaremail-fmail-is-gmail-on-cloudflare",
+        "label": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare"
       }
     ],
     "date_bj": "2026-12-18 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-18 16:04:56"
+    "generated_at_bj": "2026-12-18 18:01:50"
   }
 }

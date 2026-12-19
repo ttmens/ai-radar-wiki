@@ -1,0 +1,99 @@
+{
+  "daily_summary": {
+    "date": "2026-12-19",
+    "headline": "今日 AI 情报 · 2026-12-19",
+    "overview": "AI商业动态：资本与市场持续升温",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：安全/漏洞, 融资/投资。",
+        "evidence": [
+          {
+            "id": "gemini-helium",
+            "title": "Gemini Helium",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50953587",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日1条情报涉及AI商业动态。包括：a16z star Martin Casado on why we should。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+      }
+    ],
+    "stats": "🤖 技术能力: 15",
+    "total_items": 15,
+    "high_value_count": 13,
+    "all_today_ids": [
+      {
+        "id": "gemini-helium",
+        "label": "Gemini Helium"
+      },
+      {
+        "id": "anthropics-rattle-language",
+        "label": "Anthropic's Rattle Language"
+      },
+      {
+        "id": "expanding-our-safeguards-on-ai-research",
+        "label": "Expanding our safeguards on AI research"
+      },
+      {
+        "id": "lies-damned-lies-and-ai-benchmarks",
+        "label": "Lies, Damned Lies, and AI Benchmarks"
+      },
+      {
+        "id": "gptlive12-with-full-duplex-video",
+        "label": "GPT‑Live‑1.2 with full-duplex video"
+      },
+      {
+        "id": "three-bugs-in-anthropics-verified-rattle-parser",
+        "label": "Three bugs in Anthropic's verified Rattle parser"
+      },
+      {
+        "id": "ask-hn-what-is-the-point-of-licence-in-the-ai-age",
+        "label": "Ask HN: What is the point of LICENCE in the AI age?"
+      },
+      {
+        "id": "show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-nano-95b",
+        "label": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)"
+      },
+      {
+        "id": "ask-hn-how-can-one-help-improve-open-models",
+        "label": "Ask HN: How can one help improve open models?"
+      },
+      {
+        "id": "anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+        "label": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+      },
+      {
+        "id": "a16z-star-martin-casado-on-why-we-shouldn8217t-fear-an-ai-security-apocalypse",
+        "label": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse"
+      },
+      {
+        "id": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removin",
+        "label": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removi"
+      },
+      {
+        "id": "openai-adds-live-video-chat-to-chatgpt",
+        "label": "OpenAI adds live video chat to ChatGPT"
+      },
+      {
+        "id": "using-apples-foundation-models-in-wolfram-language-sessions",
+        "label": "Using Apple's foundation models in Wolfram Language sessions"
+      },
+      {
+        "id": "dawg-generating-transformer-layers-from-scratch-interactive-paper",
+        "label": "DAWG – Generating transformer layers from scratch (interactive paper)"
+      }
+    ],
+    "date_bj": "2026-12-19 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-19 16:02:45"
+  }
+}

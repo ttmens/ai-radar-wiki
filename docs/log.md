@@ -7497,3 +7497,17 @@
 - create: pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-aut.md
 - create: show-hn-we-built-an-ml-engineer-agent-that-topped-openais-mle-bench.md
 - create: show-hn-we-ported-our-full-desktop-email-client-to-terminal-because-why-not.md
+
+## [2026-12-19 16:03] sync v3 | 12 new | pillars: {'capabilities': 12}
+- create: expanding-our-safeguards-on-ai-research.md
+- create: ask-hn-how-can-one-help-improve-open-models.md
+- create: show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-nano-95b.md
+- create: three-bugs-in-anthropics-verified-rattle-parser.md
+- create: gptlive12-with-full-duplex-video.md
+- create: anthropics-rattle-language.md
+- create: gemini-helium.md
+- create: dawg-generating-transformer-layers-from-scratch-interactive-paper.md
+- create: ask-hn-what-is-the-point-of-licence-in-the-ai-age.md
+- create: a16z-star-martin-casado-on-why-we-shouldn8217t-fear-an-ai-security-apocalypse.md
+- create: eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removin.md
+- create: anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration.md
