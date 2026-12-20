@@ -1,0 +1,126 @@
+{
+  "daily_summary": {
+    "date": "2026-12-20",
+    "headline": "今日 AI 情报 · 2026-12-20",
+    "overview": "今日共采集 16 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
+            "title": "Wix refunded my com domain transfer, locked my account, and now claims",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50962809",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "claudnt-a-chatbot-that-refuses-every-request",
+            "title": "Claudnt: A chatbot that refuses every request",
+            "score": 0.41,
+            "url": "https://news.ycombinator.com/item?id=50972693",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "dont-pay-claude-api-rates",
+            "title": "Don't pay Claude API rates",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50971112",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🔧 工具生态: 2 | 🤖 技术能力: 11 | 📱 产品模式: 3",
+    "total_items": 16,
+    "high_value_count": 9,
+    "all_today_ids": [
+      {
+        "id": "dont-pay-claude-api-rates",
+        "label": "Don't pay Claude API rates"
+      },
+      {
+        "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
+        "label": "Wix refunded my com domain transfer, locked my account, and now claims ownership"
+      },
+      {
+        "id": "mit-no-claude-license-mitnc-10",
+        "label": "MIT + NO CLAUDE License (MITNC-1.0)"
+      },
+      {
+        "id": "city-wikis-could-make-the-internet-kinda-fun-again",
+        "label": "City Wikis could make the internet kinda fun again"
+      },
+      {
+        "id": "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific-freedom",
+        "label": "Anthropic is becoming one of the greatest threats to scientific freedom"
+      },
+      {
+        "id": "claudnt-a-chatbot-that-refuses-every-request",
+        "label": "Claudnt: A chatbot that refuses every request"
+      },
+      {
+        "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
+        "label": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a"
+      },
+      {
+        "id": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+        "label": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitor"
+      },
+      {
+        "id": "former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+        "label": "Former employees say OpenAI and Anthropic prioritized winning over safety"
+      },
+      {
+        "id": "signal-desktop-retains-contact-info-after-you-delete-a-chat",
+        "label": "Signal Desktop Retains Contact Info After You Delete a Chat"
+      },
+      {
+        "id": "linux-in-the-land-of-llms-video",
+        "label": "Linux in the Land of LLMs [video]"
+      },
+      {
+        "id": "manifold-open-sources-chicane-to-help-defend-against-ai-powered-attacks",
+        "label": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
+      },
+      {
+        "id": "sshush-a-policy-aware-ssh-agent",
+        "label": "SSHush – a policy-aware SSH agent"
+      },
+      {
+        "id": "mateo-flórez-90-year-old-inventor-creating-paintings-with-x-ray-and-a-scalpel",
+        "label": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel"
+      },
+      {
+        "id": "show-hn-ml-news-hacker-news-for-machine-learning-related-content",
+        "label": "Show HN: ML News – Hacker News for machine learning related content"
+      },
+      {
+        "id": "show-hn-a-live-map-of-what-your-agents-are-doing",
+        "label": "Show HN: A live map of what your agents are doing"
+      }
+    ],
+    "date_bj": "2026-12-20 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-20 16:03:04"
+  }
+}

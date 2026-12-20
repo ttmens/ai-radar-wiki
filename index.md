@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-19 | Total pages: 7227
+> Last updated: 2026-12-20 | Total pages: 7243
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -319,6 +319,7 @@
 - [[anthropic-gamma-and-clay-share-what-happens-when-enterprises-actually-deploy-ai.md]] Anthropic, Gamma, and Clay share what happens when enterprises actually deploy A `pillar:capabilities` `score:0.305`
 - [[anthropic-gets-its-first-court-win-over-the-pentagons-supply-chain-risk-label.md]] Anthropic gets its first court win over the Pentagon’s supply-chain risk label `pillar:capabilities` `score:0.305`
 - [[anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis.md]] Anthropic has made a major breakthrough in theoretical cryptanalysis `pillar:capabilities` `score:0.505`
+- [[anthropic-is-becoming-one-of-the-greatest-threats-to-scientific-freedom.md]] Anthropic is becoming one of the greatest threats to scientific freedom `pillar:capabilities` `score:0.405`
 - [[anthropic-is-expanding-to-colossus2-will-use-gb200.md]] Anthropic is expanding to Colossus2. Will use GB200 `pillar:capabilities` `score:0.48`
 - [[anthropic-is-giving-startups-a-free-year-of-claude-team-and-1000-in-credits.md]] Anthropic is giving startups a free year of Claude Team and $1,000 in credits `pillar:capabilities` `score:0.305`
 - [[anthropic-is-in-regulatory-capture-financial-loop.md]] Anthropic is in regulatory-capture financial loop `pillar:capabilities` `score:0.155`
@@ -606,6 +607,7 @@
 - [[circuit-breaker-labs-hopes-to-make-ai-safer-for-your-kids-and-you.md]] Circuit Breaker Labs hopes to make AI safer for your kids (and you) `pillar:capabilities` `score:0.305`
 - [[cisco-gives-engineer-unlimited-ai-tokens-to-rewrite-legacy-code.md]] Cisco gives engineer unlimited AI tokens to rewrite legacy code `pillar:capabilities` `score:0.405`
 - [[cisco-secure-email-gateway-unauthenticated-root-rce-under-active-exploitation.md]] Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation `pillar:capabilities` `score:0.405`
+- [[city-wikis-could-make-the-internet-kinda-fun-again.md]] City Wikis could make the internet kinda fun again `pillar:capabilities` `score:0.405`
 - [[classified-estimates-show-the-nsa-is-paying-billions-to-test-ai-models.md]] Classified estimates show the NSA is paying billions to test AI models `pillar:capabilities` `score:0.355`
 - [[claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses.md]] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses `pillar:capabilities` `score:0.425`
 - [[claude-ai-recovers-an-11-yrs-old-btc-wallet-holding-400k-usd.md]] Claude AI recovers an 11 yrs old BTC wallet holding 400k USD `pillar:capabilities` `score:0.48`
@@ -970,6 +972,7 @@
 - [[formal-verification-gates-for-ai-coding-loops.md]] Formal Verification Gates for AI Coding Loops `pillar:capabilities` `score:0.43`
 - [[former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay.md]] Former AI researchers allege OpenAI and Anthropic bent safety standards to stay `pillar:capabilities` `score:0.305`
 - [[former-alibaba-exec8217s-everful-raises-485m-to-connect-retailers-with-chinese-f.md]] Former Alibaba exec&#8217;s Everful raises $48.5M to connect retailers with Chin `pillar:capabilities` `score:0.305`
+- [[former-employees-say-openai-and-anthropic-prioritized-winning-over-safety.md]] Former employees say OpenAI and Anthropic prioritized winning over safety `pillar:capabilities` `score:0.305`
 - [[former-infosys-chief8217s-ai-startup-nabs-another-53m.md]] Former Infosys chief&#8217;s AI startup nabs another $53M `pillar:capabilities` `score:0.305`
 - [[former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background.md]] Former Plaud exec raises $26M for AI app that listens to you in the background `pillar:capabilities` `score:0.305`
 - [[former-tiktok-execs-built-an-app-that-uses-ai-to-teach-you-how-to-pose-for-a-pho.md]] Former TikTok execs built an app that uses AI to teach you how to pose for a pho `pillar:capabilities` `score:0.305`
@@ -1443,6 +1446,7 @@
 - [[irisgo-a-startup-backed-by-andrew-ng-looks-to-become-the-ai-desktop-buddy-you-ne.md]] IrisGo, a startup backed by Andrew Ng, looks to become the AI desktop buddy you `pillar:capabilities` `score:0.48`
 - [[is-ai-causing-a-repeat-of-front-ends-lost-decade.md]] Is AI causing a repeat of Front end's Lost Decade? `pillar:capabilities` `score:0.515`
 - [[is-ai-reasoning-right-for-the-wrong-reasons.md]] Is AI reasoning right for the wrong reasons? `pillar:capabilities` `score:0.55`
+- [[is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors.md]] Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitor `pillar:capabilities` `score:0.305`
 - [[is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry.md]] Is bad news for Jensen Huang also bad news for the AI industry? `pillar:capabilities` `score:0.305`
 - [[is-it-legal-to-train-ai-models-on-copyrighted-books-its-complicated.md]] Is it legal to train AI models on copyrighted books? It’s complicated `pillar:capabilities` `score:0.305`
 - [[is-jensen-huangs-bad-behavior-more-commonplace-than-it-seems.md]] Is Jensen Huang’s bad behavior more commonplace than it seems? `pillar:capabilities` `score:0.305`
@@ -1596,6 +1600,7 @@
 - [[linkedin-adds-a-button-to-report-ai-generated-8216slop8217.md]] LinkedIn adds a button to report AI-generated &#8216;slop&#8217; `pillar:capabilities` `score:0.515`
 - [[linus-torvaldss-first-llm-assisted-patch-series.md]] Linus Torvalds's first LLM-assisted patch series `pillar:capabilities` `score:0.355`
 - [[linux-containers-in-500-lines-of-code.md]] Linux containers in 500 lines of code `pillar:capabilities` `score:0.205`
+- [[linux-in-the-land-of-llms-video.md]] Linux in the Land of LLMs [video] `pillar:capabilities` `score:0.205`
 - [[liquid-ai-reveals-8b-a1b-moe-trained-on-38t.md]] Liquid AI reveals 8B-A1B MoE trained on 38T `pillar:capabilities` `score:0.515`
 - [[litelm-litellm-without-the-bloat.md]] Litelm: LiteLLM Without the Bloat `pillar:capabilities` `score:0.305`
 - [[little-snitch-7-is-available.md]] Little Snitch 7 is available `pillar:capabilities` `score:0.425`
@@ -1672,6 +1677,7 @@
 - [[mamdani-bans-ai-in-nyc-schools.md]] Mamdani Bans AI in NYC Schools `pillar:capabilities` `score:0.375`
 - [[man-hooks-up-his-1994-jeep-cherokee-to-chatgpt.md]] Man hooks up his 1994 Jeep Cherokee to ChatGPT `pillar:capabilities` `score:0.425`
 - [[managing-ubuntu-desktops-as-code.md]] Managing Ubuntu Desktops "As Code" `pillar:capabilities` `score:0.155`
+- [[manifold-open-sources-chicane-to-help-defend-against-ai-powered-attacks.md]] Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks `pillar:capabilities` `score:0.205`
 - [[maple-raises-53m-to-build-ai-products-that-protect-your-data-even-from-itself.md]] Maple raises $5.3M to build AI products that protect your data, even from itself `pillar:capabilities` `score:0.305`
 - [[marginalia-search-money-c-rust-ai-stuff.md]] Marginalia Search, Money, C++, Rust, AI, Stuff `pillar:capabilities` `score:0.355`
 - [[marimo-teammarimo.md]] marimo-team/marimo `pillar:capabilities` `score:0.58`
@@ -1679,6 +1685,7 @@
 - [[markdy-like-mermaid-diagrams-but-for-motion.md]] Markdy: Like Mermaid Diagrams, but for Motion `pillar:capabilities` `score:0.345`
 - [[martian-chaos-terrain.md]] Martian chaos terrain `pillar:capabilities` `score:0.205`
 - [[massachusetts-hits-data-centers-with-new-clean-power-rules.md]] Massachusetts hits data centers with new clean power rules `pillar:capabilities` `score:0.305`
+- [[mateo-flórez-90-year-old-inventor-creating-paintings-with-x-ray-and-a-scalpel.md]] Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel `pillar:capabilities` `score:0.205`
 - [[mathematicians-build-long-awaited-graph-sandwich.md]] Mathematicians Build Long-Awaited Graph Sandwich `pillar:capabilities` `score:0.205`
 - [[maxwell-a-new-kind-of-model-that-sits-between-code-and-hardware.md]] Maxwell: A new kind of model that sits between code and hardware `pillar:capabilities` `score:0.255`
 - [[measuring-model-capabilities-for-pacing-the-frontier.md]] Measuring model capabilities for pacing the frontier `pillar:capabilities` `score:0.355`
@@ -1769,6 +1776,7 @@
 - [[mistrals-new-1t-model-aims-to-leapfrog-closed-and-open-rivals.md]] Mistral’s new 1T model aims to leapfrog closed and open rivals `pillar:capabilities` `score:0.305`
 - [[mistrals-robostral-navigate-a-state-of-the-art-robotics-navigation-model.md]] Mistral's Robostral Navigate: a state of the art robotics navigation model `pillar:capabilities` `score:0.515`
 - [[mit-cryptography-workshop-had-a-panel-on-understanding-the-anthropic-results.md]] MIT cryptography workshop had a panel on "Understanding the Anthropic results" `pillar:capabilities` `score:0.425`
+- [[mit-no-claude-license-mitnc-10.md]] MIT + NO CLAUDE License (MITNC-1.0) `pillar:capabilities` `score:0.505`
 - [[mits-ad-hoc-committee-on-ai-use-in-teaching-learning-and-research-training.md]] MIT's Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training `pillar:capabilities` `score:0.305`
 - [[mlc-aiweb-llm.md]] mlc-ai/web-llm `pillar:capabilities` `score:0.615`
 - [[mleveryday100-days-of-ml-code.md]] MLEveryday/100-Days-Of-ML-Code `pillar:capabilities` `score:0.405`
@@ -2540,6 +2548,7 @@
 - [[show-hn-mini-agi-dynamic-continual-learning-model-trained-on-8gb-vram.md]] Show HN: Mini-AGI – Dynamic continual learning model trained on 8GB VRAM `pillar:capabilities` `score:0.305`
 - [[show-hn-minimal-llm-post-training-experiments-on-an-8gb-gpu-sft-dpo-grpo.md]] Show HN: Minimal LLM Post-Training Experiments on an 8GB GPU (SFT, DPO, GRPO) `pillar:capabilities` `score:0.26`
 - [[show-hn-mira-open-source-and-self-hosted-ai-code-reviewer.md]] Show HN: Mira – Open-source and self-hosted AI code reviewer `pillar:capabilities` `score:0.33`
+- [[show-hn-ml-news-hacker-news-for-machine-learning-related-content.md]] Show HN: ML News – Hacker News for machine learning related content `pillar:capabilities` `score:0.155`
 - [[show-hn-modeloop-from-visual-algorithms-to-microcontroller-c-code.md]] Show HN: Modeloop – From visual algorithms to microcontroller C code `pillar:capabilities` `score:0.38`
 - [[show-hn-multimatte-a-promptable-image-background-removal-model.md]] Show HN: MultiMatte, a Promptable Image Background Removal Model `pillar:capabilities` `score:0.155`
 - [[show-hn-my-claude-quota-ran-out-in-10-minutes-so-i-made-a-tool-to-find-out-why.md]] Show HN: My Claude quota ran out in 10 minutes, so I made a tool to find out why `pillar:capabilities` `score:0.255`
@@ -2660,6 +2669,7 @@
 - [[show-hn-wordit-change-one-letter-keep-the-chain-going.md]] Show HN: Wordit – Change One Letter, Keep the Chain Going `pillar:capabilities` `score:0.225`
 - [[show-hn-z-jail-a-130-kb-linux-sandbox-c99-with-7-defense-layers-and-zero-deps.md]] Show HN: Z-Jail – A 130 KB Linux sandbox-C99 with 7 defense layers and zero deps `pillar:capabilities` `score:0.225`
 - [[show-hngvx-unprivileged-linux-containers-via-gvisor-macos-windows-android.md]] Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android) `pillar:capabilities` `score:0.155`
+- [[signal-desktop-retains-contact-info-after-you-delete-a-chat.md]] Signal Desktop Retains Contact Info After You Delete a Chat `pillar:capabilities` `score:0.255`
 - [[signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-sur.md]] Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI s `pillar:capabilities` `score:0.305`
 - [[silent-speech-with-ultrasound.md]] Silent speech with ultrasound `pillar:capabilities` `score:0.38`
 - [[silently-degrading-the-models-capabilities-is-sabotage.md]] Silently degrading the model's capabilities is sabotage `pillar:capabilities` `score:0.505`
@@ -3232,6 +3242,7 @@
 - [[with-most-information-hidden-the-game-stratego-had-stumped-ai-until-now.md]] With most information hidden, the game Stratego had stumped AI until now `pillar:capabilities` `score:0.355`
 - [[with-tabby-a-former-accountant-is-using-ai-to-make-accountants-obsolete.md]] With Tabby, a former accountant is using AI to make accountants obsolete `pillar:capabilities` `score:0.305`
 - [[without-the-hot-air.md]] Without the Hot Air `pillar:capabilities` `score:0.355`
+- [[wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership.md]] Wix refunded my com domain transfer, locked my account, and now claims ownership `pillar:capabilities` `score:0.505`
 - [[wizs-cto-on-php2shell-and-the-coming-8216vulnpocalypse8217.md]] Wiz’s CTO on PHP2Shell and the coming &#8216;vulnpocalypse&#8217; `pillar:capabilities` `score:0.305`
 - [[wkentarolabelme.md]] wkentaro/labelme `pillar:capabilities` `score:0.58`
 - [[woman-stranded-in-spain-after-uks-evisa-system-mistakes-her-for-twin-sister.md]] Woman stranded in Spain after UK's eVisa system mistakes her for twin sister `pillar:capabilities` `score:0.255`
@@ -4866,6 +4877,7 @@
 - [[claude-duet-app-is-anthropic8217s-bet-on-agents.md]] Claude Duet app is Anthropic&#8217;s bet on agents `pillar:patterns` `score:0.305`
 - [[claude-duet-is-the-first-personal-assistant-type-harness-that-feels-useful.md]] Claude Duet is the first personal-assistant-type harness that feels useful `pillar:patterns` `score:0.305`
 - [[claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice.md]] Claude will now let you trigger tasks and write emails by voice `pillar:patterns` `score:0.305`
+- [[claudnt-a-chatbot-that-refuses-every-request.md]] Claudnt: A chatbot that refuses every request `pillar:patterns` `score:0.405`
 - [[clawdos-an-ai-coding-agent-for-dos.md]] ClawDOS – An AI coding agent for DOS `pillar:patterns` `score:0.205`
 - [[cleaning-up-after-ai-rockstar-developers.md]] Cleaning up after AI rockstar developers `pillar:patterns` `score:0.6`
 - [[cloud-agents-are-inevitable-ai-prisons.md]] Cloud Agents Are Inevitable AI Prisons `pillar:patterns` `score:0.325`
@@ -5334,6 +5346,7 @@
 - [[show-hn-a-decent-text-to-image-model-trained-for-20k-apache-20-weights.md]] Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights) `pillar:patterns` `score:0.255`
 - [[show-hn-a-gui-for-polishing-the-text-your-coding-agent-writes.md]] Show HN: A GUI for polishing the text your coding agent writes `pillar:patterns` `score:0.355`
 - [[show-hn-a-lightweight-stateless-database-for-agent-memory.md]] Show HN: A lightweight, stateless database for agent memory `pillar:patterns` `score:0.155`
+- [[show-hn-a-live-map-of-what-your-agents-are-doing.md]] Show HN: A live map of what your agents are doing `pillar:patterns` `score:0.155`
 - [[show-hn-a-local-merge-queue-for-parallel-claude-code-agents.md]] Show HN: A local merge queue for parallel Claude Code agents `pillar:patterns` `score:0.33`
 - [[show-hn-a-simple-to-do-app-for-iphone-mac-and-your-agent.md]] Show HN: A simple to-do app for iPhone, Mac, and your agent `pillar:patterns` `score:0.155`
 - [[show-hn-abralo-free-easy-way-to-run-several-claude-code-agents-in-one-window.md]] Show HN: Abralo – Free, easy way to run several Claude Code agents in one window `pillar:patterns` `score:0.365`
@@ -5565,6 +5578,7 @@
 - [[spotify8217s-ai-dj-gets-new-voices-personalities-and-an-option-for-less-chatter.md]] Spotify&#8217;s AI DJ gets new voices, personalities, and an option for less cha `pillar:patterns` `score:0.305`
 - [[spotify8217s-current-ai-bet-is-about-being-the-music-service-that-agents-choose.md]] Spotify&#8217;s current AI bet is about being the music service that agents choo `pillar:patterns` `score:0.305`
 - [[sqlite-is-a-library-of-congress-recommended-storag.md]] SQLite Is a Library of Congress Recommended Storage Format `pillar:patterns` `score:0.4`
+- [[sshush-a-policy-aware-ssh-agent.md]] SSHush – a policy-aware SSH agent `pillar:patterns` `score:0.205`
 - [[stefan-jansenmachine-learning-for-trading.md]] stefan-jansen/machine-learning-for-trading `pillar:patterns` `score:0.51`
 - [[stop-telling-me-to-ask-an-llm.md]] Stop Telling Me to Ask an LLM `pillar:patterns` `score:0.6`
 - [[sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place.md]] Sunflower’s AI email app is designed to make your inbox a calmer place `pillar:patterns` `score:0.305`
@@ -5995,6 +6009,7 @@
 - [[dmlcxgboost.md]] dmlc/xgboost `pillar:ecosystem` `score:0.615`
 - [[doj-claims-xais-unpermitted-gas-turbines-are-a-matter-of-national-economic-and-e.md]] DOJ claims xAI’s unpermitted gas turbines are a matter of ‘national, economic, a `pillar:ecosystem` `score:0.445`
 - [[dolly-partons-imagination-library.md]] Dolly Parton's Imagination Library `pillar:ecosystem` `score:0.455`
+- [[dont-pay-claude-api-rates.md]] Don't pay Claude API rates `pillar:ecosystem` `score:0.505`
 - [[ebony-vinyldsh-our-free-model.md]] Ebony-Vinyl/dsh-our-free-model `pillar:ecosystem` `score:0.505`
 - [[elorians-first-ai-model-wants-to-reason-with-images-not-just-about-them.md]] Elorian’s first AI model wants to reason with images, not just about them `pillar:ecosystem` `score:0.305`
 - [[enigma-raises-70m-to-make-controlling-a-robot-as-easy-as-adjusting-the-volume.md]] Enigma raises $70M to make controlling a robot as easy as adjusting the volume `pillar:ecosystem` `score:0.305`
@@ -6005,6 +6020,7 @@
 - [[europe-is-pushing-back-on-washington8217s-chip-war.md]] Europe is pushing back on Washington&#8217;s chip war `pillar:ecosystem` `score:0.41`
 - [[eve-onlines-carbon-engine-is-now-open-source-fenris-creations-explains-why.md]] EVE Online's Carbon engine is now open source: Fenris Creations explains why `pillar:ecosystem` `score:0.51`
 - [[everyone-is-navigating-ai-security-in-real-time-8212-even-google.md]] Everyone is navigating AI security in real time &#8212; even Google `pillar:ecosystem` `score:0.515`
+- [[faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an.md]] FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a `pillar:ecosystem` `score:0.305`
 - [[fastaifastai.md]] fastai/fastai `pillar:ecosystem` `score:0.58`
 - [[fda-clears-blood-test-to-aid-evaluation-for-alzheimers-disease.md]] FDA clears blood test to aid evaluation for Alzheimer's disease `pillar:ecosystem` `score:0.255`
 - [[figma-co-founder-dylan-field-thinks-mcp-is-not-a-perfect-protocol.md]] Figma co-founder Dylan Field thinks MCP is not a perfect protocol `pillar:ecosystem` `score:0.305`

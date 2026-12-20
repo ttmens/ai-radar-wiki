@@ -7513,3 +7513,17 @@
 - create: anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration.md
 
 ## [2026-12-19 18:01] sync v3 | 0 new | pillars: {}
+
+## [2026-12-20 16:03] sync v3 | 14 new | pillars: {'ecosystem': 2, 'capabilities': 9, 'patterns': 3}
+- create: dont-pay-claude-api-rates.md
+- create: city-wikis-could-make-the-internet-kinda-fun-again.md
+- create: claudnt-a-chatbot-that-refuses-every-request.md
+- create: mateo-flórez-90-year-old-inventor-creating-paintings-with-x-ray-and-a-scalpel.md
+- create: mit-no-claude-license-mitnc-10.md
+- create: signal-desktop-retains-contact-info-after-you-delete-a-chat.md
+- create: sshush-a-policy-aware-ssh-agent.md
+- create: manifold-open-sources-chicane-to-help-defend-against-ai-powered-attacks.md
+- create: linux-in-the-land-of-llms-video.md
+- create: faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an.md
+- create: is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors.md
+- create: show-hn-a-live-map-of-what-your-agents-are-doing.md

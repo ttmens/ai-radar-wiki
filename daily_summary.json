@@ -1,99 +1,126 @@
 {
   "daily_summary": {
-    "date": "2026-12-19",
-    "headline": "今日 AI 情报 · 2026-12-19",
-    "overview": "AI商业动态：资本与市场持续升温",
+    "date": "2026-12-20",
+    "headline": "今日 AI 情报 · 2026-12-20",
+    "overview": "今日共采集 16 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：安全/漏洞, 融资/投资。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "gemini-helium",
-            "title": "Gemini Helium",
+            "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
+            "title": "Wix refunded my com domain transfer, locked my account, and now claims",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50953587",
+            "url": "https://news.ycombinator.com/item?id=50962809",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "claudnt-a-chatbot-that-refuses-every-request",
+            "title": "Claudnt: A chatbot that refuses every request",
+            "score": 0.41,
+            "url": "https://news.ycombinator.com/item?id=50972693",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "dont-pay-claude-api-rates",
+            "title": "Don't pay Claude API rates",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50971112",
             "reason": "高价值信号"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [
-      {
-        "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日1条情报涉及AI商业动态。包括：a16z star Martin Casado on why we should。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
-        "type": "validation",
-        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
-      }
-    ],
-    "stats": "🤖 技术能力: 15",
-    "total_items": 15,
-    "high_value_count": 13,
+    "narratives": [],
+    "stats": "🔧 工具生态: 2 | 🤖 技术能力: 11 | 📱 产品模式: 3",
+    "total_items": 16,
+    "high_value_count": 9,
     "all_today_ids": [
       {
-        "id": "gemini-helium",
-        "label": "Gemini Helium"
+        "id": "dont-pay-claude-api-rates",
+        "label": "Don't pay Claude API rates"
       },
       {
-        "id": "anthropics-rattle-language",
-        "label": "Anthropic's Rattle Language"
+        "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
+        "label": "Wix refunded my com domain transfer, locked my account, and now claims ownership"
       },
       {
-        "id": "expanding-our-safeguards-on-ai-research",
-        "label": "Expanding our safeguards on AI research"
+        "id": "mit-no-claude-license-mitnc-10",
+        "label": "MIT + NO CLAUDE License (MITNC-1.0)"
       },
       {
-        "id": "lies-damned-lies-and-ai-benchmarks",
-        "label": "Lies, Damned Lies, and AI Benchmarks"
+        "id": "city-wikis-could-make-the-internet-kinda-fun-again",
+        "label": "City Wikis could make the internet kinda fun again"
       },
       {
-        "id": "gptlive12-with-full-duplex-video",
-        "label": "GPT‑Live‑1.2 with full-duplex video"
+        "id": "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific-freedom",
+        "label": "Anthropic is becoming one of the greatest threats to scientific freedom"
       },
       {
-        "id": "three-bugs-in-anthropics-verified-rattle-parser",
-        "label": "Three bugs in Anthropic's verified Rattle parser"
+        "id": "claudnt-a-chatbot-that-refuses-every-request",
+        "label": "Claudnt: A chatbot that refuses every request"
       },
       {
-        "id": "ask-hn-what-is-the-point-of-licence-in-the-ai-age",
-        "label": "Ask HN: What is the point of LICENCE in the AI age?"
+        "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
+        "label": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a"
       },
       {
-        "id": "show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-nano-95b",
-        "label": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)"
+        "id": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+        "label": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitor"
       },
       {
-        "id": "ask-hn-how-can-one-help-improve-open-models",
-        "label": "Ask HN: How can one help improve open models?"
+        "id": "former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+        "label": "Former employees say OpenAI and Anthropic prioritized winning over safety"
       },
       {
-        "id": "anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-        "label": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+        "id": "signal-desktop-retains-contact-info-after-you-delete-a-chat",
+        "label": "Signal Desktop Retains Contact Info After You Delete a Chat"
       },
       {
-        "id": "a16z-star-martin-casado-on-why-we-shouldn8217t-fear-an-ai-security-apocalypse",
-        "label": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse"
+        "id": "linux-in-the-land-of-llms-video",
+        "label": "Linux in the Land of LLMs [video]"
       },
       {
-        "id": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removin",
-        "label": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removi"
+        "id": "manifold-open-sources-chicane-to-help-defend-against-ai-powered-attacks",
+        "label": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
       },
       {
-        "id": "openai-adds-live-video-chat-to-chatgpt",
-        "label": "OpenAI adds live video chat to ChatGPT"
+        "id": "sshush-a-policy-aware-ssh-agent",
+        "label": "SSHush – a policy-aware SSH agent"
       },
       {
-        "id": "using-apples-foundation-models-in-wolfram-language-sessions",
-        "label": "Using Apple's foundation models in Wolfram Language sessions"
+        "id": "mateo-flórez-90-year-old-inventor-creating-paintings-with-x-ray-and-a-scalpel",
+        "label": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel"
       },
       {
-        "id": "dawg-generating-transformer-layers-from-scratch-interactive-paper",
-        "label": "DAWG – Generating transformer layers from scratch (interactive paper)"
+        "id": "show-hn-ml-news-hacker-news-for-machine-learning-related-content",
+        "label": "Show HN: ML News – Hacker News for machine learning related content"
+      },
+      {
+        "id": "show-hn-a-live-map-of-what-your-agents-are-doing",
+        "label": "Show HN: A live map of what your agents are doing"
       }
     ],
-    "date_bj": "2026-12-19 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-19 18:00:39"
+    "date_bj": "2026-12-20 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-20 16:03:04"
   }
 }

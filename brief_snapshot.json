@@ -1,154 +1,110 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T18:01:14.452446+08:00",
-  "item_count": 13,
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T16:03:39.272017+08:00",
+  "item_count": 9,
   "items": [
     {
-      "id": "gemini-helium",
-      "label": "Gemini Helium",
+      "id": "dont-pay-claude-api-rates",
+      "label": "Don't pay Claude API rates",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "ecosystem",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50971112",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
+      "label": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50953587",
-      "date": "2026-12-19"
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "date": "2026-12-20"
     },
     {
-      "id": "anthropics-rattle-language",
-      "label": "Anthropic's Rattle Language",
+      "id": "mit-no-claude-license-mitnc-10",
+      "label": "MIT + NO CLAUDE License (MITNC-1.0)",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50953345",
-      "date": "2026-12-19"
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "date": "2026-12-20"
     },
     {
-      "id": "expanding-our-safeguards-on-ai-research",
-      "label": "Expanding our safeguards on AI research",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.455,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50960304",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "lies-damned-lies-and-ai-benchmarks",
-      "label": "Lies, Damned Lies, and AI Benchmarks",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.425,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "gptlive12-with-full-duplex-video",
-      "label": "GPT‑Live‑1.2 with full-duplex video",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.425,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50953208",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "three-bugs-in-anthropics-verified-rattle-parser",
-      "label": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.425,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50958822",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "ask-hn-what-is-the-point-of-licence-in-the-ai-age",
-      "label": "Ask HN: What is the point of LICENCE in the AI age?",
+      "id": "city-wikis-could-make-the-internet-kinda-fun-again",
+      "label": "City Wikis could make the internet kinda fun again",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "date": "2026-12-19"
+      "url": "https://news.ycombinator.com/item?id=50955613",
+      "date": "2026-12-20"
     },
     {
-      "id": "show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-nano-95b",
-      "label": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "id": "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific-freedom",
+      "label": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50956530",
-      "date": "2026-12-19"
+      "url": "https://news.ycombinator.com/item?id=50965083",
+      "date": "2026-12-20"
     },
     {
-      "id": "ask-hn-how-can-one-help-improve-open-models",
-      "label": "Ask HN: How can one help improve open models?",
+      "id": "claudnt-a-chatbot-that-refuses-every-request",
+      "label": "Claudnt: A chatbot that refuses every request",
       "summary": "暂无中文摘要",
-      "pm_score": 0.355,
+      "pm_score": 0.405,
+      "pillar": "patterns",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50972693",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
+      "label": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "label": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitor",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
+      "label": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-      "label": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "a16z-star-martin-casado-on-why-we-shouldn8217t-fear-an-ai-security-apocalypse",
-      "label": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removin",
-      "label": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removi",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "openai-adds-live-video-chat-to-chatgpt",
-      "label": "OpenAI adds live video chat to ChatGPT",
-      "summary": "The feature is powered by a new model called GPT-Live-1.2",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "date": "2026-12-19"
+      "url": "https://news.ycombinator.com/item?id=50964854",
+      "date": "2026-12-20"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11641,
-    "edges": 13111
+    "real_nodes": 11657,
+    "edges": 13127
   }
 }
