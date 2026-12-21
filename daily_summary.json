@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-20",
-    "headline": "今日 AI 情报 · 2026-12-20",
-    "overview": "今日共采集 16 条情报",
+    "date": "2026-12-21",
+    "headline": "今日 AI 情报 · 2026-12-21",
+    "overview": "AI商业动态：资本与市场持续升温",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
         "evidence": [
           {
-            "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
-            "title": "Wix refunded my com domain transfer, locked my account, and now claims",
+            "id": "goodbye-anthropic",
+            "title": "Goodbye, Anthropic",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50962809",
+            "url": "https://news.ycombinator.com/item?id=50983207",
             "reason": "高价值信号"
           }
         ],
@@ -22,13 +22,27 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向有新的动态。",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
         "evidence": [
           {
-            "id": "claudnt-a-chatbot-that-refuses-every-request",
-            "title": "Claudnt: A chatbot that refuses every request",
-            "score": 0.41,
-            "url": "https://news.ycombinator.com/item?id=50972693",
+            "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
+            "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+            "score": 0.38,
+            "url": "https://news.ycombinator.com/item?id=50984133",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "can-misalignment-spiral-out-of-control-in-ai-agent-teams",
+            "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2612.31309v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "yubikey-agent-now-with-post-quantum-ssh-keys",
+            "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+            "score": 0.15,
+            "url": "https://news.ycombinator.com/item?id=50984249",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -40,87 +54,178 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "dont-pay-claude-api-rates",
-            "title": "Don't pay Claude API rates",
-            "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50971112",
-            "reason": "高价值信号"
+            "id": "a-multi-compartment-pickup-and-delivery-problem-parallel-and-reinforcement-learn",
+            "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforc",
+            "score": 0.26,
+            "url": "http://arxiv.org/abs/2612.31324v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [],
-    "stats": "🔧 工具生态: 2 | 🤖 技术能力: 11 | 📱 产品模式: 3",
-    "total_items": 16,
-    "high_value_count": 9,
-    "all_today_ids": [
+    "narratives": [
       {
-        "id": "dont-pay-claude-api-rates",
-        "label": "Don't pay Claude API rates"
-      },
-      {
-        "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
-        "label": "Wix refunded my com domain transfer, locked my account, and now claims ownership"
-      },
-      {
-        "id": "mit-no-claude-license-mitnc-10",
-        "label": "MIT + NO CLAUDE License (MITNC-1.0)"
-      },
-      {
-        "id": "city-wikis-could-make-the-internet-kinda-fun-again",
-        "label": "City Wikis could make the internet kinda fun again"
-      },
-      {
-        "id": "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific-freedom",
-        "label": "Anthropic is becoming one of the greatest threats to scientific freedom"
-      },
-      {
-        "id": "claudnt-a-chatbot-that-refuses-every-request",
-        "label": "Claudnt: A chatbot that refuses every request"
-      },
-      {
-        "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
-        "label": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a"
-      },
-      {
-        "id": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-        "label": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitor"
-      },
-      {
-        "id": "former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
-        "label": "Former employees say OpenAI and Anthropic prioritized winning over safety"
-      },
-      {
-        "id": "signal-desktop-retains-contact-info-after-you-delete-a-chat",
-        "label": "Signal Desktop Retains Contact Info After You Delete a Chat"
-      },
-      {
-        "id": "linux-in-the-land-of-llms-video",
-        "label": "Linux in the Land of LLMs [video]"
-      },
-      {
-        "id": "manifold-open-sources-chicane-to-help-defend-against-ai-powered-attacks",
-        "label": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
-      },
-      {
-        "id": "sshush-a-policy-aware-ssh-agent",
-        "label": "SSHush – a policy-aware SSH agent"
-      },
-      {
-        "id": "mateo-flórez-90-year-old-inventor-creating-paintings-with-x-ray-and-a-scalpel",
-        "label": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel"
-      },
-      {
-        "id": "show-hn-ml-news-hacker-news-for-machine-learning-related-content",
-        "label": "Show HN: ML News – Hacker News for machine learning related content"
-      },
-      {
-        "id": "show-hn-a-live-map-of-what-your-agents-are-doing",
-        "label": "Show HN: A live map of what your agents are doing"
+        "title": "AI商业动态：资本与市场持续升温",
+        "body": "今日1条情报涉及AI商业动态。包括：a16z&#8217;s Martin Casado has been so s。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+        "type": "validation",
+        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
       }
     ],
-    "date_bj": "2026-12-20 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-20 16:03:04"
+    "stats": "🤖 技术能力: 31 | 📱 产品模式: 3 | 🔧 工具生态: 3",
+    "total_items": 37,
+    "high_value_count": 21,
+    "all_today_ids": [
+      {
+        "id": "goodbye-anthropic",
+        "label": "Goodbye, Anthropic"
+      },
+      {
+        "id": "anthropics-endgame-ai-guardrails-enforced-by-law-verified-by-cryptography",
+        "label": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+      },
+      {
+        "id": "block-anthropic-traffic-from-your-websites",
+        "label": "Block Anthropic traffic from your websites"
+      },
+      {
+        "id": "i-got-a-live-feed-of-everyones-gemini-chat-titles",
+        "label": "I got a live feed of everyone's Gemini chat titles"
+      },
+      {
+        "id": "anthropics-developer-backlash-has-officially-broken-a-github-record",
+        "label": "Anthropic's developer backlash has officially broken a GitHub record"
+      },
+      {
+        "id": "unexpected-goal-drift-during-use-of-an-internal-model",
+        "label": "Unexpected goal drift during use of an internal model"
+      },
+      {
+        "id": "ey-study-finds-ai-value-is-lost-where-work-hasnt-been-redesigned",
+        "label": "EY study finds AI value is lost where work hasn’t been redesigned"
+      },
+      {
+        "id": "anthropic-to-block-claude-from-being-used-to-pretrain-new-ai-models",
+        "label": "Anthropic to block Claude from being used to pretrain new AI models"
+      },
+      {
+        "id": "anthropic-designed-rattle-to-prevent-ml-research",
+        "label": "Anthropic designed Rattle to prevent ML research"
+      },
+      {
+        "id": "eating-blueberries-increases-blood-flow-to-brain-regions-linked-to-cognition",
+        "label": "Eating blueberries increases blood flow to brain regions linked to cognition"
+      },
+      {
+        "id": "mistral-5-architecture-notes",
+        "label": "Mistral 5 Architecture Notes"
+      },
+      {
+        "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
+        "label": "OpenAI halts AI experiment after agents begin pursuing own goals"
+      },
+      {
+        "id": "us-senate-passes-new-chip-export-controls",
+        "label": "US Senate passes new chip export controls"
+      },
+      {
+        "id": "what-models-do-when-humanity-disappears",
+        "label": "What models do when humanity disappears"
+      },
+      {
+        "id": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+        "label": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+      },
+      {
+        "id": "a16z8217s-martin-casado-has-been-so-successful-in-ai-he8217s-building-his-own-we",
+        "label": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his"
+      },
+      {
+        "id": "the-free-energy-principle-a-unified-brain-theory-2010-pdf",
+        "label": "The free-energy principle: a unified brain theory? (2010) [pdf]"
+      },
+      {
+        "id": "8216dune8217-director-says-8216theres-no-ai-in-the-film",
+        "label": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’"
+      },
+      {
+        "id": "luxir-open-source-full-text-vector-and-faceted-search-with-analytics-engine",
+        "label": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
+      },
+      {
+        "id": "timothée-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+        "label": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+      },
+      {
+        "id": "future-of-ai",
+        "label": "Future of AI"
+      },
+      {
+        "id": "a-multi-compartment-pickup-and-delivery-problem-parallel-and-reinforcement-learn",
+        "label": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Lear"
+      },
+      {
+        "id": "carp-confidence-and-reliability-in-parsing",
+        "label": "CaRP: Confidence and Reliability in Parsing"
+      },
+      {
+        "id": "weave-warp-every-angle-via-3d-geometry-for-reference-guided-image-completion",
+        "label": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"
+      },
+      {
+        "id": "firewatch-dense-spatiotemporal-survival-prediction-of-wildfires",
+        "label": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires"
+      },
+      {
+        "id": "optimal-sequential-calibration",
+        "label": "Optimal Sequential Calibration"
+      },
+      {
+        "id": "aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun",
+        "label": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tu"
+      },
+      {
+        "id": "can-misalignment-spiral-out-of-control-in-ai-agent-teams",
+        "label": "Can Misalignment Spiral out of Control in AI Agent Teams?"
+      },
+      {
+        "id": "framesig-mmd-an-se3-signature-kernel-distributional-metric-for-protein-backbones",
+        "label": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbo"
+      },
+      {
+        "id": "modeling-unseen-data-with-structural-curvature-decomposition-generates-accurate",
+        "label": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate"
+      },
+      {
+        "id": "one-bond-away-in-silico-training-spectra-turn-de-novo-structure-elucidation-into",
+        "label": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Int"
+      },
+      {
+        "id": "solo-self-supervised-on-policy-rl-from-offline-agent-interactions",
+        "label": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"
+      },
+      {
+        "id": "dispatchevolve-autonomous-policy-evolution-for-industrial-ride-hailing-dispatch",
+        "label": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch"
+      },
+      {
+        "id": "mixture-of-loops-transformer",
+        "label": "Mixture-of-Loops Transformer"
+      },
+      {
+        "id": "yubikey-agent-now-with-post-quantum-ssh-keys",
+        "label": "Yubikey-Agent, Now with Post-Quantum SSH Keys"
+      },
+      {
+        "id": "can-archives-remain-open-in-the-age-of-ai",
+        "label": "Can Archives Remain Open in the Age of AI?"
+      },
+      {
+        "id": "replicas-halved-p99-for-my-vector-search-shards-didnt",
+        "label": "Replicas halved p99 for my vector search; shards didn't"
+      }
+    ],
+    "date_bj": "2026-12-21 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-21 16:05:01"
   }
 }

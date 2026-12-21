@@ -1,0 +1,28 @@
+{
+  "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+  "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival loss trained on Earth observation data. This lets us predict the probability of first active-fire detection for each pixel and image patch on each forecast day. The daily hazard value combines local ignition risk with contributions from burning neighbors through a wind-oriented kernel that follows a weather forecast of the coming days. On held-out years of the Canadian FireMPC benchmark, our architecture achieves patch-level precision-recall AUCs of 0.659 for different future time steps, which outperform the baseline (0.575). Additionally, we expand the original benchmark dataset with observations from Europe and also show that our model achieves higher accuracy when adding GEFSv12 weather forecast data. FireWatch, as a single model, can provide cumulative fire-risk maps across varying forecast horizons while outperforming all FireMPC metrics. Code and data will be released.",
+  "url": "http://arxiv.org/abs/2612.31316v1",
+  "authors": [
+    "Niklas Christoph Koser",
+    "Patryk Bartkowiak",
+    "Helge Wrede",
+    "Enrico Ronchi",
+    "Wojtek Pałubicki"
+  ],
+  "published": "2026-12-18T18:42:09Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "benchmark",
+    "transformer",
+    "accuracy",
+    "precision",
+    "recall",
+    "dataset"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

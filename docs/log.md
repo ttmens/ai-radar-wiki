@@ -7527,3 +7527,42 @@
 - create: faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an.md
 - create: is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors.md
 - create: show-hn-a-live-map-of-what-your-agents-are-doing.md
+
+## [2026-12-20 18:02] sync v3 | 2 new | pillars: {'capabilities': 1, 'patterns': 1}
+- create: the-reconstructed-simula-1986-standard-is-now-available.md
+- create: evan-czaplicki-dragging-sql-into-the-90s-video.md
+
+## [2026-12-21 16:05] sync v3 | 34 new | pillars: {'capabilities': 28, 'ecosystem': 3, 'patterns': 3}
+- create: carp-confidence-and-reliability-in-parsing.md
+- create: weave-warp-every-angle-via-3d-geometry-for-reference-guided-image-completion.md
+- create: optimal-sequential-calibration.md
+- create: modeling-unseen-data-with-structural-curvature-decomposition-generates-accurate.md
+- create: aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun.md
+- create: one-bond-away-in-silico-training-spectra-turn-de-novo-structure-elucidation-into.md
+- create: framesig-mmd-an-se3-signature-kernel-distributional-metric-for-protein-backbones.md
+- create: solo-self-supervised-on-policy-rl-from-offline-agent-interactions.md
+- create: a-multi-compartment-pickup-and-delivery-problem-parallel-and-reinforcement-learn.md
+- create: firewatch-dense-spatiotemporal-survival-prediction-of-wildfires.md
+- create: dispatchevolve-autonomous-policy-evolution-for-industrial-ride-hailing-dispatch.md
+- create: can-misalignment-spiral-out-of-control-in-ai-agent-teams.md
+- create: i-got-a-live-feed-of-everyones-gemini-chat-titles.md
+- create: anthropic-to-block-claude-from-being-used-to-pretrain-new-ai-models.md
+- create: mistral-5-architecture-notes.md
+- create: unexpected-goal-drift-during-use-of-an-internal-model.md
+- create: mixture-of-loops-transformer.md
+- create: yubikey-agent-now-with-post-quantum-ssh-keys.md
+- create: anthropic-designed-rattle-to-prevent-ml-research.md
+- create: goodbye-anthropic.md
+- create: ey-study-finds-ai-value-is-lost-where-work-hasnt-been-redesigned.md
+- create: openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals.md
+- create: anthropics-developer-backlash-has-officially-broken-a-github-record.md
+- create: luxir-open-source-full-text-vector-and-faceted-search-with-analytics-engine.md
+- create: what-models-do-when-humanity-disappears.md
+- create: anthropics-endgame-ai-guardrails-enforced-by-law-verified-by-cryptography.md
+- create: eating-blueberries-increases-blood-flow-to-brain-regions-linked-to-cognition.md
+- create: the-free-energy-principle-a-unified-brain-theory-2010-pdf.md
+- create: in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai.md
+- create: 8216dune8217-director-says-8216theres-no-ai-in-the-film.md
+- create: us-senate-passes-new-chip-export-controls.md
+- create: timothée-chalamet-closes-snl-with-a-plea-for-ai-guardrails.md
+- create: a16z8217s-martin-casado-has-been-so-successful-in-ai-he8217s-building-his-own-we.md

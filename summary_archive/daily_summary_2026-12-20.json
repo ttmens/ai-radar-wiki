@@ -2,7 +2,7 @@
   "daily_summary": {
     "date": "2026-12-20",
     "headline": "今日 AI 情报 · 2026-12-20",
-    "overview": "今日共采集 16 条情报",
+    "overview": "今日共采集 18 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -51,8 +51,8 @@
       }
     ],
     "narratives": [],
-    "stats": "🔧 工具生态: 2 | 🤖 技术能力: 11 | 📱 产品模式: 3",
-    "total_items": 16,
+    "stats": "🔧 工具生态: 2 | 🤖 技术能力: 12 | 📱 产品模式: 4",
+    "total_items": 18,
     "high_value_count": 9,
     "all_today_ids": [
       {
@@ -100,6 +100,10 @@
         "label": "Linux in the Land of LLMs [video]"
       },
       {
+        "id": "the-reconstructed-simula-1986-standard-is-now-available",
+        "label": "The reconstructed Simula 1986 standard is now available"
+      },
+      {
         "id": "manifold-open-sources-chicane-to-help-defend-against-ai-powered-attacks",
         "label": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
       },
@@ -118,9 +122,13 @@
       {
         "id": "show-hn-a-live-map-of-what-your-agents-are-doing",
         "label": "Show HN: A live map of what your agents are doing"
+      },
+      {
+        "id": "evan-czaplicki-dragging-sql-into-the-90s-video",
+        "label": "Evan Czaplicki: Dragging SQL into the '90s [video]"
       }
     ],
     "date_bj": "2026-12-20 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-20 16:03:04"
+    "generated_at_bj": "2026-12-20 18:01:48"
   }
 }

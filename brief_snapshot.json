@@ -1,110 +1,242 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T16:03:39.272017+08:00",
-  "item_count": 9,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T16:05:34.655942+08:00",
+  "item_count": 21,
   "items": [
     {
-      "id": "dont-pay-claude-api-rates",
-      "label": "Don't pay Claude API rates",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "ecosystem",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50971112",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership",
-      "label": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "id": "goodbye-anthropic",
+      "label": "Goodbye, Anthropic",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "date": "2026-12-20"
+      "url": "https://news.ycombinator.com/item?id=50983207",
+      "date": "2026-12-21"
     },
     {
-      "id": "mit-no-claude-license-mitnc-10",
-      "label": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "id": "anthropics-endgame-ai-guardrails-enforced-by-law-verified-by-cryptography",
+      "label": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50966598",
-      "date": "2026-12-20"
+      "url": "https://news.ycombinator.com/item?id=50983657",
+      "date": "2026-12-21"
     },
     {
-      "id": "city-wikis-could-make-the-internet-kinda-fun-again",
-      "label": "City Wikis could make the internet kinda fun again",
+      "id": "block-anthropic-traffic-from-your-websites",
+      "label": "Block Anthropic traffic from your websites",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50976255",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "i-got-a-live-feed-of-everyones-gemini-chat-titles",
+      "label": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.475,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50980867",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "anthropics-developer-backlash-has-officially-broken-a-github-record",
+      "label": "Anthropic's developer backlash has officially broken a GitHub record",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.455,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50983734",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "unexpected-goal-drift-during-use-of-an-internal-model",
+      "label": "Unexpected goal drift during use of an internal model",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.455,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50982847",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "ey-study-finds-ai-value-is-lost-where-work-hasnt-been-redesigned",
+      "label": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.425,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50984235",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "anthropic-to-block-claude-from-being-used-to-pretrain-new-ai-models",
+      "label": "Anthropic to block Claude from being used to pretrain new AI models",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50955613",
-      "date": "2026-12-20"
+      "url": "https://news.ycombinator.com/item?id=50984048",
+      "date": "2026-12-21"
     },
     {
-      "id": "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific-freedom",
-      "label": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "id": "anthropic-designed-rattle-to-prevent-ml-research",
+      "label": "Anthropic designed Rattle to prevent ML research",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50965083",
-      "date": "2026-12-20"
+      "url": "https://news.ycombinator.com/item?id=50984921",
+      "date": "2026-12-21"
     },
     {
-      "id": "claudnt-a-chatbot-that-refuses-every-request",
-      "label": "Claudnt: A chatbot that refuses every request",
+      "id": "eating-blueberries-increases-blood-flow-to-brain-regions-linked-to-cognition",
+      "label": "Eating blueberries increases blood flow to brain regions linked to cognition",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50978800",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "mistral-5-architecture-notes",
+      "label": "Mistral 5 Architecture Notes",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50952276",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
+      "label": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.375,
       "pillar": "patterns",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50972693",
-      "date": "2026-12-20"
+      "url": "https://news.ycombinator.com/item?id=50984133",
+      "date": "2026-12-21"
     },
     {
-      "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
-      "label": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "pm_score": 0.305,
-      "pillar": "ecosystem",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "label": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitor",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "id": "us-senate-passes-new-chip-export-controls",
+      "label": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "date": "2026-12-20"
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "date": "2026-12-21"
     },
     {
-      "id": "former-employees-say-openai-and-anthropic-prioritized-winning-over-safety",
-      "label": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "id": "what-models-do-when-humanity-disappears",
+      "label": "What models do when humanity disappears",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50964854",
-      "date": "2026-12-20"
+      "url": "https://news.ycombinator.com/item?id=50979732",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "label": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "a16z8217s-martin-casado-has-been-so-successful-in-ai-he8217s-building-his-own-we",
+      "label": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "the-free-energy-principle-a-unified-brain-theory-2010-pdf",
+      "label": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50977830",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "8216dune8217-director-says-8216theres-no-ai-in-the-film",
+      "label": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "luxir-open-source-full-text-vector-and-faceted-search-with-analytics-engine",
+      "label": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50979538",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "timothée-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "label": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "future-of-ai",
+      "label": "Future of AI",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "date": "2026-12-21"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11657,
-    "edges": 13127
+    "real_nodes": 11695,
+    "edges": 13172
   }
 }

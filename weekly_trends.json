@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:03:38.870237+08:00",
-  "days_analyzed": 208,
+  "generated_at": "2026-12-21T16:05:34.234213+08:00",
+  "days_analyzed": 209,
   "pillar_trends": {
     "capabilities": {
       "trend": "stable",
@@ -11,16 +11,16 @@
     },
     "patterns": {
       "trend": "up",
-      "delta": 1,
-      "current": 1,
-      "previous": 0,
+      "delta": 2,
+      "current": 3,
+      "previous": 1,
       "has_data": true
     },
     "ecosystem": {
-      "trend": "up",
-      "delta": 1,
+      "trend": "stable",
+      "delta": 0,
       "current": 1,
-      "previous": 0,
+      "previous": 1,
       "has_data": true
     },
     "business": {
@@ -3071,7 +3071,8 @@
         "2026-12-15",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-21"
       ],
       "instances": [
         {
@@ -4794,6 +4795,22 @@
               "pillar": "capabilities"
             }
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "title": "AI商业动态：资本与市场持续升温",
+          "body": "今日1条情报涉及AI商业动态。包括：a16z&#8217;s Martin Casado has been so s。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+          "type": "validation",
+          "evidence": [
+            {
+              "id": "goodbye-anthropic",
+              "title": "Goodbye, Anthropic",
+              "score": 0.51,
+              "url": "https://news.ycombinator.com/item?id=50983207",
+              "reason": "高价值信号",
+              "pillar": "capabilities"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -6115,5 +6132,5 @@
   ],
   "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-20**（208天），累计 **6066** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：📱 产品模式呈上升趋势；🔧 工具生态呈上升趋势"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-21**（209天），累计 **6105** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。 值得关注：📱 产品模式呈上升趋势"
 }
