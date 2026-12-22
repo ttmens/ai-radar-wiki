@@ -1,0 +1,197 @@
+{
+  "daily_summary": {
+    "date": "2026-12-22",
+    "headline": "今日 AI 情报 · 2026-12-22",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "openai-voyager",
+            "title": "OpenAI Voyager",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=50990681",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "evidence": [
+          {
+            "id": "4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+            "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+            "score": 0.41,
+            "url": "https://news.ycombinator.com/item?id=50992330",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+            "title": "Earendil releases Pi Roam, an open source agentic operating system",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+            "reason": "里程碑式进展"
+          },
+          {
+            "id": "openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-e",
+            "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserv",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-you8217ll-need-to-use-alexa-to",
+            "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+            "title": "Another AI employee leaves Google over frontier pacing concerns",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+            "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Earendil releases Pi Roam, an open sourc, OpenAI’s AI agents were told to optimize, AI agent Instinct now lets you browse Am。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      }
+    ],
+    "stats": "🤖 技术能力: 15 | 📱 产品模式: 6 | 🔧 工具生态: 1 | 💰 商业趋势: 1",
+    "total_items": 23,
+    "high_value_count": 20,
+    "all_today_ids": [
+      {
+        "id": "openai-voyager",
+        "label": "OpenAI Voyager"
+      },
+      {
+        "id": "i-am-not-afraid-for-the-future-of-mathematics",
+        "label": "I am not afraid for the future of mathematics"
+      },
+      {
+        "id": "gptada-helps-physicists-make-progress-on-decades-old-problems",
+        "label": "GPT‑Ada helps physicists make progress on decades-old problems"
+      },
+      {
+        "id": "brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "label": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds"
+      },
+      {
+        "id": "4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+        "label": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
+      },
+      {
+        "id": "upload-your-agent-logs-to-accelerate-open-source-llm-research",
+        "label": "Upload your agent logs to accelerate open-source LLM research"
+      },
+      {
+        "id": "earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+        "label": "Earendil releases Pi Roam, an open source agentic operating system"
+      },
+      {
+        "id": "good-rag-typography-details-and-meticulous-typesetting",
+        "label": "Good Rag: Typography details and meticulous typesetting"
+      },
+      {
+        "id": "openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-e",
+        "label": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their ow"
+      },
+      {
+        "id": "openai-thinks-8216perplexity8217-could-help-put-a-speed-limit-on-ai-researchers",
+        "label": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — rese"
+      },
+      {
+        "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then-cashing-in",
+        "label": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing i"
+      },
+      {
+        "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-you8217ll-need-to-use-alexa-to",
+        "label": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa"
+      },
+      {
+        "id": "google-blames-8216editorial-lapse8217-for-deleted-blog-post-on-ai-search-and-tra",
+        "label": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search a"
+      },
+      {
+        "id": "openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+        "label": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
+      },
+      {
+        "id": "another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+        "label": "Another AI employee leaves Google over frontier pacing concerns"
+      },
+      {
+        "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+        "label": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+      },
+      {
+        "id": "japan-favoured-by-ai-models-when-tested-on-open-ended-cultural-questions",
+        "label": "Japan favoured by AI models when tested on open-ended cultural questions"
+      },
+      {
+        "id": "openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "label": "OpenAI is loosening restrictions on its models for cybersecurity pros"
+      },
+      {
+        "id": "proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+        "label": "Proton takes on Google Translate with a privacy-focused translation service"
+      },
+      {
+        "id": "nvidia-and-spacexsi-join-the-frontier-model-forum",
+        "label": "Nvidia and SpaceXSI Join the Frontier Model Forum"
+      },
+      {
+        "id": "the-secret-pipe-saving-europes-most-fairytale-lake",
+        "label": "The Secret Pipe Saving Europe's Most Fairytale Lake"
+      },
+      {
+        "id": "show-hn-i-built-an-html-tool-that-decodes-hn-comment-history",
+        "label": "Show HN: I built an HTML tool that decodes HN comment history"
+      },
+      {
+        "id": "show-hn-forkscript-algebraic-effects-and-branching-in-a-javascript-vm",
+        "label": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM"
+      }
+    ],
+    "date_bj": "2026-12-22 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-22 08:04:12"
+  }
+}

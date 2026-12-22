@@ -7568,3 +7568,28 @@
 - create: a16z8217s-martin-casado-has-been-so-successful-in-ai-he8217s-building-his-own-we.md
 
 ## [2026-12-21 18:01] sync v3 | 0 new | pillars: {}
+
+## [2026-12-22 08:04] sync v3 | 23 new | pillars: {'capabilities': 15, 'patterns': 6, 'business': 1, 'ecosystem': 1}
+- create: upload-your-agent-logs-to-accelerate-open-source-llm-research.md
+- create: nvidia-and-spacexsi-join-the-frontier-model-forum.md
+- create: 4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer.md
+- create: openai-voyager.md
+- create: gptada-helps-physicists-make-progress-on-decades-old-problems.md
+- create: brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds.md
+- create: japan-favoured-by-ai-models-when-tested-on-open-ended-cultural-questions.md
+- create: i-am-not-afraid-for-the-future-of-mathematics.md
+- create: the-secret-pipe-saving-europes-most-fairytale-lake.md
+- create: good-rag-typography-details-and-meticulous-typesetting.md
+- create: microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then-cashing-in.md
+- create: openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros.md
+- create: google-blames-8216editorial-lapse8217-for-deleted-blog-post-on-ai-search-and-tra.md
+- create: anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills.md
+- create: another-ai-employee-leaves-google-over-frontier-pacing-concerns.md
+- create: openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model.md
+- create: proton-takes-on-google-translate-with-a-privacy-focused-translation-service.md
+- create: earendil-releases-pi-roam-an-open-source-agentic-operating-system.md
+- create: openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-e.md
+- create: ai-agent-instinct-now-lets-you-browse-amazon-but-you8217ll-need-to-use-alexa-to.md
+- create: openai-thinks-8216perplexity8217-could-help-put-a-speed-limit-on-ai-researchers.md
+- create: show-hn-i-built-an-html-tool-that-decodes-hn-comment-history.md
+- create: show-hn-forkscript-algebraic-effects-and-branching-in-a-javascript-vm.md

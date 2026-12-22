@@ -1,242 +1,231 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T18:01:26.938573+08:00",
-  "item_count": 21,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T08:04:44.689333+08:00",
+  "item_count": 20,
   "items": [
     {
-      "id": "goodbye-anthropic",
-      "label": "Goodbye, Anthropic",
+      "id": "openai-voyager",
+      "label": "OpenAI Voyager",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50983207",
-      "date": "2026-12-21"
+      "url": "https://news.ycombinator.com/item?id=50990681",
+      "date": "2026-12-22"
     },
     {
-      "id": "anthropics-endgame-ai-guardrails-enforced-by-law-verified-by-cryptography",
-      "label": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50983657",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "block-anthropic-traffic-from-your-websites",
-      "label": "Block Anthropic traffic from your websites",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50976255",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "i-got-a-live-feed-of-everyones-gemini-chat-titles",
-      "label": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.475,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50980867",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "anthropics-developer-backlash-has-officially-broken-a-github-record",
-      "label": "Anthropic's developer backlash has officially broken a GitHub record",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.455,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50983734",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "unexpected-goal-drift-during-use-of-an-internal-model",
-      "label": "Unexpected goal drift during use of an internal model",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.455,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50982847",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "ey-study-finds-ai-value-is-lost-where-work-hasnt-been-redesigned",
-      "label": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "id": "i-am-not-afraid-for-the-future-of-mathematics",
+      "label": "I am not afraid for the future of mathematics",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50984235",
-      "date": "2026-12-21"
+      "url": "https://news.ycombinator.com/item?id=50989626",
+      "date": "2026-12-22"
     },
     {
-      "id": "anthropic-to-block-claude-from-being-used-to-pretrain-new-ai-models",
-      "label": "Anthropic to block Claude from being used to pretrain new AI models",
+      "id": "gptada-helps-physicists-make-progress-on-decades-old-problems",
+      "label": "GPT‑Ada helps physicists make progress on decades-old problems",
       "summary": "暂无中文摘要",
-      "pm_score": 0.405,
+      "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50984048",
-      "date": "2026-12-21"
+      "url": "https://news.ycombinator.com/item?id=50990663",
+      "date": "2026-12-22"
     },
     {
-      "id": "anthropic-designed-rattle-to-prevent-ml-research",
-      "label": "Anthropic designed Rattle to prevent ML research",
+      "id": "brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "label": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
       "summary": "暂无中文摘要",
-      "pm_score": 0.405,
+      "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50984921",
-      "date": "2026-12-21"
+      "url": "https://news.ycombinator.com/item?id=50989948",
+      "date": "2026-12-22"
     },
     {
-      "id": "eating-blueberries-increases-blood-flow-to-brain-regions-linked-to-cognition",
-      "label": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "id": "4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+      "label": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50978800",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "mistral-5-architecture-notes",
-      "label": "Mistral 5 Architecture Notes",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.405,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50952276",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
-      "label": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.375,
       "pillar": "patterns",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50984133",
-      "date": "2026-12-21"
+      "url": "https://news.ycombinator.com/item?id=50992330",
+      "date": "2026-12-22"
     },
     {
-      "id": "us-senate-passes-new-chip-export-controls",
-      "label": "US Senate passes new chip export controls",
-      "summary": "The House could take up the bill on Monday.",
+      "id": "upload-your-agent-logs-to-accelerate-open-source-llm-research",
+      "label": "Upload your agent logs to accelerate open-source LLM research",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50996047",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "label": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "good-rag-typography-details-and-meticulous-typesetting",
+      "label": "Good Rag: Typography details and meticulous typesetting",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=50959387",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-e",
+      "label": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their ow",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "openai-thinks-8216perplexity8217-could-help-put-a-speed-limit-on-ai-researchers",
+      "label": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — rese",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "date": "2026-12-21"
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-22"
     },
     {
-      "id": "what-models-do-when-humanity-disappears",
-      "label": "What models do when humanity disappears",
+      "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then-cashing-in",
+      "label": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing i",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-you8217ll-need-to-use-alexa-to",
+      "label": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "google-blames-8216editorial-lapse8217-for-deleted-blog-post-on-ai-search-and-tra",
+      "label": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search a",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "label": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "label": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "label": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "pm_score": 0.305,
+      "pillar": "business",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "japan-favoured-by-ai-models-when-tested-on-open-ended-cultural-questions",
+      "label": "Japan favoured by AI models when tested on open-ended cultural questions",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50979732",
-      "date": "2026-12-21"
+      "url": "https://news.ycombinator.com/item?id=50993159",
+      "date": "2026-12-22"
     },
     {
-      "id": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "label": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "id": "openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "label": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "date": "2026-12-21"
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-22"
     },
     {
-      "id": "a16z8217s-martin-casado-has-been-so-successful-in-ai-he8217s-building-his-own-we",
-      "label": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "id": "proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "label": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
       "pm_score": 0.305,
-      "pillar": "capabilities",
+      "pillar": "patterns",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "date": "2026-12-21"
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "date": "2026-12-22"
     },
     {
-      "id": "the-free-energy-principle-a-unified-brain-theory-2010-pdf",
-      "label": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "id": "nvidia-and-spacexsi-join-the-frontier-model-forum",
+      "label": "Nvidia and SpaceXSI Join the Frontier Model Forum",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50977830",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "8216dune8217-director-says-8216theres-no-ai-in-the-film",
-      "label": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "luxir-open-source-full-text-vector-and-faceted-search-with-analytics-engine",
-      "label": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50979538",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "timothée-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-      "label": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "future-of-ai",
-      "label": "Future of AI",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "date": "2026-12-21"
+      "url": "https://news.ycombinator.com/item?id=50995231",
+      "date": "2026-12-22"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11695,
-    "edges": 13172
+    "real_nodes": 11718,
+    "edges": 13197
   }
 }

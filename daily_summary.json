@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-21",
-    "headline": "今日 AI 情报 · 2026-12-21",
-    "overview": "AI商业动态：资本与市场持续升温",
+    "date": "2026-12-22",
+    "headline": "今日 AI 情报 · 2026-12-22",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "goodbye-anthropic",
-            "title": "Goodbye, Anthropic",
+            "id": "openai-voyager",
+            "title": "OpenAI Voyager",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=50983207",
+            "url": "https://news.ycombinator.com/item?id=50990681",
             "reason": "高价值信号"
           }
         ],
@@ -22,27 +22,34 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
         "evidence": [
           {
-            "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
-            "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-            "score": 0.38,
-            "url": "https://news.ycombinator.com/item?id=50984133",
+            "id": "4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+            "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+            "score": 0.41,
+            "url": "https://news.ycombinator.com/item?id=50992330",
             "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "can-misalignment-spiral-out-of-control-in-ai-agent-teams",
-            "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-            "score": 0.26,
-            "url": "http://arxiv.org/abs/2612.31309v1",
+            "id": "earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+            "title": "Earendil releases Pi Roam, an open source agentic operating system",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+            "reason": "里程碑式进展"
+          },
+          {
+            "id": "openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-e",
+            "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserv",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "yubikey-agent-now-with-post-quantum-ssh-keys",
-            "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-            "score": 0.15,
-            "url": "https://news.ycombinator.com/item?id=50984249",
+            "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-you8217ll-need-to-use-alexa-to",
+            "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -54,10 +61,25 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "a-multi-compartment-pickup-and-delivery-problem-parallel-and-reinforcement-learn",
-            "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforc",
-            "score": 0.26,
-            "url": "http://arxiv.org/abs/2612.31324v1",
+            "id": "another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+            "title": "Another AI employee leaves Google over frontier pacing concerns",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+            "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -66,166 +88,110 @@
     ],
     "narratives": [
       {
-        "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日1条情报涉及AI商业动态。包括：a16z&#8217;s Martin Casado has been so s。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
-        "type": "validation",
-        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日3条情报涉及AI Agent及相关工具生态。典型项目包括：Earendil releases Pi Roam, an open sourc, OpenAI’s AI agents were told to optimize, AI agent Instinct now lets you browse Am。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
       }
     ],
-    "stats": "🤖 技术能力: 31 | 📱 产品模式: 3 | 🔧 工具生态: 3",
-    "total_items": 37,
-    "high_value_count": 21,
+    "stats": "🤖 技术能力: 15 | 📱 产品模式: 6 | 🔧 工具生态: 1 | 💰 商业趋势: 1",
+    "total_items": 23,
+    "high_value_count": 20,
     "all_today_ids": [
       {
-        "id": "goodbye-anthropic",
-        "label": "Goodbye, Anthropic"
+        "id": "openai-voyager",
+        "label": "OpenAI Voyager"
       },
       {
-        "id": "anthropics-endgame-ai-guardrails-enforced-by-law-verified-by-cryptography",
-        "label": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+        "id": "i-am-not-afraid-for-the-future-of-mathematics",
+        "label": "I am not afraid for the future of mathematics"
       },
       {
-        "id": "block-anthropic-traffic-from-your-websites",
-        "label": "Block Anthropic traffic from your websites"
+        "id": "gptada-helps-physicists-make-progress-on-decades-old-problems",
+        "label": "GPT‑Ada helps physicists make progress on decades-old problems"
       },
       {
-        "id": "i-got-a-live-feed-of-everyones-gemini-chat-titles",
-        "label": "I got a live feed of everyone's Gemini chat titles"
+        "id": "brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "label": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds"
       },
       {
-        "id": "anthropics-developer-backlash-has-officially-broken-a-github-record",
-        "label": "Anthropic's developer backlash has officially broken a GitHub record"
+        "id": "4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer",
+        "label": "4k malicious agent skills on skills.sh deliver a Windows infostealer"
       },
       {
-        "id": "unexpected-goal-drift-during-use-of-an-internal-model",
-        "label": "Unexpected goal drift during use of an internal model"
+        "id": "upload-your-agent-logs-to-accelerate-open-source-llm-research",
+        "label": "Upload your agent logs to accelerate open-source LLM research"
       },
       {
-        "id": "ey-study-finds-ai-value-is-lost-where-work-hasnt-been-redesigned",
-        "label": "EY study finds AI value is lost where work hasn’t been redesigned"
+        "id": "earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+        "label": "Earendil releases Pi Roam, an open source agentic operating system"
       },
       {
-        "id": "anthropic-to-block-claude-from-being-used-to-pretrain-new-ai-models",
-        "label": "Anthropic to block Claude from being used to pretrain new AI models"
+        "id": "good-rag-typography-details-and-meticulous-typesetting",
+        "label": "Good Rag: Typography details and meticulous typesetting"
       },
       {
-        "id": "anthropic-designed-rattle-to-prevent-ml-research",
-        "label": "Anthropic designed Rattle to prevent ML research"
+        "id": "openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-e",
+        "label": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their ow"
       },
       {
-        "id": "eating-blueberries-increases-blood-flow-to-brain-regions-linked-to-cognition",
-        "label": "Eating blueberries increases blood flow to brain regions linked to cognition"
+        "id": "openai-thinks-8216perplexity8217-could-help-put-a-speed-limit-on-ai-researchers",
+        "label": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI — rese"
       },
       {
-        "id": "mistral-5-architecture-notes",
-        "label": "Mistral 5 Architecture Notes"
+        "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then-cashing-in",
+        "label": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing i"
       },
       {
-        "id": "openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals",
-        "label": "OpenAI halts AI experiment after agents begin pursuing own goals"
+        "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-you8217ll-need-to-use-alexa-to",
+        "label": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa"
       },
       {
-        "id": "us-senate-passes-new-chip-export-controls",
-        "label": "US Senate passes new chip export controls"
+        "id": "google-blames-8216editorial-lapse8217-for-deleted-blog-post-on-ai-search-and-tra",
+        "label": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search a"
       },
       {
-        "id": "what-models-do-when-humanity-disappears",
-        "label": "What models do when humanity disappears"
+        "id": "openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+        "label": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
       },
       {
-        "id": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-        "label": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+        "id": "another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+        "label": "Another AI employee leaves Google over frontier pacing concerns"
       },
       {
-        "id": "a16z8217s-martin-casado-has-been-so-successful-in-ai-he8217s-building-his-own-we",
-        "label": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his"
+        "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+        "label": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
       },
       {
-        "id": "the-free-energy-principle-a-unified-brain-theory-2010-pdf",
-        "label": "The free-energy principle: a unified brain theory? (2010) [pdf]"
+        "id": "japan-favoured-by-ai-models-when-tested-on-open-ended-cultural-questions",
+        "label": "Japan favoured by AI models when tested on open-ended cultural questions"
       },
       {
-        "id": "8216dune8217-director-says-8216theres-no-ai-in-the-film",
-        "label": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’"
+        "id": "openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+        "label": "OpenAI is loosening restrictions on its models for cybersecurity pros"
       },
       {
-        "id": "luxir-open-source-full-text-vector-and-faceted-search-with-analytics-engine",
-        "label": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine"
+        "id": "proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+        "label": "Proton takes on Google Translate with a privacy-focused translation service"
       },
       {
-        "id": "timothée-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-        "label": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+        "id": "nvidia-and-spacexsi-join-the-frontier-model-forum",
+        "label": "Nvidia and SpaceXSI Join the Frontier Model Forum"
       },
       {
-        "id": "future-of-ai",
-        "label": "Future of AI"
+        "id": "the-secret-pipe-saving-europes-most-fairytale-lake",
+        "label": "The Secret Pipe Saving Europe's Most Fairytale Lake"
       },
       {
-        "id": "a-multi-compartment-pickup-and-delivery-problem-parallel-and-reinforcement-learn",
-        "label": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Lear"
+        "id": "show-hn-i-built-an-html-tool-that-decodes-hn-comment-history",
+        "label": "Show HN: I built an HTML tool that decodes HN comment history"
       },
       {
-        "id": "carp-confidence-and-reliability-in-parsing",
-        "label": "CaRP: Confidence and Reliability in Parsing"
-      },
-      {
-        "id": "weave-warp-every-angle-via-3d-geometry-for-reference-guided-image-completion",
-        "label": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion"
-      },
-      {
-        "id": "firewatch-dense-spatiotemporal-survival-prediction-of-wildfires",
-        "label": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires"
-      },
-      {
-        "id": "optimal-sequential-calibration",
-        "label": "Optimal Sequential Calibration"
-      },
-      {
-        "id": "aurorua-training-vlms-into-open-source-robot-use-agents-with-reflective-fine-tun",
-        "label": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tu"
-      },
-      {
-        "id": "can-misalignment-spiral-out-of-control-in-ai-agent-teams",
-        "label": "Can Misalignment Spiral out of Control in AI Agent Teams?"
-      },
-      {
-        "id": "framesig-mmd-an-se3-signature-kernel-distributional-metric-for-protein-backbones",
-        "label": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbo"
-      },
-      {
-        "id": "modeling-unseen-data-with-structural-curvature-decomposition-generates-accurate",
-        "label": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate"
-      },
-      {
-        "id": "one-bond-away-in-silico-training-spectra-turn-de-novo-structure-elucidation-into",
-        "label": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Int"
-      },
-      {
-        "id": "solo-self-supervised-on-policy-rl-from-offline-agent-interactions",
-        "label": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions"
-      },
-      {
-        "id": "dispatchevolve-autonomous-policy-evolution-for-industrial-ride-hailing-dispatch",
-        "label": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch"
-      },
-      {
-        "id": "mixture-of-loops-transformer",
-        "label": "Mixture-of-Loops Transformer"
-      },
-      {
-        "id": "yubikey-agent-now-with-post-quantum-ssh-keys",
-        "label": "Yubikey-Agent, Now with Post-Quantum SSH Keys"
-      },
-      {
-        "id": "can-archives-remain-open-in-the-age-of-ai",
-        "label": "Can Archives Remain Open in the Age of AI?"
-      },
-      {
-        "id": "replicas-halved-p99-for-my-vector-search-shards-didnt",
-        "label": "Replicas halved p99 for my vector search; shards didn't"
+        "id": "show-hn-forkscript-algebraic-effects-and-branching-in-a-javascript-vm",
+        "label": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM"
       }
     ],
-    "date_bj": "2026-12-21 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-21 18:00:52"
+    "date_bj": "2026-12-22 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-22 08:04:12"
   }
 }
