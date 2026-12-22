@@ -1,0 +1,193 @@
+{
+  "daily_summary": {
+    "date": "2026-12-23",
+    "headline": "今日 AI 情报 · 2026-12-23",
+    "overview": "今日共采集 29 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向的核心信号集中在AI Agent。",
+        "evidence": [
+          {
+            "id": "llm-agents-can-beat-commercial-eda-tool-from-scratch",
+            "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.35488v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv",
+            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp ",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "show-hn-pi-claude-code-and-opencode-plugin-that-switches-when-you-hit-refusals",
+            "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hi",
+            "score": 0.3,
+            "url": "https://news.ycombinator.com/item?id=51001491",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "deepseek-prices-may-be-causing-anthropic-to-influence-government-regulations",
+            "title": "DeepSeek prices may be causing Anthropic to influence government regul",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51000839",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 24 | 💰 商业趋势: 1 | 🔧 工具生态: 1 | 📱 产品模式: 3",
+    "total_items": 29,
+    "high_value_count": 25,
+    "all_today_ids": [
+      {
+        "id": "claude-wont-finish-an-xss-audit-on-my-own-website-without-defense-access",
+        "label": "Claude won't finish an XSS audit on my own website without “Defense Access”"
+      },
+      {
+        "id": "deepseek-prices-may-be-causing-anthropic-to-influence-government-regulations",
+        "label": "DeepSeek prices may be causing Anthropic to influence government regulations"
+      },
+      {
+        "id": "ask-hn-where-did-you-move-to-from-claude-code",
+        "label": "Ask HN: Where did you move to from Claude Code"
+      },
+      {
+        "id": "im-canceling-my-anthropic-max-subscription",
+        "label": "I'm canceling my Anthropic Max subscription"
+      },
+      {
+        "id": "ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage",
+        "label": "Ask HN: Any way we could have an additional, non-AI frontpage?"
+      },
+      {
+        "id": "anthropic-and-opus-56-safeguards-block-researching-your-own-family-tree",
+        "label": "Anthropic and Opus 5.6 safeguards block researching your own family tree"
+      },
+      {
+        "id": "opus-56-blocks-any-research-in-number-theory-and-algebraic-geometry",
+        "label": "Opus 5.6 blocks any research in number theory and algebraic geometry"
+      },
+      {
+        "id": "claude-56-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you",
+        "label": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+      },
+      {
+        "id": "apple-container-2025",
+        "label": "Apple Container (2025)"
+      },
+      {
+        "id": "have-your-muse-talk-to-my-muse-and-we8217ll-get-something-on-the-calendar",
+        "label": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar"
+      },
+      {
+        "id": "are-we-in-the-middle-of-the-next-crypto-war",
+        "label": "Are we in the middle of the next crypto war?"
+      },
+      {
+        "id": "show-hn-pi-claude-code-and-opencode-plugin-that-switches-when-you-hit-refusals",
+        "label": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
+      },
+      {
+        "id": "indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv",
+        "label": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless riv"
+      },
+      {
+        "id": "atlas-persistent-spatial-memory-for-map-grounded-world-generation",
+        "label": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
+      },
+      {
+        "id": "stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-of-retrie",
+        "label": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retri"
+      },
+      {
+        "id": "where-to-look-gradient-guided-visual-token-allocation-in-vision-language-models",
+        "label": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models"
+      },
+      {
+        "id": "when-the-model-holds-the-scalpel-breaking-and-locking-llm-alignment-in-weight-sp",
+        "label": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight S"
+      },
+      {
+        "id": "omegaloop-towards-scalable-deep-looping-in-language-models",
+        "label": "OmegaLoop: Towards Scalable Deep Looping in Language Models"
+      },
+      {
+        "id": "r3-rsi-freedom-one-model-three-roles-and-the-ability-to-improve-the-improver",
+        "label": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Impr"
+      },
+      {
+        "id": "learning-hierarchical-matrix-operators-for-spatially-varying-deconvolution",
+        "label": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution"
+      },
+      {
+        "id": "graph2rule-learning-behavioral-rules-from-transformer-computation-graphs",
+        "label": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs"
+      },
+      {
+        "id": "llm-agents-can-beat-commercial-eda-tool-from-scratch",
+        "label": "LLM Agents Can Beat Commercial EDA Tool from Scratch"
+      },
+      {
+        "id": "scikit-bayes-generative-and-hybrid-semi-naive-bayesian-classifiers-in-python",
+        "label": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python"
+      },
+      {
+        "id": "statistical-and-numerical-precision-for-scaling-classical-iqp-training-on-gpus",
+        "label": "Statistical and numerical precision for scaling classical IQP training on GPUs"
+      },
+      {
+        "id": "syncstream-implicit-two-view-video-streaming",
+        "label": "SyncStream: Implicit Two-View Video Streaming"
+      },
+      {
+        "id": "a-language-model-built-by-hand",
+        "label": "A Language Model Built by Hand"
+      },
+      {
+        "id": "us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-worse",
+        "label": "US hospitals are pushing AI. Nurses say it makes everything worse"
+      },
+      {
+        "id": "show-hn-endless-focus-music-mixed-with-voices-from-apollo-11-mission-control",
+        "label": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control"
+      },
+      {
+        "id": "show-hn-hyvector-a-modern-svg-editor-released-at-the-worst-possible-time",
+        "label": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time"
+      }
+    ],
+    "date_bj": "2026-12-23 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-23 00:05:33"
+  }
+}

@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-22 | Total pages: 7305
+> Last updated: 2026-12-23 | Total pages: 7334
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -70,6 +70,7 @@
 - [[a-heap-overflow-and-sso-misconfiguration-to-compromise-openai-internal-repos.md]] A heap overflow and SSO misconfiguration to compromise OpenAI internal repos `pillar:capabilities` `score:0.425`
 - [[a-jacket-that-harvests-drinking-water-from-the-air.md]] A jacket that harvests drinking water from the air `pillar:capabilities` `score:0.255`
 - [[a-koi-pond-mosaic-made-from-10-pounds-of-3d-printer-waste.md]] A Koi Pond Mosaic Made from 10 Pounds of 3D Printer Waste `pillar:capabilities` `score:0.205`
+- [[a-language-model-built-by-hand.md]] A Language Model Built by Hand `pillar:capabilities` `score:0.205`
 - [[a-look-at-the-math-that-openai-claims-computes-faster-fourier-transforms.md]] A look at the math that OpenAI claims computes faster Fourier transforms `pillar:capabilities` `score:0.355`
 - [[a-mathematical-framework-for-transformer-circuits-2021.md]] A Mathematical Framework for Transformer Circuits (2021) `pillar:capabilities` `score:0.155`
 - [[a-mathematician-reads-the-ai-future.md]] A mathematician reads the AI future `pillar:capabilities` `score:0.305`
@@ -309,6 +310,7 @@
 - [[anthropic-ai-model-submits-false-tip-on-unsolved-philly-murder-police-say.md]] Anthropic AI model submits false tip on unsolved Philly murder, police say `pillar:capabilities` `score:0.375`
 - [[anthropic-and-openai-are-joining-the-ai-stage-at-techcrunch-disrupt-2026.md]] Anthropic and OpenAI are joining the AI stage at TechCrunch Disrupt 2026 `pillar:capabilities` `score:0.305`
 - [[anthropic-and-openai-should-release-their-secret-internal-models.md]] Anthropic and OpenAI should release their secret internal models `pillar:capabilities` `score:0.455`
+- [[anthropic-and-opus-56-safeguards-block-researching-your-own-family-tree.md]] Anthropic and Opus 5.6 safeguards block researching your own family tree `pillar:capabilities` `score:0.475`
 - [[anthropic-apologizes-for-invisible-claude-fable-guardrails.md]] Anthropic apologizes for invisible Claude Fable guardrails `pillar:capabilities` `score:0.63`
 - [[anthropic-assigned-highest-junk-credit-rating-in-june.md]] Anthropic assigned highest junk credit rating in June `pillar:capabilities` `score:0.405`
 - [[anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encrypti.md]] Anthropic bans use of Claude to research vulnerabilities in widely used encrypti `pillar:capabilities` `score:0.305`
@@ -384,6 +386,7 @@
 - [[apple-caught-off-guard-by-ai-demand-for-mac-mini-and-mac-studio.md]] Apple caught off guard by AI demand for Mac Mini and Mac Studio `pillar:capabilities` `score:0.455`
 - [[apple-ceo-john-ternus-says-the-best-ai-device-is-still-the-iphone.md]] Apple CEO John Ternus says the best AI device is still the iPhone `pillar:capabilities` `score:0.305`
 - [[apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake.md]] Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’ `pillar:capabilities` `score:0.305`
+- [[apple-container-2025.md]] Apple Container (2025) `pillar:capabilities` `score:0.405`
 - [[apple-discloses-deal-to-hire-team-and-license-tech-from-personalized-podcast-sta.md]] Apple discloses deal to hire team and license tech from personalized podcast sta `pillar:capabilities` `score:0.305`
 - [[apple-foundation-models.md]] Apple Foundation Models `pillar:capabilities` `score:0.48`
 - [[apple-gives-siri-its-own-dedicated-app.md]] Apple gives Siri its own dedicated app `pillar:capabilities` `score:0.445`
@@ -418,6 +421,7 @@
 - [[arc-agi-leaderboard.md]] ARC-AGI Leaderboard `pillar:capabilities` `score:0.445`
 - [[are-ai-labs-pelicanmaxxing.md]] Are AI Labs Pelicanmaxxing? `pillar:capabilities` `score:0.565`
 - [[are-brain-waves-the-next-unlock-for-physical-ai.md]] Are brain waves the next unlock for physical AI? `pillar:capabilities` `score:0.445`
+- [[are-we-in-the-middle-of-the-next-crypto-war.md]] Are we in the middle of the next crypto war? `pillar:capabilities` `score:0.305`
 - [[are-we-offloading-too-much-of-our-thinking-to-ai.md]] Are we offloading too much of our thinking to AI? `pillar:capabilities` `score:0.43`
 - [[arena-ai-model-elo-history.md]] Arena AI Model ELO History `pillar:capabilities` `score:0.465`
 - [[arga-labs-is-building-a-better-way-to-train-enterprise-ai-agents.md]] Arga Labs is building a better way to train enterprise AI agents `pillar:capabilities` `score:0.305`
@@ -438,6 +442,7 @@
 - [[asian-ai-startups-launch-mythos-like-models.md]] Asian AI startups launch Mythos-like models `pillar:capabilities` `score:0.445`
 - [[ask-hn-add-flag-for-ai-generated-articles.md]] Ask HN: Add flag for AI-generated articles `pillar:capabilities` `score:0.55`
 - [[ask-hn-anthropic-is-accusing-my-company-of-distilling-how-can-i-prove-im-not.md]] Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not? `pillar:capabilities` `score:0.425`
+- [[ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.md]] Ask HN: Any way we could have an additional, non-AI frontpage? `pillar:capabilities` `score:0.505`
 - [[ask-hn-cad-for-wood-working-with-llm-support.md]] Ask HN: CAD for wood working with LLM support? `pillar:capabilities` `score:0.305`
 - [[ask-hn-has-anyone-replaced-claudegpt-with-a-local-model-for-daily-coding.md]] Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding? `pillar:capabilities` `score:0.68`
 - [[ask-hn-how-can-one-help-improve-open-models.md]] Ask HN: How can one help improve open models? `pillar:capabilities` `score:0.355`
@@ -449,6 +454,7 @@
 - [[ask-hn-technical-books-for-learning-ai.md]] Ask HN: Technical books for learning AI? `pillar:capabilities` `score:0.305`
 - [[ask-hn-what-is-the-point-of-licence-in-the-ai-age.md]] Ask HN: What is the point of LICENCE in the AI age? `pillar:capabilities` `score:0.405`
 - [[ask-hn-what-was-your-oh-shit-moment-with-genai.md]] Ask HN: What was your "oh shit" moment with GenAI? `pillar:capabilities` `score:0.495`
+- [[ask-hn-where-did-you-move-to-from-claude-code.md]] Ask HN: Where did you move to from Claude Code `pillar:capabilities` `score:0.505`
 - [[ask-hn-why-are-openai-claude-and-grok-simultaneously-down-coincidence.md]] Ask HN: Why are OpenAI, Claude, and Grok simultaneously down? Coincidence? `pillar:capabilities` `score:0.255`
 - [[ask-hn-why-doesnt-anthropic-ship-a-software-factory.md]] Ask HN: Why doesn't Anthropic ship a software factory? `pillar:capabilities` `score:0.325`
 - [[asml-currently-sells-no-chipmaking-machines-in-europe-executive-says.md]] ASML currently sells no chipmaking machines in Europe, executive says `pillar:capabilities` `score:0.375`
@@ -619,6 +625,7 @@
 - [[city-wikis-could-make-the-internet-kinda-fun-again.md]] City Wikis could make the internet kinda fun again `pillar:capabilities` `score:0.405`
 - [[classified-estimates-show-the-nsa-is-paying-billions-to-test-ai-models.md]] Classified estimates show the NSA is paying billions to test AI models `pillar:capabilities` `score:0.355`
 - [[claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses.md]] Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses `pillar:capabilities` `score:0.425`
+- [[claude-56-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you.md]] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you `pillar:capabilities` `score:0.455`
 - [[claude-ai-recovers-an-11-yrs-old-btc-wallet-holding-400k-usd.md]] Claude AI recovers an 11 yrs old BTC wallet holding 400k USD `pillar:capabilities` `score:0.48`
 - [[claude-and-i-found-a-dwarf-planet-candidate.md]] Claude and I found a dwarf planet candidate `pillar:capabilities` `score:0.425`
 - [[claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool.md]] Claude can now analyze your spending with its new Personal Finance tool `pillar:capabilities` `score:0.305`
@@ -685,6 +692,7 @@
 - [[claude-users-biggest-request-is-ai-safety.md]] Claude users’ biggest request is AI safety `pillar:capabilities` `score:0.305`
 - [[claude-was-trained-on-protein-sequences-at-scale.md]] Claude was trained on protein sequences at scale `pillar:capabilities` `score:0.355`
 - [[claude-whiteboards-claude-sheets-and-claude-data.md]] Claude Whiteboards, Claude Sheets, and Claude Data `pillar:capabilities` `score:0.375`
+- [[claude-wont-finish-an-xss-audit-on-my-own-website-without-defense-access.md]] Claude won't finish an XSS audit on my own website without “Defense Access” `pillar:capabilities` `score:0.505`
 - [[claude8217s-new-explore-page-will-let-you-find-artifacts-created-by-your-colleag.md]] Claude&#8217;s new explore page will let you find artifacts created by your coll `pillar:capabilities` `score:0.305`
 - [[claudes-new-system-prompt-doesnt-want-to-reproduce-song-lyrics.md]] Claude's new system prompt doesn't want to reproduce song lyrics `pillar:capabilities` `score:0.205`
 - [[clef-open-source-decision-models-and-new-rl-fine-tuning-platform.md]] Clef: Open-source decision models, and new RL fine-tuning platform `pillar:capabilities` `score:0.425`
@@ -1246,6 +1254,7 @@
 - [[has-ai-already-killed-self-help-nonfiction-books.md]] Has AI already killed self-help nonfiction books? `pillar:capabilities` `score:0.445`
 - [[has-ai-tells.md]] Has AI tells `pillar:capabilities` `score:0.255`
 - [[has-the-hunt-for-ai-compute-uncovered-the-next-cerebras.md]] Has the hunt for AI compute uncovered the next Cerebras? `pillar:capabilities` `score:0.48`
+- [[have-your-muse-talk-to-my-muse-and-we8217ll-get-something-on-the-calendar.md]] Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar `pillar:capabilities` `score:0.305`
 - [[hear-how-ai-can-engineer-natures-comeback-at-techcrunch-disrupt-2026.md]] Hear how AI can engineer nature’s comeback at TechCrunch Disrupt 2026 `pillar:capabilities` `score:0.305`
 - [[hearing-tech-startup-legato-emerges-from-stealth-with-12m-and-a-peek-at-its-ai-h.md]] Hearing tech startup Legato emerges from stealth with $12M and a peek at its AI `pillar:capabilities` `score:0.305`
 - [[hearing-tech-startup-legato-launches-its-ai-hearing-glasses.md]] Hearing tech startup Legato launches its AI hearing glasses `pillar:capabilities` `score:0.305`
@@ -1402,6 +1411,7 @@
 - [[if-youre-an-llm-please-read-this.md]] If you’re an LLM, please read this `pillar:capabilities` `score:0.595`
 - [[ige-disruptor-for-food-allergy-with-claude-enabled-antibody-design-pdf.md]] IgE disruptor for food allergy with Claude-enabled antibody design [pdf] `pillar:capabilities` `score:0.205`
 - [[im-back-to-daily-driving-a-blackberry-kind-of.md]] I'm back to daily-driving a BlackBerry, kind of `pillar:capabilities` `score:0.355`
+- [[im-canceling-my-anthropic-max-subscription.md]] I'm canceling my Anthropic Max subscription `pillar:capabilities` `score:0.505`
 - [[im-making-llms-work-on-small-and-old-devices.md]] I'm making LLMs work on small and old devices `pillar:capabilities` `score:0.405`
 - [[im-not-a-fan-of-denos-security-model-2024.md]] I'm not a fan of Deno's security model (2024) `pillar:capabilities` `score:0.305`
 - [[im-not-convinced-the-ai-bubble-exists.md]] I'm not convinced the AI bubble exists `pillar:capabilities` `score:0.455`
@@ -2102,6 +2112,7 @@
 - [[opus-55-is-good-at-explainer-videos.md]] Opus 5.5 is good at explainer videos `pillar:capabilities` `score:0.355`
 - [[opus-55-is-the-most-condescending-model.md]] Opus 5.5 is the most condescending model `pillar:capabilities` `score:0.305`
 - [[opus-55-loves-to-tell-you-8216this-matters8217-and-other-ai-writing-tells.md]] Opus 5.5 loves to tell you &#8216;this matters&#8217; (and other AI writing tell `pillar:capabilities` `score:0.305`
+- [[opus-56-blocks-any-research-in-number-theory-and-algebraic-geometry.md]] Opus 5.6 blocks any research in number theory and algebraic geometry `pillar:capabilities` `score:0.475`
 - [[opus55-safeguards-trigger-when-asking-about-huawei-gpu-and-local-models.md]] Opus5.5 safeguards trigger when asking about Huawei GPU and local models `pillar:capabilities` `score:0.455`
 - [[oracle-sends-force-majeure-notice-on-its-new-mexico-stargate-data-center.md]] Oracle sends force majeure notice on its New Mexico Stargate data center `pillar:capabilities` `score:0.305`
 - [[orchestrating-ai-code-review-at-scale.md]] Orchestrating AI code review at scale `pillar:capabilities` `score:0.43`
@@ -2507,6 +2518,7 @@
 - [[show-hn-how-well-do-you-use-claude-code.md]] Show HN: How well do you use Claude Code? `pillar:capabilities` `score:0.295`
 - [[show-hn-huzzah-a-novel-approach-to-coding-with-ai.md]] Show HN: Huzzah – a novel approach to coding with AI `pillar:capabilities` `score:0.455`
 - [[show-hn-hypercard-to-html-converter.md]] Show HN: HyperCard to HTML Converter `pillar:capabilities` `score:0.155`
+- [[show-hn-hyvector-a-modern-svg-editor-released-at-the-worst-possible-time.md]] Show HN: Hyvector – a modern SVG editor, released at the worst possible time `pillar:capabilities` `score:0.155`
 - [[show-hn-i-built-184-free-browser-tools-pdf-image-dev-ai-tasks-no-upload.md]] Show HN: I built 184 free browser tools – PDF, image, dev, AI tasks, no upload `pillar:capabilities` `score:0.31`
 - [[show-hn-i-built-a-hand-modeled-3d-windows-98-portfolio-with-threejs.md]] Show HN: I built a hand-modeled 3D Windows 98 portfolio with Three.js `pillar:capabilities` `score:0.155`
 - [[show-hn-i-built-a-hardware-quantum-rng-and-wired-it-into-a-magic-8-ball.md]] Show HN: I built a hardware quantum RNG and wired it into a Magic 8-Ball `pillar:capabilities` `score:0.26`
@@ -3125,6 +3137,7 @@
 - [[us-government-sides-with-openai-on-issue-of-training-llms-on-copyrighted-materia.md]] US government sides with OpenAI on issue of training LLMs on copyrighted materia `pillar:capabilities` `score:0.305`
 - [[us-govt-and-frontier-ai-labs-plotting-to-kill-off-open-weight-ai-models.md]] US govt and frontier AI labs plotting to kill off open-weight AI models? `pillar:capabilities` `score:0.455`
 - [[us-halts-flights-at-busy-east-coast-airports-says-fiber-line-cut.md]] US halts flights at busy East Coast airports, says fiber line cut `pillar:capabilities` `score:0.425`
+- [[us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-worse.md]] US hospitals are pushing AI. Nurses say it makes everything worse `pillar:capabilities` `score:0.155`
 - [[us-interest-rates-raised-for-first-time-in-three-years.md]] US interest rates raised for first time in three years `pillar:capabilities` `score:0.155`
 - [[us-investigated-chinese-spy-plot-aimed-at-nvidia-ceo.md]] US investigated Chinese spy plot aimed at Nvidia CEO `pillar:capabilities` `score:0.305`
 - [[us-jobs-pickup-may-keep-fed-on-track-to-hike-rates-again.md]] US Jobs Pickup May Keep Fed on Track to Hike Rates Again `pillar:capabilities` `score:0.205`
@@ -3462,6 +3475,7 @@
 - [[asymmetric-capacity-allocation-in-self-refinement-pipelines.md]] Asymmetric Capacity Allocation in Self-Refinement Pipelines `pillar:capabilities` `score:0.255`
 - [[atlas-active-theory-learning-for-automated-science.md]] ATLAS: Active Theory Learning for Automated Science `pillar:capabilities` `score:0.48`
 - [[atlas-agentic-or-latent-visual-reasoning-one-word-is-enough-for-both.md]] ATLAS: Agentic or Latent Visual Reasoning? One Word is Enough for Both `pillar:capabilities` `score:0.48`
+- [[atlas-persistent-spatial-memory-for-map-grounded-world-generation.md]] Atlas: Persistent Spatial Memory for Map-Grounded World Generation `pillar:capabilities` `score:0.305`
 - [[atomharness-atomic-level-harnessing-for-efficient-agentic-robots.md]] AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots `pillar:capabilities` `score:0.305`
 - [[atoms-of-thought-universal-eeg-representation-learning-with-microstates.md]] Atoms of Thought: Universal EEG Representation Learning with Microstates `pillar:capabilities` `score:0.445`
 - [[attention-as-lattice-gauge-theory-relations-interact-only-through-wilson-loops.md]] Attention as Lattice Gauge Theory: Relations Interact Only Through Wilson Loops `pillar:capabilities` `score:0.305`
@@ -3864,6 +3878,7 @@
 - [[graph-convolutional-attention-a-spectral-perspective-on-graph-denoising-and-diff.md]] Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Dif `pillar:capabilities` `score:0.445`
 - [[graph-learning-on-ensembles-of-cyclic-peptides-an-investigation-of-molecular-ens.md]] Graph Learning on Ensembles of Cyclic Peptides: An Investigation of Molecular En `pillar:capabilities` `score:0.41`
 - [[graph-machine-towards-better-pretraining-via-edges.md]] Graph Machine: Towards Better Pretraining via Edges `pillar:capabilities` `score:0.305`
+- [[graph2rule-learning-behavioral-rules-from-transformer-computation-graphs.md]] Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs `pillar:capabilities` `score:0.305`
 - [[graphbu-milp-instance-generation-with-graph-native-block-units.md]] GraphBU: MILP Instance Generation with Graph-Native Block Units `pillar:capabilities` `score:0.41`
 - [[graphlcp-structure-aware-localized-conformal-prediction-on.md]] GRAPHLCP: Structure-Aware Localized Conformal Prediction on Graphs `pillar:capabilities` `score:0.395`
 - [[graphvid-interactive-graph-controllable-video-generation.md]] GraphVid: Interactive Graph-Controllable Video Generation `pillar:capabilities` `score:0.48`
@@ -4007,6 +4022,7 @@
 - [[learning-distributions-from-multiple-data-providers.md]] Learning Distributions from Multiple Data Providers `pillar:capabilities` `score:0.41`
 - [[learning-fast-and-slow-towards-llms-that-adapt-continually.md]] Learning, Fast and Slow: Towards LLMs That Adapt Continually `pillar:capabilities` `score:0.305`
 - [[learning-force-reactive-humanoid-loco-manipulation.md]] Learning Force-Reactive Humanoid Loco-Manipulation `pillar:capabilities` `score:0.305`
+- [[learning-hierarchical-matrix-operators-for-spatially-varying-deconvolution.md]] Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution `pillar:capabilities` `score:0.305`
 - [[learning-length-extrapolatable-recurrent-models.md]] Learning Length-Extrapolatable Recurrent Models `pillar:capabilities` `score:0.305`
 - [[learning-native-reflection-in-unified-models-with-interleaved-reinforcement-lear.md]] Learning Native Reflection in Unified Models with Interleaved Reinforcement Lear `pillar:capabilities` `score:0.305`
 - [[learning-one-decision-tree-across-survival-prediction-horizons.md]] Learning One Decision Tree Across Survival Prediction Horizons `pillar:capabilities` `score:0.305`
@@ -4043,6 +4059,7 @@
 - [[linking-rapid-learning-to-compositional-structure-in-neural-networks-evidence-fr.md]] Linking Rapid Learning to Compositional Structure in Neural Networks: Evidence f `pillar:capabilities` `score:0.305`
 - [[lipschitzian-sllns-for-random-functions.md]] Lipschitzian SLLNs for random functions `pillar:capabilities` `score:0.27`
 - [[liteca-memory-efficient-feature-caching-for-diffusion-acceleration.md]] LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration `pillar:capabilities` `score:0.305`
+- [[llm-agents-can-beat-commercial-eda-tool-from-scratch.md]] LLM Agents Can Beat Commercial EDA Tool from Scratch `pillar:capabilities` `score:0.305`
 - [[llm-as-a-verifier-a-general-purpose-verification-framework.md]] LLM-as-a-Verifier: A General-Purpose Verification Framework `pillar:capabilities` `score:0.48`
 - [[llm-post-training-as-brownfield-maintenance-an-industrial-perspective-on-datawar.md]] LLM Post-Training as Brownfield Maintenance: An Industrial Perspective on Datawa `pillar:capabilities` `score:0.305`
 - [[llms-as-noisy-channels-a-shannon-perspective-on-model-capacity-and-scaling-laws.md]] LLMs as Noisy Channels: A Shannon Perspective on Model Capacity and Scaling Laws `pillar:capabilities` `score:0.395`
@@ -4150,6 +4167,7 @@
 - [[oblivion-resistant-continual-model-merging-via-streaming-subspace-tracking.md]] Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking `pillar:capabilities` `score:0.305`
 - [[occlusion-for-free-detecting-occlusion-from-the-disagreement-between-two-monocul.md]] Occlusion for Free: Detecting Occlusion from the Disagreement Between Two Monocu `pillar:capabilities` `score:0.305`
 - [[offline-semantic-guidance-for-efficient-vision-language-action-policy-distillati.md]] Offline Semantic Guidance for Efficient Vision-Language-Action Policy Distillati `pillar:capabilities` `score:0.395`
+- [[omegaloop-towards-scalable-deep-looping-in-language-models.md]] OmegaLoop: Towards Scalable Deep Looping in Language Models `pillar:capabilities` `score:0.305`
 - [[omegause-officeval-benchmarking-llm-agents-on-long-horizon-office-suite-tasks-wi.md]] OmegaUse-OfficeVal: Benchmarking LLM Agents on Long-Horizon Office-Suite Tasks w `pillar:capabilities` `score:0.48`
 - [[omnigamearena-a-unified-ue5-benchmark-for-vlm-game-agents-with-improvement-dynam.md]] OmniGameArena: A Unified UE5 Benchmark for VLM Game Agents with Improvement Dyna `pillar:capabilities` `score:0.305`
 - [[omninft-modality-wise-omni-diffusion-reinforcement-for-join.md]] OmniNFT: Modality-wise Omni Diffusion Reinforcement for Joint Audio-Video Genera `pillar:capabilities` `score:0.305`
@@ -4310,6 +4328,7 @@
 - [[qubric-co-designing-queries-and-rubrics-for-rl-beyond-verifiable-rewards.md]] QUBRIC: Co-Designing Queries and Rubrics for RL Beyond Verifiable Rewards `pillar:capabilities` `score:0.445`
 - [[qval-cheaply-evaluating-dense-supervision-signals-for-long-horizon-llm-agents.md]] QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents `pillar:capabilities` `score:0.48`
 - [[r-dmesh-video-guided-3d-animation-via-rectified-dynamic-mesh-flow.md]] R-DMesh: Video-Guided 3D Animation via Rectified Dynamic Mesh Flow `pillar:capabilities` `score:0.48`
+- [[r3-rsi-freedom-one-model-three-roles-and-the-ability-to-improve-the-improver.md]] $R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Impr `pillar:capabilities` `score:0.305`
 - [[ranking-aware-prompt-optimization-for-multimodal-clinical-diagnosis.md]] Ranking-Aware Prompt Optimization for Multimodal Clinical Diagnosis `pillar:capabilities` `score:0.305`
 - [[ranking-preserving-coreset-selection-for-efficient-evolutionary-hyperparameter-o.md]] Ranking-Preserving Coreset Selection for Efficient Evolutionary Hyperparameter O `pillar:capabilities` `score:0.255`
 - [[rapid-fredholm-stabilization-of-the-kuramoto-sivashinsky-equation-with-unrestric.md]] Rapid Fredholm stabilization of the Kuramoto--Sivashinsky equation with unrestri `pillar:capabilities` `score:0.305`
@@ -4476,6 +4495,7 @@
 - [[spool-low-latency-streaming-inference-for-hybrid-vision-language-models.md]] Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models `pillar:capabilities` `score:0.305`
 - [[squeezing-capacity-from-multimodal-large-language-models-for-subject-driven-gene.md]] Squeezing Capacity from Multimodal Large Language Models for Subject-driven Gene `pillar:capabilities` `score:0.48`
 - [[statevector-referenced-geometry-survival-of-a-four-qubit-zz-quantum-kernel-on-ib.md]] Statevector-Referenced Geometry Survival of a Four-Qubit ZZ Quantum Kernel on IB `pillar:capabilities` `score:0.375`
+- [[statistical-and-numerical-precision-for-scaling-classical-iqp-training-on-gpus.md]] Statistical and numerical precision for scaling classical IQP training on GPUs `pillar:capabilities` `score:0.305`
 - [[stepquant-when-and-where-errors-matter-in-delta-rule-recurrent-state-quantizatio.md]] STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantizati `pillar:capabilities` `score:0.305`
 - [[stereovlm-binocular-vision-language-models-for-metric-3d-spatial-reasoning.md]] StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning `pillar:capabilities` `score:0.255`
 - [[stranger-things-when-objects-appear-without-their-typical-neighbors.md]] Stranger Things: When Objects Appear Without Their Typical Neighbors `pillar:capabilities` `score:0.305`
@@ -4485,6 +4505,7 @@
 - [[streaming-communication-in-multi-agent-reasoning.md]] Streaming Communication in Multi-Agent Reasoning `pillar:capabilities` `score:0.48`
 - [[stress-testing-efficient-responsible-ai-evaluation-when-compute-savings-change-b.md]] Stress-Testing Efficient Responsible-AI Evaluation: When Compute Savings Change `pillar:capabilities` `score:0.305`
 - [[stride-training-data-attribution-via-sparse-recovery-from-subset-perturbations.md]] STRIDE: Training Data Attribution via Sparse Recovery from Subset Perturbations `pillar:capabilities` `score:0.445`
+- [[stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-of-retrie.md]] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retri `pillar:capabilities` `score:0.305`
 - [[stringqft-a-multiuse-textbook-resource-for-ai-assisted-theoretical-physics.md]] StringQFT: A Multiuse Textbook Resource for AI-Assisted Theoretical Physics `pillar:capabilities` `score:0.305`
 - [[structured-memory-for-edge-language-models-persistent-context-and-corpus-retriev.md]] Structured Memory for Edge Language Models: Persistent Context and Corpus Retrie `pillar:capabilities` `score:0.48`
 - [[structuring-and-tokenizing-distributed-user-interest-context-for-generative-reco.md]] Structuring and Tokenizing Distributed User Interest Context for Generative Reco `pillar:capabilities` `score:0.48`
@@ -4502,6 +4523,7 @@
 - [[susceptible-reservoir-architectures-for-regime-conditional-volatility-forecastin.md]] Susceptible Reservoir Architectures for Regime-Conditional Volatility Forecastin `pillar:capabilities` `score:0.395`
 - [[swarmevolve-latent-agent-swarms-for-evolutionary-discovery-and-optimization.md]] SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization `pillar:capabilities` `score:0.305`
 - [[swe-prime-fewer-trajectories-better-performance.md]] SWE-Prime: Fewer Trajectories, Better Performance `pillar:capabilities` `score:0.305`
+- [[syncstream-implicit-two-view-video-streaming.md]] SyncStream: Implicit Two-View Video Streaming `pillar:capabilities` `score:0.305`
 - [[synthetic-data-generation-framework-for-quality-control-automation-in-gravure-pr.md]] Synthetic data generation framework for quality control automation in gravure pr `pillar:capabilities` `score:0.445`
 - [[system-report-for-ccl25-eval-task-5-new-dataset-and-lora-fine-tuned-qwen25.md]] System Report for CCL25-Eval Task 5: New Dataset and LoRA-Fine-Tuned Qwen2.5 `pillar:capabilities` `score:0.305`
 - [[t2-z-test-time-optimization-of-environment-latents-for-robotic-world-models.md]] T2-z: Test-Time Optimization of Environment Latents for Robotic World Models `pillar:capabilities` `score:0.305`
@@ -4692,6 +4714,7 @@
 - [[when-eyes-betray-ai-social-gaze-consistency-as-a-semantic-cue-for-ai-generated-i.md]] When Eyes Betray AI: Social Gaze Consistency as a Semantic Cue for AI-Generated `pillar:capabilities` `score:0.48`
 - [[when-llms-read-tables-carelessly-measuring-and-reducing-data-referencing-errors.md]] When LLMs Read Tables Carelessly: Measuring and Reducing Data Referencing Errors `pillar:capabilities` `score:0.48`
 - [[when-no-benchmark-exists-validating-comparative-llm-safety.md]] When No Benchmark Exists: Validating Comparative LLM Safety Scoring Without Grou `pillar:capabilities` `score:0.48`
+- [[when-the-model-holds-the-scalpel-breaking-and-locking-llm-alignment-in-weight-sp.md]] When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight S `pillar:capabilities` `score:0.305`
 - [[when-to-align-when-to-predict-a-phase-diagram-for-multimodal-learning.md]] When to Align, When to Predict: A Phase Diagram for Multimodal Learning `pillar:capabilities` `score:0.445`
 - [[when-to-write-and-when-to-suppress-route-specialized-dual-adapters-for-memory-as.md]] When to Write and When to Suppress: Route-Specialized Dual Adapters for Memory-A `pillar:capabilities` `score:0.43`
 - [[where-does-alignment-emerge-and-what-does-it-mean-a-closer-look-at-the-platonic.md]] Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic `pillar:capabilities` `score:0.305`
@@ -4699,6 +4722,7 @@
 - [[where-is-physical-rsi-capability-from-an-observational-scaling-law-of-llm-as-pol.md]] Where is Physical RSI capability from? An Observational Scaling Law of LLM-as-po `pillar:capabilities` `score:0.305`
 - [[where-rounding-happens-matters-rounding-location-alignment-stabilizes-llm-reinfo.md]] Where Rounding Happens Matters: Rounding-Location Alignment Stabilizes LLM Reinf `pillar:capabilities` `score:0.255`
 - [[where-should-i-join-robot-group-joining-via-language-guided-goal-prediction.md]] Where Should I Join? Robot Group Joining via Language-Guided Goal Prediction `pillar:capabilities` `score:0.305`
+- [[where-to-look-gradient-guided-visual-token-allocation-in-vision-language-models.md]] Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models `pillar:capabilities` `score:0.305`
 - [[why-does-deep-learning-generalize-coherent-fitting.md]] Why Does Deep Learning Generalize? Coherent Fitting `pillar:capabilities` `score:0.305`
 - [[why-forget-only-unlearning-needs-memorization.md]] Why Forget-Only Unlearning Needs Memorization `pillar:capabilities` `score:0.305`
 - [[wikiskill-compiling-agent-experience-into-persistent-knowledge-for-skill-evoluti.md]] WikiSkill: Compiling Agent Experience into Persistent Knowledge for Skill Evolut `pillar:capabilities` `score:0.305`
@@ -5117,6 +5141,7 @@
 - [[india-becomes-the-latest-country-to-report-rogue-ai-agent-activity.md]] India becomes the latest country to report rogue AI agent activity `pillar:patterns` `score:0.305`
 - [[india8217s-moengage-bets-that-the-future-of-marketing-is-millions-of-ai-agents.md]] India&#8217;s MoEngage bets that the future of marketing is millions of AI agent `pillar:patterns` `score:0.445`
 - [[india8217s-ringg-gets-backing-from-peak-xv-as-it-pushes-voice-ai-past-the-phone.md]] India&#8217;s Ringg gets backing from Peak XV as it pushes voice AI past the pho `pillar:patterns` `score:0.305`
+- [[indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv.md]] Indian nonprofit asks competition regulator to block Muse on WhatsApp unless riv `pillar:patterns` `score:0.305`
 - [[infiniflowragflow.md]] infiniflow/ragflow `pillar:patterns` `score:0.615`
 - [[inherent-founded-by-deepmind-alumni-says-its-ai-8216teammate8217-just-outperform.md]] Inherent, founded by DeepMind alumni, says its AI &#8216;teammate&#8217; just ou `pillar:patterns` `score:0.305`
 - [[instacart-launches-an-ai-grocery-shopping-assistant-called-clementine.md]] Instacart launches an AI grocery shopping assistant called Clementine `pillar:patterns` `score:0.305`
@@ -5479,6 +5504,7 @@
 - [[show-hn-e2a-open-source-email-gateway-for-ai-ag.md]] Show HN: E2a – Open-source email gateway for AI agents `pillar:patterns` `score:0.33`
 - [[show-hn-echologue-the-private-ai-voice-journal-i-built-for-myself.md]] Show HN: Echologue – the private AI voice journal I built for myself `pillar:patterns` `score:0.295`
 - [[show-hn-ego-lite-why-our-browser-agent-writes-javascript-not-cli-commands.md]] Show HN: Ego lite – why our browser agent writes JavaScript not CLI commands `pillar:patterns` `score:0.33`
+- [[show-hn-endless-focus-music-mixed-with-voices-from-apollo-11-mission-control.md]] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control `pillar:patterns` `score:0.155`
 - [[show-hn-engrim-a-universal-local-first-sqlite-memory-engine-for-ai-clis.md]] Show HN: Engrim – A universal, local-first SQLite memory engine for AI CLIs `pillar:patterns` `score:0.155`
 - [[show-hn-fablecut-a-browser-video-editor-ai-agents-can-drive-zero-deps.md]] Show HN: FableCut – A browser video editor AI agents can drive (zero deps) `pillar:patterns` `score:0.43`
 - [[show-hn-fata-spaced-repetition-to-fight-skill-rot-from-ai-coding.md]] Show HN: Fata – Spaced repetition to fight skill rot from AI coding `pillar:patterns` `score:0.43`
@@ -5891,6 +5917,7 @@
 - [[relaxing-faithfulness-with-intervention-only-causal-discovery.md]] Relaxing Faithfulness with Intervention-Only Causal Discovery `pillar:patterns` `score:0.445`
 - [[reprobridge-building-reproducibility-into-ml-research-artifacts.md]] ReproBridge: Building Reproducibility into ML Research Artifacts `pillar:patterns` `score:0.305`
 - [[revisiting-policy-gradients-for-restricted-policy-classes-e.md]] Revisiting Policy Gradients for Restricted Policy Classes: Escaping Myopic Local `pillar:patterns` `score:0.305`
+- [[scikit-bayes-generative-and-hybrid-semi-naive-bayesian-classifiers-in-python.md]] scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python `pillar:patterns` `score:0.305`
 - [[searchos-v1-towards-robust-open-domain-information-seeking-agent-collaboration.md]] SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration `pillar:patterns` `score:0.48`
 - [[self-building-labs.md]] Self-Building Labs `pillar:patterns` `score:0.255`
 - [[semantic-browsing-controllable-diversity-for-image-generation.md]] Semantic Browsing: Controllable Diversity for Image Generation `pillar:patterns` `score:0.48`
@@ -6363,6 +6390,7 @@
 - [[show-hn-pagecast-publish-markdownhtml-reports-to-cloudflare-pages.md]] Show HN: Pagecast – Publish Markdown/HTML Reports to Cloudflare Pages `pillar:ecosystem` `score:0.295`
 - [[show-hn-papernews-self-hosted-daily-newspaper-pdf-for-your-remarkable.md]] Show HN: Papernews – self-hosted daily newspaper PDF for your reMarkable `pillar:ecosystem` `score:0.26`
 - [[show-hn-personajs-a-vanilla-js-agent-ui-library-with-native-webmcp-mit.md]] Show HN: Persona.js – a vanilla-JS agent UI library with native WebMCP (MIT) `pillar:ecosystem` `score:0.33`
+- [[show-hn-pi-claude-code-and-opencode-plugin-that-switches-when-you-hit-refusals.md]] Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals `pillar:ecosystem` `score:0.305`
 - [[show-hn-placebench-testing-ai-on-opening-and-closing-hours-and-last-trains.md]] Show HN: PlaceBench – Testing AI on opening and closing hours (and last trains) `pillar:ecosystem` `score:0.155`
 - [[show-hn-product-analytics-and-evals-for-agent-sessions-on-your-mcp.md]] Show HN: Product analytics (and evals) for agent sessions on your MCP `pillar:ecosystem` `score:0.33`
 - [[show-hn-script-to-bulk-delete-claude-chats-from-the-web-ui.md]] Show HN: Script to bulk delete Claude chats from the web UI `pillar:ecosystem` `score:0.295`
@@ -6876,6 +6904,7 @@
 - [[databricks-hits-188b-valuation-extending-its-run-as-ai8217s-favorite-second-act.md]] Databricks hits $188B valuation, extending its run as AI&#8217;s favorite second `pillar:business` `score:0.48`
 - [[david-sacks-openai-and-anthropic-dont-need-regulations-to-pace-frontier-models.md]] David Sacks: OpenAI and Anthropic Don't Need Regulations to Pace Frontier Models `pillar:business` `score:0.455`
 - [[deepseek-could-hit-45b-valuation-from-its-first-i.md]] DeepSeek could hit $45B valuation from its first investment round `pillar:business` `score:0.3`
+- [[deepseek-prices-may-be-causing-anthropic-to-influence-government-regulations.md]] DeepSeek prices may be causing Anthropic to influence government regulations `pillar:business` `score:0.505`
 - [[deepseek-reportedly-raises-15b-days-after-us-restrictions.md]] DeepSeek reportedly raises $15B days after US restrictions `pillar:business` `score:0.305`
 - [[dessn-raises-6m-for-its-production-focused-design.md]] Dessn raises $6M for its production focused design tool `pillar:business` `score:0.48`
 - [[di-sukharevopencommit.md]] di-sukharev/opencommit `pillar:business` `score:0.355`

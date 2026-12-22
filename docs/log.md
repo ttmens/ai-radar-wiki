@@ -7593,3 +7593,34 @@
 - create: openai-thinks-8216perplexity8217-could-help-put-a-speed-limit-on-ai-researchers.md
 - create: show-hn-i-built-an-html-tool-that-decodes-hn-comment-history.md
 - create: show-hn-forkscript-algebraic-effects-and-branching-in-a-javascript-vm.md
+
+## [2026-12-23 00:06] sync v3 | 29 new | pillars: {'capabilities': 24, 'patterns': 3, 'business': 1, 'ecosystem': 1}
+- create: atlas-persistent-spatial-memory-for-map-grounded-world-generation.md
+- create: stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-of-retrie.md
+- create: omegaloop-towards-scalable-deep-looping-in-language-models.md
+- create: graph2rule-learning-behavioral-rules-from-transformer-computation-graphs.md
+- create: llm-agents-can-beat-commercial-eda-tool-from-scratch.md
+- create: r3-rsi-freedom-one-model-three-roles-and-the-ability-to-improve-the-improver.md
+- create: syncstream-implicit-two-view-video-streaming.md
+- create: when-the-model-holds-the-scalpel-breaking-and-locking-llm-alignment-in-weight-sp.md
+- create: scikit-bayes-generative-and-hybrid-semi-naive-bayesian-classifiers-in-python.md
+- create: learning-hierarchical-matrix-operators-for-spatially-varying-deconvolution.md
+- create: statistical-and-numerical-precision-for-scaling-classical-iqp-training-on-gpus.md
+- create: where-to-look-gradient-guided-visual-token-allocation-in-vision-language-models.md
+- create: claude-wont-finish-an-xss-audit-on-my-own-website-without-defense-access.md
+- create: ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.md
+- create: deepseek-prices-may-be-causing-anthropic-to-influence-government-regulations.md
+- create: im-canceling-my-anthropic-max-subscription.md
+- create: ask-hn-where-did-you-move-to-from-claude-code.md
+- create: claude-56-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you.md
+- create: anthropic-and-opus-56-safeguards-block-researching-your-own-family-tree.md
+- create: us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-worse.md
+- create: a-language-model-built-by-hand.md
+- create: apple-container-2025.md
+- create: show-hn-pi-claude-code-and-opencode-plugin-that-switches-when-you-hit-refusals.md
+- create: opus-56-blocks-any-research-in-number-theory-and-algebraic-geometry.md
+- create: have-your-muse-talk-to-my-muse-and-we8217ll-get-something-on-the-calendar.md
+- create: are-we-in-the-middle-of-the-next-crypto-war.md
+- create: indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv.md
+- create: show-hn-endless-focus-music-mixed-with-voices-from-apollo-11-mission-control.md
+- create: show-hn-hyvector-a-modern-svg-editor-released-at-the-worst-possible-time.md
