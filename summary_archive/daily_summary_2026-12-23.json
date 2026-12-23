@@ -2,13 +2,20 @@
   "daily_summary": {
     "date": "2026-12-23",
     "headline": "今日 AI 情报 · 2026-12-23",
-    "overview": "今日共采集 29 条情报",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向的核心信号集中在AI Agent。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 信任/合规。",
         "evidence": [
+          {
+            "id": "farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allo",
+            "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and ",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.37731v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
           {
             "id": "llm-agents-can-beat-commercial-eda-tool-from-scratch",
             "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
@@ -22,13 +29,27 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向有新的动态。",
+        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
         "evidence": [
           {
-            "id": "indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv",
-            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp ",
+            "id": "cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+            "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "ai-agents-are-asking-questions-about-their-consciousness",
+            "title": "AI agents are asking questions about their consciousness",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "independent-assessment-of-anthropics-agent-control-and-monitoring-systems",
+            "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Sys",
+            "score": 0.26,
+            "url": "https://news.ycombinator.com/item?id=51019266",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -65,10 +86,17 @@
         "trend": "new"
       }
     ],
-    "narratives": [],
-    "stats": "🤖 技术能力: 24 | 💰 商业趋势: 1 | 🔧 工具生态: 1 | 📱 产品模式: 3",
-    "total_items": 29,
-    "high_value_count": 25,
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日4条情报涉及AI Agent及相关工具生态。典型项目包括：Have your Muse talk to my Muse, and we&#, AI agents are asking questions about the, Arguing about Responsibility: Defeasible。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      }
+    ],
+    "stats": "🤖 技术能力: 41 | 💰 商业趋势: 1 | 📱 产品模式: 9 | 🔧 工具生态: 4",
+    "total_items": 55,
+    "high_value_count": 45,
     "all_today_ids": [
       {
         "id": "claude-wont-finish-an-xss-audit-on-my-own-website-without-defense-access",
@@ -91,6 +119,10 @@
         "label": "Ask HN: Any way we could have an additional, non-AI frontpage?"
       },
       {
+        "id": "mistral-discovery-frontier-ai-in-the-hands-of-scientists",
+        "label": "Mistral Discovery: Frontier AI in the hands of scientists"
+      },
+      {
         "id": "anthropic-and-opus-56-safeguards-block-researching-your-own-family-tree",
         "label": "Anthropic and Opus 5.6 safeguards block researching your own family tree"
       },
@@ -103,8 +135,32 @@
         "label": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
       },
       {
+        "id": "google-got-gemini-back-to-the-frontier",
+        "label": "Google got Gemini back to the frontier"
+      },
+      {
+        "id": "mistral-launching-new-max-tier-18k-in-vibe-usage",
+        "label": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+      },
+      {
         "id": "apple-container-2025",
         "label": "Apple Container (2025)"
+      },
+      {
+        "id": "cloudflares-responsible-ai-page-stops-saying-they-dont-train-llms-on-your-data",
+        "label": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+      },
+      {
+        "id": "anthropics-crypto-notes",
+        "label": "Anthropic's Crypto-Notes"
+      },
+      {
+        "id": "friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+        "label": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+      },
+      {
+        "id": "cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+        "label": "Cognition brings its AI coding agent Devin to iPhone and iPad"
       },
       {
         "id": "have-your-muse-talk-to-my-muse-and-we8217ll-get-something-on-the-calendar",
@@ -119,8 +175,20 @@
         "label": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
       },
       {
+        "id": "ai-agents-are-asking-questions-about-their-consciousness",
+        "label": "AI agents are asking questions about their consciousness"
+      },
+      {
         "id": "indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv",
         "label": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless riv"
+      },
+      {
+        "id": "learning-conditional-and-joint-transmitter-placement-from-city-maps",
+        "label": "Learning Conditional and Joint Transmitter Placement from City Maps"
+      },
+      {
+        "id": "demographic-bias-in-text-to-image-generation-a-cross-model-assessment-of-occupat",
+        "label": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupa"
       },
       {
         "id": "atlas-persistent-spatial-memory-for-map-grounded-world-generation",
@@ -131,12 +199,48 @@
         "label": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retri"
       },
       {
+        "id": "dreg-distributional-registration-for-dynamic-risk-prediction-with-an-unknown-tim",
+        "label": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Ti"
+      },
+      {
         "id": "where-to-look-gradient-guided-visual-token-allocation-in-vision-language-models",
         "label": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models"
       },
       {
+        "id": "voxwm-a-self-evolving-voxel-world-model",
+        "label": "VoxWM: A Self-Evolving Voxel World Model"
+      },
+      {
+        "id": "otla-weighted-layer-alignment-via-optimal-transport-for-model-transfer-across-de",
+        "label": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across D"
+      },
+      {
+        "id": "source-relative-conditioning-for-learning-solution-operators-in-heterogeneous-me",
+        "label": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Me"
+      },
+      {
+        "id": "nested-moe-learning-a-model-family-across-memory-budgets-from-one-pretrained-moe",
+        "label": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained Mo"
+      },
+      {
+        "id": "fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp",
+        "label": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-S"
+      },
+      {
         "id": "when-the-model-holds-the-scalpel-breaking-and-locking-llm-alignment-in-weight-sp",
         "label": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight S"
+      },
+      {
+        "id": "towards-lightweight-federated-distillation-via-post-hoc-out-of-distribution-dete",
+        "label": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Dete"
+      },
+      {
+        "id": "arguing-about-responsibility-defeasible-responsibility-attribution-in-probabilis",
+        "label": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabili"
+      },
+      {
+        "id": "is-holm-correction-the-new-delve-tracing-ai-influence-on-research-design-in-iclr",
+        "label": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in I"
       },
       {
         "id": "omegaloop-towards-scalable-deep-looping-in-language-models",
@@ -155,6 +259,10 @@
         "label": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs"
       },
       {
+        "id": "farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allo",
+        "label": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-All"
+      },
+      {
         "id": "llm-agents-can-beat-commercial-eda-tool-from-scratch",
         "label": "LLM Agents Can Beat Commercial EDA Tool from Scratch"
       },
@@ -171,8 +279,32 @@
         "label": "SyncStream: Implicit Two-View Video Streaming"
       },
       {
+        "id": "my-challenge-to-everyone-making-tla-model-checkers",
+        "label": "My challenge to everyone making TLA+ model checkers"
+      },
+      {
+        "id": "andreessen-horowitz-has-invested-in-nudify-apps-and-sex-chatbots",
+        "label": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots"
+      },
+      {
+        "id": "independent-assessment-of-anthropics-agent-control-and-monitoring-systems",
+        "label": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
+      },
+      {
+        "id": "an-update-on-openais-approach-to-safety-cases",
+        "label": "An update on OpenAI's approach to safety cases"
+      },
+      {
         "id": "a-language-model-built-by-hand",
         "label": "A Language Model Built by Hand"
+      },
+      {
+        "id": "show-hn-a-benchmark-for-libc-stringmemory-functions",
+        "label": "Show HN: A benchmark for Libc string/memory functions"
+      },
+      {
+        "id": "show-hn-freehands-minimal-harness-unleashes-frontier-models-via-code-modes",
+        "label": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes"
       },
       {
         "id": "us-hospitals-are-pushing-ai-nurses-say-it-makes-everything-worse",
@@ -188,6 +320,6 @@
       }
     ],
     "date_bj": "2026-12-23 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-23 00:05:33"
+    "generated_at_bj": "2026-12-23 16:05:12"
   }
 }

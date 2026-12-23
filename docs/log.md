@@ -7624,3 +7624,31 @@
 - create: indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv.md
 - create: show-hn-endless-focus-music-mixed-with-voices-from-apollo-11-mission-control.md
 - create: show-hn-hyvector-a-modern-svg-editor-released-at-the-worst-possible-time.md
+
+## [2026-12-23 16:05] sync v3 | 26 new | pillars: {'capabilities': 17, 'ecosystem': 3, 'patterns': 6}
+- create: nested-moe-learning-a-model-family-across-memory-budgets-from-one-pretrained-moe.md
+- create: demographic-bias-in-text-to-image-generation-a-cross-model-assessment-of-occupat.md
+- create: farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allo.md
+- create: is-holm-correction-the-new-delve-tracing-ai-influence-on-research-design-in-iclr.md
+- create: dreg-distributional-registration-for-dynamic-risk-prediction-with-an-unknown-tim.md
+- create: fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp.md
+- create: voxwm-a-self-evolving-voxel-world-model.md
+- create: learning-conditional-and-joint-transmitter-placement-from-city-maps.md
+- create: source-relative-conditioning-for-learning-solution-operators-in-heterogeneous-me.md
+- create: arguing-about-responsibility-defeasible-responsibility-attribution-in-probabilis.md
+- create: otla-weighted-layer-alignment-via-optimal-transport-for-model-transfer-across-de.md
+- create: towards-lightweight-federated-distillation-via-post-hoc-out-of-distribution-dete.md
+- create: independent-assessment-of-anthropics-agent-control-and-monitoring-systems.md
+- create: cloudflares-responsible-ai-page-stops-saying-they-dont-train-llms-on-your-data.md
+- create: mistral-launching-new-max-tier-18k-in-vibe-usage.md
+- create: google-got-gemini-back-to-the-frontier.md
+- create: mistral-discovery-frontier-ai-in-the-hands-of-scientists.md
+- create: andreessen-horowitz-has-invested-in-nudify-apps-and-sex-chatbots.md
+- create: anthropics-crypto-notes.md
+- create: my-challenge-to-everyone-making-tla-model-checkers.md
+- create: an-update-on-openais-approach-to-safety-cases.md
+- create: friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month.md
+- create: ai-agents-are-asking-questions-about-their-consciousness.md
+- create: cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md
+- create: show-hn-freehands-minimal-harness-unleashes-frontier-models-via-code-modes.md
+- create: show-hn-a-benchmark-for-libc-stringmemory-functions.md

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T00:06:06.099225+08:00",
-  "item_count": 25,
+  "generated_at": "2026-12-23T16:05:47.333929+08:00",
+  "item_count": 45,
   "items": [
     {
       "id": "claude-wont-finish-an-xss-audit-on-my-own-website-without-defense-access",
@@ -59,6 +59,17 @@
       "date": "2026-12-23"
     },
     {
+      "id": "mistral-discovery-frontier-ai-in-the-hands-of-scientists",
+      "label": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51008586",
+      "date": "2026-12-23"
+    },
+    {
       "id": "anthropic-and-opus-56-safeguards-block-researching-your-own-family-tree",
       "label": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
       "summary": "暂无中文摘要",
@@ -92,6 +103,28 @@
       "date": "2026-12-23"
     },
     {
+      "id": "google-got-gemini-back-to-the-frontier",
+      "label": "Google got Gemini back to the frontier",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.425,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51012173",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "mistral-launching-new-max-tier-18k-in-vibe-usage",
+      "label": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51014479",
+      "date": "2026-12-23"
+    },
+    {
       "id": "apple-container-2025",
       "label": "Apple Container (2025)",
       "summary": "暂无中文摘要",
@@ -100,6 +133,50 @@
       "type": "hn",
       "source_type": "hn",
       "url": "https://news.ycombinator.com/item?id=50999318",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "cloudflares-responsible-ai-page-stops-saying-they-dont-train-llms-on-your-data",
+      "label": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "anthropics-crypto-notes",
+      "label": "Anthropic's Crypto-Notes",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51012335",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "label": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "label": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "date": "2026-12-23"
     },
     {
@@ -136,6 +213,17 @@
       "date": "2026-12-23"
     },
     {
+      "id": "ai-agents-are-asking-questions-about-their-consciousness",
+      "label": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "date": "2026-12-23"
+    },
+    {
       "id": "indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv",
       "label": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless riv",
       "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
@@ -144,6 +232,28 @@
       "type": "techcrunch",
       "source_type": "techcrunch",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "learning-conditional-and-joint-transmitter-placement-from-city-maps",
+      "label": "Learning Conditional and Joint Transmitter Placement from City Maps",
+      "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map nee",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37681v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "demographic-bias-in-text-to-image-generation-a-cross-model-assessment-of-occupat",
+      "label": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupa",
+      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37735v1",
       "date": "2026-12-23"
     },
     {
@@ -169,6 +279,17 @@
       "date": "2026-12-23"
     },
     {
+      "id": "dreg-distributional-registration-for-dynamic-risk-prediction-with-an-unknown-tim",
+      "label": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Ti",
+      "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark bio",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37718v1",
+      "date": "2026-12-23"
+    },
+    {
       "id": "where-to-look-gradient-guided-visual-token-allocation-in-vision-language-models",
       "label": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
       "summary": "When the answer may use only $T$ visual tokens, a label-free gradient on a finer view that the answer never sees places those tokens better than uniform resize and better than relative attention. The model answers from two images: a low-resolution view of the whole image ($T/2$ tokens) and one squar",
@@ -180,6 +301,61 @@
       "date": "2026-12-23"
     },
     {
+      "id": "voxwm-a-self-evolving-voxel-world-model",
+      "label": "VoxWM: A Self-Evolving Voxel World Model",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37697v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "otla-weighted-layer-alignment-via-optimal-transport-for-model-transfer-across-de",
+      "label": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across D",
+      "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37670v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "source-relative-conditioning-for-learning-solution-operators-in-heterogeneous-me",
+      "label": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Me",
+      "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the signed displacement fr",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37678v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "nested-moe-learning-a-model-family-across-memory-budgets-from-one-pretrained-moe",
+      "label": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained Mo",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37744v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "fusespec-draft-and-verify-in-parallel-with-a-unified-model-for-efficient-self-sp",
+      "label": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-S",
+      "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a s",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37709v1",
+      "date": "2026-12-23"
+    },
+    {
       "id": "when-the-model-holds-the-scalpel-breaking-and-locking-llm-alignment-in-weight-sp",
       "label": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight S",
       "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox w",
@@ -188,6 +364,39 @@
       "type": "papers",
       "source_type": "papers",
       "url": "http://arxiv.org/abs/2612.35476v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "towards-lightweight-federated-distillation-via-post-hoc-out-of-distribution-dete",
+      "label": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Dete",
+      "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distrib",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37660v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "arguing-about-responsibility-defeasible-responsibility-attribution-in-probabilis",
+      "label": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabili",
+      "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfe",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37674v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "is-holm-correction-the-new-delve-tracing-ai-influence-on-research-design-in-iclr",
+      "label": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in I",
+      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evalu",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37726v1",
       "date": "2026-12-23"
     },
     {
@@ -232,6 +441,17 @@
       "type": "papers",
       "source_type": "papers",
       "url": "http://arxiv.org/abs/2612.35501v1",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "farm-cost-effective-compiler-bug-detection-via-agentic-reasoning-and-cpu-co-allo",
+      "label": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-All",
+      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.37731v1",
       "date": "2026-12-23"
     },
     {
@@ -280,7 +500,7 @@
     }
   ],
   "graph_totals": {
-    "real_nodes": 11747,
-    "edges": 13241
+    "real_nodes": 11773,
+    "edges": 13286
   }
 }
