@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-24 | Total pages: 7396
+> Last updated: 2026-12-24 | Total pages: 7397
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -1408,6 +1408,7 @@
 - [[i-used-claude-code-to-get-a-second-opinion-on-my-mri.md]] I used Claude Code to get a second opinion on my MRI `pillar:capabilities` `score:0.63`
 - [[i-wasnt-allowed-prompting-chatgpt-during-my-chalk-talk-this-is-discrimination-20.md]] I Wasn't Allowed Prompting ChatGPT During My Chalk Talk: This Is Discrimination `pillar:capabilities` `score:0.495`
 - [[i-were-17-id-learn-how-to-build-llms-from-scratch.md]] I were 17, I'd learn how to build LLMs from scratch `pillar:capabilities` `score:0.455`
+- [[i-won-fabraixs-playground-challenge-then-they-asked-for-my-id.md]] I Won Fabraix's Playground Challenge. Then They Asked for My ID `pillar:capabilities` `score:0.205`
 - [[i-wrote-a-ray-tracer-in-brainfuck.md]] I wrote a ray tracer in Brainfuck `pillar:capabilities` `score:0.205`
 - [[ibm-ceo-says-open-weight-models-are-now-good-and-cheap-on-prem.md]] IBM CEO says open weight models are now good and cheap on-prem `pillar:capabilities` `score:0.375`
 - [[icloud-hide-my-email-addresses-will-remain-on-icloudcom.md]] iCloud+ Hide My Email addresses will remain on icloud.com `pillar:capabilities` `score:0.405`

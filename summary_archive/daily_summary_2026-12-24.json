@@ -7,7 +7,7 @@
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent, 安全/漏洞。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：安全/漏洞, AI Agent。",
         "evidence": [
           {
             "id": "busy-agents-act-like-humans-embedding-psychology-experiments-in-ordinary-work",
@@ -85,8 +85,8 @@
         "action": "建议：审查当前产品的安全/信任/合规设计，是否需要升级。这是获取企业客户的关键竞争力。"
       }
     ],
-    "stats": "🤖 技术能力: 26 | 📱 产品模式: 5 | 🔧 工具生态: 1",
-    "total_items": 32,
+    "stats": "🤖 技术能力: 27 | 📱 产品模式: 5 | 🔧 工具生态: 1",
+    "total_items": 33,
     "high_value_count": 24,
     "all_today_ids": [
       {
@@ -206,6 +206,10 @@
         "label": "Making sense of Anthropic's crypto dump"
       },
       {
+        "id": "i-won-fabraixs-playground-challenge-then-they-asked-for-my-id",
+        "label": "I Won Fabraix's Playground Challenge. Then They Asked for My ID"
+      },
+      {
         "id": "show-hn-jade-a-local-first-markdown-workspace-for-humans-and-ai-agents",
         "label": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents"
       },
@@ -219,6 +223,6 @@
       }
     ],
     "date_bj": "2026-12-24 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-24 16:05:24"
+    "generated_at_bj": "2026-12-24 18:02:04"
   }
 }
