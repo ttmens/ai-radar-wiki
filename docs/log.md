@@ -7652,3 +7652,33 @@
 - create: cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md
 - create: show-hn-freehands-minimal-harness-unleashes-frontier-models-via-code-modes.md
 - create: show-hn-a-benchmark-for-libc-stringmemory-functions.md
+
+## [2026-12-24 16:05] sync v3 | 29 new | pillars: {'capabilities': 24, 'ecosystem': 1, 'patterns': 4}
+- create: busy-agents-act-like-humans-embedding-psychology-experiments-in-ordinary-work.md
+- create: mimicnow-full-coverage-large-scale-motion-tracking-in-minutes-via-world-model-cu.md
+- create: helpful-to-the-user-harmless-to-others-a-live-service-benchmark-for-helpful-and.md
+- create: new-record-variational-energy-certificate-for-femoco-via-an-ai-discovered-orbita.md
+- create: timestamp-leakage-in-flow-based-intrusion-detection-datasets-root-cause-prevalen.md
+- create: belief-in-hand-purely-tactile-object-reorientation-from-unknown-initial-poses.md
+- create: desa-delivered-energy-spectral-allocation-for-merging-reinforced-experts.md
+- create: the-harness-one-agent-harness-for-anything-that-acts.md
+- create: characterizing-and-optimizing-llm-serving-on-chiplet-gpus.md
+- create: a-harness-for-evaluating-coding-agents-that-build-surrogate-models.md
+- create: axisymmetry-informed-neural-operators.md
+- create: marlin-recurrent-kv-memory-for-looped-language-models.md
+- create: new-inkling-interaction-model.md
+- create: neon-vs-opus-we-measured-what-benchmarks-cant-tell-you.md
+- create: opus-56-passes-opus-55-as-most-condescending-model.md
+- create: show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models.md
+- create: did-openai-just-ban-codex-from-composing-music-through-code.md
+- create: firecracker-vs-gvisor-for-ai-agent-sandboxes.md
+- create: the-tragedy-of-webrtc.md
+- create: ono-sendai-model-7.md
+- create: i-stand-with-asml.md
+- create: deterministic-gpu-training-and-inference-with-integers-instead-of-floats.md
+- create: air-force-shoots-down-probable-drone-suspected-of-violating-finnish-airspace.md
+- create: inference-engineering-for-decision-models.md
+- create: sam-altman-proposes-a-new-federal-agency-says-ai-safety-8216requires-the-attenti.md
+- create: inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up.md
+- create: palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats.md
+- create: cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hac.md
