@@ -1,253 +1,66 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T18:01:40.651203+08:00",
-  "item_count": 22,
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:02:40.332061+08:00",
+  "item_count": 5,
   "items": [
     {
-      "id": "jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company",
-      "label": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51036170",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "label": "Open-source AI backers are organizing for a Washington fight",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.505,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51027595",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "getting-started-with-open-models",
-      "label": "Getting Started with Open Models",
+      "id": "the-grug-brained-developer-2022",
+      "label": "The Grug Brained Developer (2022)",
       "summary": "暂无中文摘要",
       "pm_score": 0.475,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=50991550",
-      "date": "2026-12-25"
+      "url": "https://news.ycombinator.com/item?id=51049398",
+      "date": "2026-12-26"
     },
     {
-      "id": "a-full-0-click-airdrop-chain-from-a-tls-bug",
-      "label": "A full 0-click AirDrop chain from a TLS bug",
+      "id": "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments",
+      "label": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.425,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "inference-cooperative",
+      "label": "Inference Cooperative",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51043148",
-      "date": "2026-12-25"
+      "url": "https://news.ycombinator.com/item?id=51050669",
+      "date": "2026-12-26"
     },
     {
-      "id": "openai-has-banned-composing-music-in-codex",
-      "label": "OpenAI has banned composing music in Codex",
+      "id": "the-grug-brained-developer",
+      "label": "The Grug Brained Developer",
       "summary": "暂无中文摘要",
-      "pm_score": 0.375,
+      "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51036911",
-      "date": "2026-12-25"
+      "url": "https://news.ycombinator.com/item?id=51049398",
+      "date": "2026-12-26"
     },
     {
-      "id": "a-former-student-tricked-me-for-a-nyt-story-about-ai-he-missed-the-point",
-      "label": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "id": "anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails",
+      "label": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "summary": "暂无中文摘要",
-      "pm_score": 0.355,
+      "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51022204",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "the-ibm-mainframe-how-it-runs-and-why-it-survives-2023",
-      "label": "The IBM mainframe: How it runs and why it survives (2023)",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.355,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51032936",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "label": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "why-tech-made-us-feel-insane-this-year",
-      "label": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "in-defense-of-openai8217s-anti-capitalist-poet-ai-agents",
-      "label": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure",
-      "label": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of suc",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41435v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "at-the-edge-of-medical-understanding-benchmark-for-prediction-and-insight-genera",
-      "label": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Gener",
-      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate seve",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41423v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "looped-weight-space-programming-llm-written-transformers-for-long-algorithmic-re",
-      "label": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic R",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41432v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "learning-to-trade-efficiently-with-financial-world-models",
-      "label": "Learning to Trade Efficiently with Financial World Models",
-      "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream obj",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41421v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "optimal-last-iterate-rates-for-strongly-convex-stochastic-gradient-descent",
-      "label": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
-      "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41420v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "worldshop-training-free-scene-editing-for-interactive-world-models",
-      "label": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging.",
-      "pm_score": 0.305,
-      "pillar": "ecosystem",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41455v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution",
-      "label": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves co",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41428v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "finite-groups-have-no-nontrivial-periodic-automorphism-towers",
-      "label": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
-      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is isomorphic to $G$ fo",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41408v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "rua-r1-scaling-reinforcement-learning-across-heterogeneous-simulators-for-robot",
-      "label": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot",
-      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41437v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "wam-beats-vla-on-most-tasks-in-a-controlled-comparison",
-      "label": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41454v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "strongly-language-centric-causal-world-models",
-      "label": "Strongly Language-Centric Causal World Models",
-      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions:",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41447v1",
-      "date": "2026-12-25"
-    },
-    {
-      "id": "memory-in-the-last-place-stored-records-for-coding-agents-with-a-bounded-net-los",
-      "label": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Lo",
-      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory r",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.41406v1",
-      "date": "2026-12-25"
+      "url": "https://news.ycombinator.com/item?id=51053188",
+      "date": "2026-12-26"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11836,
-    "edges": 13379
+    "real_nodes": 11844,
+    "edges": 13387
   }
 }

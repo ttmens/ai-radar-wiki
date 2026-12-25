@@ -7710,3 +7710,11 @@
 - create: show-hn-a-115-mb-prompt-injection-model-in-typescript-that-runs-in-015ms.md
 
 ## [2026-12-25 18:01] sync v3 | 0 new | pillars: {}
+
+## [2026-12-26 06:02] sync v3 | 7 new | pillars: {'capabilities': 7}
+- create: inference-cooperative.md
+- create: astronauts-conduct-christmas-eve-spacewalk-to-repair-iss.md
+- create: show-hn-rogue-edit-open-weight-language-models-without-using-a-refusal-vector.md
+- create: the-grug-brained-developer-2022.md
+- create: ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments.md
+- create: anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails.md

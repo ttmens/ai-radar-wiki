@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-25 | Total pages: 7423
+> Last updated: 2026-12-26 | Total pages: 7431
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -325,6 +325,7 @@
 - [[anthropic-designed-rattle-to-prevent-ml-research.md]] Anthropic designed Rattle to prevent ML research `pillar:capabilities` `score:0.405`
 - [[anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek.md]] Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek `pillar:capabilities` `score:0.305`
 - [[anthropic-employee-claims-general-proof-of-the-riemann-hypothesis-pdf.md]] Anthropic employee claims general proof of the Riemann Hypothesis [pdf] `pillar:capabilities` `score:0.505`
+- [[anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails.md]] Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails `pillar:capabilities` `score:0.305`
 - [[anthropic-gamma-and-clay-share-what-happens-when-enterprises-actually-deploy-ai.md]] Anthropic, Gamma, and Clay share what happens when enterprises actually deploy A `pillar:capabilities` `score:0.305`
 - [[anthropic-gets-its-first-court-win-over-the-pentagons-supply-chain-risk-label.md]] Anthropic gets its first court win over the Pentagon’s supply-chain risk label `pillar:capabilities` `score:0.305`
 - [[anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis.md]] Anthropic has made a major breakthrough in theoretical cryptanalysis `pillar:capabilities` `score:0.505`
@@ -449,6 +450,7 @@
 - [[ask-hn-anthropic-is-accusing-my-company-of-distilling-how-can-i-prove-im-not.md]] Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not? `pillar:capabilities` `score:0.425`
 - [[ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.md]] Ask HN: Any way we could have an additional, non-AI frontpage? `pillar:capabilities` `score:0.505`
 - [[ask-hn-cad-for-wood-working-with-llm-support.md]] Ask HN: CAD for wood working with LLM support? `pillar:capabilities` `score:0.305`
+- [[ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments.md]] Ask HN: Does Anthropic use opted-out Claude traces to build RL environments? `pillar:capabilities` `score:0.425`
 - [[ask-hn-has-anyone-replaced-claudegpt-with-a-local-model-for-daily-coding.md]] Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding? `pillar:capabilities` `score:0.68`
 - [[ask-hn-how-can-one-help-improve-open-models.md]] Ask HN: How can one help improve open models? `pillar:capabilities` `score:0.355`
 - [[ask-hn-how-do-you-deal-with-ai-anxiety.md]] Ask HN: How do you deal with AI anxiety? `pillar:capabilities` `score:0.375`
@@ -470,6 +472,7 @@
 - [[astra-for-coding-why-are-we-doing-this-again.md]] Astra for Coding: Why Are We Doing This Again? `pillar:capabilities` `score:0.425`
 - [[astro-spiral-greatest-car-stunt-was-also-first-computer-modeled-stunt.md]] Astro Spiral: Greatest Car Stunt Was Also First Computer-Modeled Stunt `pillar:capabilities` `score:0.155`
 - [[astroforge-is-putting-ai-in-command-of-its-next-spacecraft.md]] AstroForge is putting AI in command of its next spacecraft `pillar:capabilities` `score:0.305`
+- [[astronauts-conduct-christmas-eve-spacewalk-to-repair-iss.md]] Astronauts conduct Christmas Eve spacewalk to repair ISS `pillar:capabilities` `score:0.155`
 - [[astronauts-on-iss-told-to-shelter-as-repairs-under-way-to-fix-air-leaks.md]] Astronauts on ISS told to shelter as repairs under way to fix air leaks `pillar:capabilities` `score:0.355`
 - [[asymmetric-quantization-near-lossless-retrieval-with-97-storage-reduction.md]] Asymmetric Quantization: Near-Lossless Retrieval with 97% Storage Reduction `pillar:capabilities` `score:0.465`
 - [[at-meta-connect-the-company8217s-smart-glasses-were-everywhere.md]] At Meta Connect, the company&#8217;s smart glasses were everywhere `pillar:capabilities` `score:0.305`
@@ -1456,6 +1459,7 @@
 - [[indra-ocr-a-1m-parameter-ocr-model-that-reads-49-pages-per-second-on-cpu.md]] Indra OCR: a 1M-parameter OCR model that reads 49 pages per second on CPU `pillar:capabilities` `score:0.155`
 - [[industrial-next-wants-factory-robots-to-switch-tasks-in-minutes-not-weeks.md]] Industrial Next wants factory robots to switch tasks in minutes, not weeks `pillar:capabilities` `score:0.305`
 - [[inertia-1-an-open-exploration-to-a-unified-motion-foundation-model.md]] Inertia-1: An Open Exploration to a Unified Motion Foundation Model `pillar:capabilities` `score:0.295`
+- [[inference-cooperative.md]] Inference Cooperative `pillar:capabilities` `score:0.405`
 - [[inference-cost-at-scale-with-napkin-math.md]] Inference cost at scale with napkin math `pillar:capabilities` `score:0.38`
 - [[inference-engineering-for-decision-models.md]] Inference engineering for decision models `pillar:capabilities` `score:0.255`
 - [[inference-optimization-for-mimo-v25-pushing-hybrid-swa-efficiency-to-the-limit.md]] Inference Optimization for MiMo v2.5: Pushing Hybrid SWA Efficiency to the Limit `pillar:capabilities` `score:0.43`
@@ -2418,6 +2422,7 @@
 - [[senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republi.md]] Senator Hawley introduces a data center moratorium bill, the first from a Republ `pillar:capabilities` `score:0.305`
 - [[senior-swe-bench-open-source-benchmark-that-assesses-agents-as-senior-engineers.md]] Senior SWE-Bench: open-source benchmark that assesses agents as senior engineers `pillar:capabilities` `score:0.48`
 - [[serbia-just-elected-the-worlds-brainiest-parliament.md]] Serbia just elected the world's brainiest parliament `pillar:capabilities` `score:0.505`
+- [[series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh.md]] Series of failures caused measles epidemic, killed more than 1400 in Bangladesh `pillar:capabilities` `score:0.155`
 - [[serving-glm-53-at-6078-toks-across-two-nvidia-dgx-stations-with-vllm.md]] Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM `pillar:capabilities` `score:0.255`
 - [[setting-up-your-spare-mac-for-claude-code-to-control-a-step-by-step-guide.md]] Setting up your spare Mac for Claude Code to control, a step-by-step guide `pillar:capabilities` `score:0.515`
 - [[seven-new-models-at-scalable-price-performance.md]] Seven new models at scalable price-performance `pillar:capabilities` `score:0.505`
@@ -2685,6 +2690,7 @@
 - [[show-hn-replaya-self-hosted-browser-session-replay-with-live-tailing.md]] Show HN: RePlaya – self-hosted browser session replay with live tailing `pillar:capabilities` `score:0.365`
 - [[show-hn-reproducibility-benchmark-a-risk-quantitative-model.md]] Show HN: Reproducibility Benchmark a Risk Quantitative Model `pillar:capabilities` `score:0.33`
 - [[show-hn-reviving-my-2001-college-band-with-ai.md]] Show HN: Reviving my 2001 college band with AI `pillar:capabilities` `score:0.43`
+- [[show-hn-rogue-edit-open-weight-language-models-without-using-a-refusal-vector.md]] Show HN: Rogue – Edit open-weight language models without using a refusal vector `pillar:capabilities` `score:0.155`
 - [[show-hn-running-a-vision-model-on-every-screenshot-on-device.md]] Show HN: Running a vision model on every screenshot on-device `pillar:capabilities` `score:0.33`
 - [[show-hn-running-prismmls-bonsai-inside-dram-by-breaking-ddr4-timing-rules.md]] Show HN: Running PrismML's Bonsai inside DRAM by breaking DDR4 timing rules `pillar:capabilities` `score:0.295`
 - [[show-hn-rust-agent-with-an-inkling-2-mini-inference-engine-for-apple-silicon.md]] Show HN: Rust agent with an Inkling 2 Mini inference engine for Apple Silicon `pillar:capabilities` `score:0.155`
@@ -2961,6 +2967,8 @@
 - [[the-gemini-app-is-now-available-for-windows.md]] The Gemini app is now available for Windows `pillar:capabilities` `score:0.155`
 - [[the-greatest-shot-in-television-james-burke-had-o.md]] The Greatest Shot in Television: James Burke Had One Chance to Nail This Scene `pillar:capabilities` `score:0.155`
 - [[the-group-chat-where-your-ai-talks-behind-your-back.md]] The group chat where your AI talks behind your back `pillar:capabilities` `score:0.255`
+- [[the-grug-brained-developer-2022.md]] The Grug Brained Developer (2022) `pillar:capabilities` `score:0.475`
+- [[the-grug-brained-developer.md]] The Grug Brained Developer `pillar:capabilities` `score:0.405`
 - [[the-hacker-sent-by-anthropic-to-calm-the-governments-nerves-about-ai-safety.md]] The hacker sent by Anthropic to calm the government's nerves about AI safety `pillar:capabilities` `score:0.48`
 - [[the-hallucinogenic-mushroom-that-contains-no-known-psychedelic.md]] The hallucinogenic mushroom that contains no known psychedelic `pillar:capabilities` `score:0.295`
 - [[the-hinge-for-apple8217s-new-foldable-phone-was-built-with-ai.md]] The hinge for Apple&#8217;s new foldable phone was built with AI `pillar:capabilities` `score:0.305`

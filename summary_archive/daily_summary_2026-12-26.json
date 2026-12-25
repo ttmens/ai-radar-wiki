@@ -1,0 +1,64 @@
+{
+  "daily_summary": {
+    "date": "2026-12-26",
+    "headline": "今日 AI 情报 · 2026-12-26",
+    "overview": "今日共采集 8 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "the-grug-brained-developer-2022",
+            "title": "The Grug Brained Developer (2022)",
+            "score": 0.47,
+            "url": "https://news.ycombinator.com/item?id=51049398",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 8",
+    "total_items": 8,
+    "high_value_count": 5,
+    "all_today_ids": [
+      {
+        "id": "the-grug-brained-developer-2022",
+        "label": "The Grug Brained Developer (2022)"
+      },
+      {
+        "id": "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments",
+        "label": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+      },
+      {
+        "id": "inference-cooperative",
+        "label": "Inference Cooperative"
+      },
+      {
+        "id": "the-grug-brained-developer",
+        "label": "The Grug Brained Developer"
+      },
+      {
+        "id": "anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails",
+        "label": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+      },
+      {
+        "id": "astronauts-conduct-christmas-eve-spacewalk-to-repair-iss",
+        "label": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+      },
+      {
+        "id": "series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh",
+        "label": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh"
+      },
+      {
+        "id": "show-hn-rogue-edit-open-weight-language-models-without-using-a-refusal-vector",
+        "label": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
+      }
+    ],
+    "date_bj": "2026-12-26 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-26 06:02:07"
+  }
+}

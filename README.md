@@ -5,7 +5,7 @@
 [![Graph](https://img.shields.io/badge/📊_Knowledge_Graph-Live-blue)](https://ttmens.github.io/ai-radar-wiki/graph.html)
 [![Update](https://img.shields.io/badge/🔄_Every_6h-green)]()
 [![RSS](https://img.shields.io/badge/📡_RSS_Feed-orange)](https://ttmens.github.io/ai-radar-wiki/feed.xml)
-[![Chinese](https://img.shields.io/badge/🇨🇳_5014_中文摘要-red)]()
+[![Chinese](https://img.shields.io/badge/🇨🇳_5022_中文摘要-red)]()
 
 ---
 
@@ -13,16 +13,16 @@
 
 | 指标 | 数值 |
 |------|------|
-| 总节点 | 11890 |
-| 总边 | 13379 |
-| 中文摘要 | 5014 (42%) |
-| 最后更新 | 2026-12-25 18:01 |
+| 总节点 | 11898 |
+| 总边 | 13387 |
+| 中文摘要 | 5022 (42%) |
+| 最后更新 | 2026-12-26 06:02 |
 
 ### 四支柱分布
 
 | 支柱 | 节点数 | 说明 |
 |------|--------|------|
-| 🤖 技术能力 | 8272 | 新模型、算法、技术突破 |
+| 🤖 技术能力 | 8280 | 新模型、算法、技术突破 |
 | 📱 产品模式 | 1764 | 交互方式、工作流、AI 应用 |
 | 🔧 工具生态 | 1030 | 框架、SDK、库、平台 |
 | 💰 商业动态 | 824 | 融资、产品发布、市场 |
@@ -42,4 +42,4 @@
 
 ---
 
-*AI Radar Explorer v3 · Self-evolving Knowledge Graph · Last updated: 2026-12-25 18:01*
+*AI Radar Explorer v3 · Self-evolving Knowledge Graph · Last updated: 2026-12-26 06:02*
