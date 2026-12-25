@@ -1,27 +1,20 @@
 {
   "daily_summary": {
-    "date": "2026-12-24",
-    "headline": "今日 AI 情报 · 2026-12-24",
+    "date": "2026-12-25",
+    "headline": "今日 AI 情报 · 2026-12-25",
     "overview": "AI Agent 工具链与协作流程快速成熟",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：安全/漏洞, AI Agent。",
+        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
         "evidence": [
           {
-            "id": "busy-agents-act-like-humans-embedding-psychology-experiments-in-ordinary-work",
-            "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordin",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.39769v1",
-            "reason": "里程碑式进展"
-          },
-          {
-            "id": "a-harness-for-evaluating-coding-agents-that-build-surrogate-models",
-            "title": "A harness for evaluating coding agents that build surrogate models",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.39727v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company",
+            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51036170",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
@@ -29,27 +22,27 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向的核心信号集中在AI Agent。",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
         "evidence": [
           {
-            "id": "firecracker-vs-gvisor-for-ai-agent-sandboxes",
-            "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-            "score": 0.35,
-            "url": "https://news.ycombinator.com/item?id=51028083",
+            "id": "in-defense-of-openai8217s-anti-capitalist-poet-ai-agents",
+            "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-            "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+            "id": "ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure",
+            "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea ",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-            "reason": "里程碑式进展"
+            "url": "http://arxiv.org/abs/2612.41435v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           },
           {
-            "id": "the-harness-one-agent-harness-for-anything-that-acts",
-            "title": "The Harness: One Agent Harness for Anything that Acts",
+            "id": "memory-in-the-last-place-stored-records-for-coding-agents-with-a-bounded-net-los",
+            "title": "Memory in the Last Place: Stored Records for Coding Agents with a Boun",
             "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.39739v1",
+            "url": "http://arxiv.org/abs/2612.41406v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -61,10 +54,10 @@
         "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "mimicnow-full-coverage-large-scale-motion-tracking-in-minutes-via-world-model-cu",
-            "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via Wo",
+            "id": "worldshop-training-free-scene-editing-for-interactive-world-models",
+            "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
             "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.39768v1",
+            "url": "http://arxiv.org/abs/2612.41455v1",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -74,155 +67,121 @@
     "narratives": [
       {
         "title": "AI Agent 工具链与协作流程快速成熟",
-        "body": "今日4条情报涉及AI Agent及相关工具生态。典型项目包括：Firecracker vs. GVisor for AI Agent Sand, Inside Anthropic, AI agents run the show, New Record Variational Energy Certificat。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：In defense of OpenAI&#8217;s anti-capita, Ramulus: A Multi-Agent System for Sustai。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
         "type": "paradigm_shift",
         "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
-      },
-      {
-        "title": "AI安全与信任正成为规模化部署的关键挑战",
-        "body": "今日4条情报涉及AI安全与信任议题。关键事件包括：Sam Altman proposes a new federal agency, Palo Alto Networks to acquire Terra Secu, Cloudflare reports 3,000% jump in cybera。具体信号：安全漏洞。安全已从技术问题升级为企业级AI采购的核心决策因素。PM需要在产品设计中将安全/合规作为一等公民。",
-        "type": "bottleneck",
-        "action": "建议：审查当前产品的安全/信任/合规设计，是否需要升级。这是获取企业客户的关键竞争力。"
       }
     ],
-    "stats": "🤖 技术能力: 27 | 📱 产品模式: 5 | 🔧 工具生态: 1",
-    "total_items": 33,
-    "high_value_count": 24,
+    "stats": "🤖 技术能力: 19 | 📱 产品模式: 6 | 🔧 工具生态: 1",
+    "total_items": 26,
+    "high_value_count": 22,
     "all_today_ids": [
       {
-        "id": "air-force-shoots-down-probable-drone-suspected-of-violating-finnish-airspace",
-        "label": "Air Force shoots down probable drone suspected of violating Finnish airspace"
+        "id": "jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company",
+        "label": "Jensen Huang says Nvidia will now be a frontier AI model company"
       },
       {
-        "id": "opus-56-passes-opus-55-as-most-condescending-model",
-        "label": "Opus 5.6 passes Opus 5.5 as most condescending model"
+        "id": "open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "label": "Open-source AI backers are organizing for a Washington fight"
       },
       {
-        "id": "show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models",
-        "label": "Show HN: Tracking HN sentiment on AI labs and their models"
+        "id": "getting-started-with-open-models",
+        "label": "Getting Started with Open Models"
       },
       {
-        "id": "i-stand-with-asml",
-        "label": "I Stand with ASML"
+        "id": "a-full-0-click-airdrop-chain-from-a-tls-bug",
+        "label": "A full 0-click AirDrop chain from a TLS bug"
       },
       {
-        "id": "neon-vs-opus-we-measured-what-benchmarks-cant-tell-you",
-        "label": "Neon vs. Opus: we measured what benchmarks can't tell you"
+        "id": "openai-has-banned-composing-music-in-codex",
+        "label": "OpenAI has banned composing music in Codex"
       },
       {
-        "id": "firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "label": "Firecracker vs. GVisor for AI Agent Sandboxes"
+        "id": "a-former-student-tricked-me-for-a-nyt-story-about-ai-he-missed-the-point",
+        "label": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
       },
       {
-        "id": "claude-56-kills-guaranteed-json-outputs-and-bills-you-when-it-fails",
-        "label": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
+        "id": "the-ibm-mainframe-how-it-runs-and-why-it-survives-2023",
+        "label": "The IBM mainframe: How it runs and why it survives (2023)"
       },
       {
-        "id": "the-tragedy-of-webrtc",
-        "label": "The Tragedy of WebRTC"
+        "id": "popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+        "label": "Popular to-do app Things now works with ChatGPT and Claude"
       },
       {
-        "id": "sam-altman-proposes-a-new-federal-agency-says-ai-safety-8216requires-the-attenti",
-        "label": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the att"
+        "id": "why-tech-made-us-feel-insane-this-year",
+        "label": "Why tech made us feel insane this year"
       },
       {
-        "id": "palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
-        "label": "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+        "id": "in-defense-of-openai8217s-anti-capitalist-poet-ai-agents",
+        "label": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents"
       },
       {
-        "id": "cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hac",
-        "label": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI h"
+        "id": "ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure",
+        "label": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
       },
       {
-        "id": "inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-        "label": "Inside Anthropic, AI agents run the show and humans try to catch up"
+        "id": "at-the-edge-of-medical-understanding-benchmark-for-prediction-and-insight-genera",
+        "label": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Gener"
       },
       {
-        "id": "the-harness-one-agent-harness-for-anything-that-acts",
-        "label": "The Harness: One Agent Harness for Anything that Acts"
+        "id": "looped-weight-space-programming-llm-written-transformers-for-long-algorithmic-re",
+        "label": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic R"
       },
       {
-        "id": "helpful-to-the-user-harmless-to-others-a-live-service-benchmark-for-helpful-and",
-        "label": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful an"
+        "id": "learning-to-trade-efficiently-with-financial-world-models",
+        "label": "Learning to Trade Efficiently with Financial World Models"
       },
       {
-        "id": "belief-in-hand-purely-tactile-object-reorientation-from-unknown-initial-poses",
-        "label": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses"
+        "id": "optimal-last-iterate-rates-for-strongly-convex-stochastic-gradient-descent",
+        "label": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent"
       },
       {
-        "id": "busy-agents-act-like-humans-embedding-psychology-experiments-in-ordinary-work",
-        "label": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work"
+        "id": "worldshop-training-free-scene-editing-for-interactive-world-models",
+        "label": "WorldShop: Training-Free Scene Editing for Interactive World Models"
       },
       {
-        "id": "a-harness-for-evaluating-coding-agents-that-build-surrogate-models",
-        "label": "A harness for evaluating coding agents that build surrogate models"
+        "id": "mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution",
+        "label": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
       },
       {
-        "id": "desa-delivered-energy-spectral-allocation-for-merging-reinforced-experts",
-        "label": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts"
+        "id": "finite-groups-have-no-nontrivial-periodic-automorphism-towers",
+        "label": "Finite Groups have no Nontrivial Periodic Automorphism Towers"
       },
       {
-        "id": "axisymmetry-informed-neural-operators",
-        "label": "Axisymmetry-informed Neural Operators"
+        "id": "rua-r1-scaling-reinforcement-learning-across-heterogeneous-simulators-for-robot",
+        "label": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot"
       },
       {
-        "id": "new-record-variational-energy-certificate-for-femoco-via-an-ai-discovered-orbita",
-        "label": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbita"
+        "id": "wam-beats-vla-on-most-tasks-in-a-controlled-comparison",
+        "label": "WAM Beats VLA on Most Tasks in a Controlled Comparison"
       },
       {
-        "id": "mimicnow-full-coverage-large-scale-motion-tracking-in-minutes-via-world-model-cu",
-        "label": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model"
+        "id": "strongly-language-centric-causal-world-models",
+        "label": "Strongly Language-Centric Causal World Models"
       },
       {
-        "id": "marlin-recurrent-kv-memory-for-looped-language-models",
-        "label": "Marlin: Recurrent KV Memory for Looped Language Models"
+        "id": "memory-in-the-last-place-stored-records-for-coding-agents-with-a-bounded-net-los",
+        "label": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Lo"
       },
       {
-        "id": "timestamp-leakage-in-flow-based-intrusion-detection-datasets-root-cause-prevalen",
-        "label": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Preval"
+        "id": "white-tailed-deer-glow-under-uv-light-generating-photoluminescence",
+        "label": "White-tailed deer glow under UV light, generating photoluminescence"
       },
       {
-        "id": "characterizing-and-optimizing-llm-serving-on-chiplet-gpus",
-        "label": "Characterizing and Optimizing LLM Serving on Chiplet GPUs"
+        "id": "community-sans-an-average-of-crowdsourced-handwriting",
+        "label": "Community Sans: an average of crowdsourced handwriting"
       },
       {
-        "id": "show-hn-inferrax-rust-and-metal-41-llm-engine-running-95b-moe-in-23-gib",
-        "label": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+        "id": "show-hn-a-115-mb-prompt-injection-model-in-typescript-that-runs-in-015ms",
+        "label": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms"
       },
       {
-        "id": "ono-sendai-model-7",
-        "label": "Ono-Sendai Model 7"
-      },
-      {
-        "id": "inference-engineering-for-decision-models",
-        "label": "Inference engineering for decision models"
-      },
-      {
-        "id": "did-openai-just-ban-codex-from-composing-music-through-code",
-        "label": "Did OpenAI just ban Codex from composing music through code?"
-      },
-      {
-        "id": "making-sense-of-anthropics-crypto-dump",
-        "label": "Making sense of Anthropic's crypto dump"
-      },
-      {
-        "id": "i-won-fabraixs-playground-challenge-then-they-asked-for-my-id",
-        "label": "I Won Fabraix's Playground Challenge. Then They Asked for My ID"
-      },
-      {
-        "id": "show-hn-jade-a-local-first-markdown-workspace-for-humans-and-ai-agents",
-        "label": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents"
-      },
-      {
-        "id": "new-inkling-interaction-model",
-        "label": "New Inkling Interaction Model"
-      },
-      {
-        "id": "deterministic-gpu-training-and-inference-with-integers-instead-of-floats",
-        "label": "Deterministic GPU training and inference with integers instead of floats"
+        "id": "local-daily-drivers-qwen-4-35b-a3b-and-muse-glimmer-15",
+        "label": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5"
       }
     ],
-    "date_bj": "2026-12-24 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-24 18:02:04"
+    "date_bj": "2026-12-25 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-25 16:04:14"
   }
 }

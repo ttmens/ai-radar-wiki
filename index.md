@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-24 | Total pages: 7397
+> Last updated: 2026-12-25 | Total pages: 7423
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -65,6 +65,8 @@
 - [[a-eureka-machine-that-thinks-like-nature-and-explores-what-ai-cannot.md]] A Eureka machine that thinks like nature and explores what AI cannot `pillar:capabilities` `score:0.395`
 - [[a-failed-experiment-in-laptop-cooling-2025.md]] A failed experiment in laptop cooling (2025) `pillar:capabilities` `score:0.305`
 - [[a-failed-experiment-in-laptop-cooling.md]] A failed experiment in laptop cooling `pillar:capabilities` `score:0.205`
+- [[a-former-student-tricked-me-for-a-nyt-story-about-ai-he-missed-the-point.md]] A Former Student Tricked Me for a NYT Story About AI. He Missed the Point `pillar:capabilities` `score:0.355`
+- [[a-full-0-click-airdrop-chain-from-a-tls-bug.md]] A full 0-click AirDrop chain from a TLS bug `pillar:capabilities` `score:0.405`
 - [[a-general-goal-conditioned-minecraft-model.md]] A General Goal-Conditioned Minecraft Model `pillar:capabilities` `score:0.295`
 - [[a-global-workspace-in-language-models.md]] A global workspace in language models `pillar:capabilities` `score:0.495`
 - [[a-heap-overflow-and-sso-misconfiguration-to-compromise-openai-internal-repos.md]] A heap overflow and SSO misconfiguration to compromise OpenAI internal repos `pillar:capabilities` `score:0.425`
@@ -1088,6 +1090,7 @@
 - [[get-hands-on-the-full-lineup-of-interactive-roundtables-at-techcrunch-disrupt-20.md]] Get hands-on: The full lineup of interactive roundtables at TechCrunch Disrupt 2 `pillar:capabilities` `score:0.305`
 - [[getting-50-gbs-back-from-the-apple-neural-engine.md]] Getting 50 GB/S Back from the Apple Neural Engine `pillar:capabilities` `score:0.255`
 - [[getting-old-java-phones-online-again.md]] Getting old Java phones online again `pillar:capabilities` `score:0.355`
+- [[getting-started-with-open-models.md]] Getting Started with Open Models `pillar:capabilities` `score:0.475`
 - [[getting-the-most-out-of-opus-55-in-claude-and-claude-code.md]] Getting the most out of Opus 5.5 in Claude and Claude Code `pillar:capabilities` `score:0.255`
 - [[ggml-v100.md]] Ggml v1.0.0 `pillar:capabilities` `score:0.355`
 - [[gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims.md]] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims `pillar:capabilities` `score:0.405`
@@ -1533,6 +1536,7 @@
 - [[jensen-huang-reportedly-engaged-a-pr-firm-with-a-history-of-handling-high-profil.md]] Jensen Huang reportedly engaged a PR firm with a history of handling  high-profi `pillar:capabilities` `score:0.305`
 - [[jensen-huang-said-to-have-had-relationship-with-executive-who-reports-to-him.md]] Jensen Huang said to have had relationship with executive who reports to him `pillar:capabilities` `score:0.455`
 - [[jensen-huang-says-he-would-be-8216honored8217-if-allowed-to-return-as-nvidia-ceo.md]] Jensen Huang says he would be &#8216;honored&#8217; if allowed to return as Nvid `pillar:capabilities` `score:0.305`
+- [[jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company.md]] Jensen Huang says Nvidia will now be a frontier AI model company `pillar:capabilities` `score:0.505`
 - [[jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as.md]] Jensen Huang scheduled to testify next week in Senate following reinstatement as `pillar:capabilities` `score:0.305`
 - [[jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy.md]] Jensen Huang still thinks a succession plan creates unnecessary hierarchy `pillar:capabilities` `score:0.305`
 - [[jensen-huang-third-affair-allegations-revealed.md]] Jensen Huang Third Affair Allegations Revealed `pillar:capabilities` `score:0.155`
@@ -1672,6 +1676,7 @@
 - [[llms-play-zachtronics-tis-100.md]] LLMs Play Zachtronics' TIS-100 `pillar:capabilities` `score:0.205`
 - [[llms-reward-expertise.md]] LLMs reward expertise `pillar:capabilities` `score:0.305`
 - [[local-cpu-friendly-high-quality-tts-text-to-speech-with-kokoro.md]] Local, CPU-Friendly, High-Quality TTS (Text-to-Speech) with Kokoro `pillar:capabilities` `score:0.515`
+- [[local-daily-drivers-qwen-4-35b-a3b-and-muse-glimmer-15.md]] Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5 `pillar:capabilities` `score:0.155`
 - [[local-llm-development-is-here.md]] Local LLM development is here? `pillar:capabilities` `score:0.455`
 - [[local-models-are-good-enough-now.md]] Local models are good enough now `pillar:capabilities` `score:0.425`
 - [[longcat-20-a-large-scale-moe-model-with-16t-total-and-48b-active.md]] LongCat-2.0, a large-scale MoE model with 1.6T total and 48B Active `pillar:capabilities` `score:0.38`
@@ -2010,6 +2015,7 @@
 - [[open-oscar-server-open-source-server-compatible-with-aim-and-icq-clients.md]] Open Oscar Server: open-source server compatible with AIM and ICQ clients `pillar:capabilities` `score:0.155`
 - [[open-source-30-mb-go-alternative-to-openai-skydive.md]] Open-source ~30 MB Go alternative to OpenAI Skydive `pillar:capabilities` `score:0.255`
 - [[open-source-ai-and-open-models-reading-list.md]] Open-source AI and open models reading list `pillar:capabilities` `score:0.205`
+- [[open-source-ai-backers-are-organizing-for-a-washington-fight.md]] Open-source AI backers are organizing for a Washington fight `pillar:capabilities` `score:0.505`
 - [[open-source-hf-communications-for-remote-communities-and-experimenters.md]] Open-Source HF Communications for Remote Communities and Experimenters `pillar:capabilities` `score:0.205`
 - [[openai-acquires-odessia-travel-startup-created-by-sonder-founder.md]] OpenAI acquires Odessia, travel startup created by Sonder founder `pillar:capabilities` `score:0.305`
 - [[openai-acquires-startup-orchestra-bio-to-beef-up-its-biotech-business.md]] OpenAI acquires startup Orchestra Bio⁠ to beef up its biotech business `pillar:capabilities` `score:0.305`
@@ -2046,6 +2052,7 @@
 - [[openai-frontier-models-and-codex-are-now-available-on-aws.md]] OpenAI frontier models and Codex are now available on AWS `pillar:capabilities` `score:0.565`
 - [[openai-gpt-56-sol-price-reduction-until-at-least-nov-21.md]] OpenAI: GPT 5.6 Sol price reduction (until at least Nov 21) `pillar:capabilities` `score:0.455`
 - [[openai-gpt6-astra-breaks-enigma-message-that-has-resisted-solution-since-2005.md]] OpenAI GPT–6 Astra breaks Enigma message that has resisted solution since 2005 `pillar:capabilities` `score:0.455`
+- [[openai-has-banned-composing-music-in-codex.md]] OpenAI has banned composing music in Codex `pillar:capabilities` `score:0.375`
 - [[openai-have-no-mathematicians-capable-of-understanding-what-they-put-out.md]] OpenAI have no mathematicians capable of understanding what they put out `pillar:capabilities` `score:0.155`
 - [[openai-is-already-trying-to-shape-the-2028-election.md]] OpenAI is already trying to shape the 2028 election `pillar:capabilities` `score:0.305`
 - [[openai-is-bringing-on-some-big-guns-in-the-lead-up-to-its-ipo.md]] OpenAI is bringing on some big guns in the lead-up to its IPO `pillar:capabilities` `score:0.515`
@@ -2430,6 +2437,7 @@
 - [[show-hn-1079-toks-on-one-rtx-3090-with-mistral-5-nano-95b.md]] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) `pillar:capabilities` `score:0.405`
 - [[show-hn-15000-hn-recommended-books-100-ai-insights-per-book.md]] Show HN: 15,000 HN-recommended books, 100 AI insights per book `pillar:capabilities` `score:0.155`
 - [[show-hn-500-clocks-in-one-63-mb-html-file-by-opus-55.md]] Show HN: 500 clocks in one 6.3 MB HTML file by Opus 5.5 `pillar:capabilities` `score:0.205`
+- [[show-hn-a-115-mb-prompt-injection-model-in-typescript-that-runs-in-015ms.md]] Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms `pillar:capabilities` `score:0.155`
 - [[show-hn-a-benchmark-for-libc-stringmemory-functions.md]] Show HN: A benchmark for Libc string/memory functions `pillar:capabilities` `score:0.155`
 - [[show-hn-a-claude-code-skill-to-analyze-your-chess-games.md]] Show HN: A Claude Code skill to analyze your chess games `pillar:capabilities` `score:0.305`
 - [[show-hn-a-competition-for-small-neural-networks-that-play-strategy-games.md]] Show HN: A competition for small neural networks that play strategy games `pillar:capabilities` `score:0.255`
@@ -2959,6 +2967,7 @@
 - [[the-history-of-prisencolinensinainciusol.md]] The History of "Prisencolinensinainciusol" `pillar:capabilities` `score:0.12`
 - [[the-hottest-ai-wearables-and-gadgets-you-should-know-about.md]] The hottest AI wearables and gadgets you should know about `pillar:capabilities` `score:0.305`
 - [[the-hungry-butler-effect-concealed-commercial-incentives-in-llms.md]] The Hungry Butler Effect: Concealed Commercial Incentives in LLMs `pillar:capabilities` `score:0.155`
+- [[the-ibm-mainframe-how-it-runs-and-why-it-survives-2023.md]] The IBM mainframe: How it runs and why it survives (2023) `pillar:capabilities` `score:0.355`
 - [[the-implications-of-linguistic-illegibility-for-llm-security.md]] The Implications of Linguistic Illegibility for LLM Security `pillar:capabilities` `score:0.255`
 - [[the-inference-hardware-revolution-of-2026.md]] The Inference Hardware Revolution of 2026 `pillar:capabilities` `score:0.205`
 - [[the-intracies-of-modern-camera-lens-repair-2024.md]] The intracies of modern camera lens repair (2024) `pillar:capabilities` `score:0.22`
@@ -3284,6 +3293,7 @@
 - [[which-streaming-service-was-that-on-again.md]] Which streaming service was that on again? `pillar:capabilities` `score:0.43`
 - [[which-tools-do-claude-codex-and-cursor-choose-we-measured-17k-runs-to-find-out.md]] Which tools do Claude, Codex and Cursor choose? We measured 17k runs to find out `pillar:capabilities` `score:0.355`
 - [[whistle-speech-to-text-in-169-mb.md]] Whistle: Speech to Text in 16.9 MB `pillar:capabilities` `score:0.405`
+- [[white-tailed-deer-glow-under-uv-light-generating-photoluminescence.md]] White-tailed deer glow under UV light, generating photoluminescence `pillar:capabilities` `score:0.205`
 - [[who-could-replace-jensen-huang-a-highly-unscientific-list-of-possible-successors.md]] Who could replace Jensen Huang? A highly unscientific list of possible successor `pillar:capabilities` `score:0.305`
 - [[who-gets-to-define-the-rules-for-ai.md]] Who gets to define the rules for AI? `pillar:capabilities` `score:0.205`
 - [[who8217s-behind-the-new-stealth-model-ox-alpha.md]] Who&#8217;s behind the new ‘stealth model’ Ox Alpha? `pillar:capabilities` `score:0.305`
@@ -3306,6 +3316,7 @@
 - [[why-plain-text-is-still-one-of-the-best-technologies-we-have.md]] Why Plain Text Is Still One of the Best Technologies We Have `pillar:capabilities` `score:0.155`
 - [[why-software-factories-fail-or-harness-engineering-is-not-enough.md]] Why Software Factories Fail (or: harness engineering is not enough) `pillar:capabilities` `score:0.55`
 - [[why-stop-at-emacs-native-apps-you-or-an-ai-reprogram-in-clojure-while-they-run.md]] Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run `pillar:capabilities` `score:0.305`
+- [[why-tech-made-us-feel-insane-this-year.md]] Why tech made us feel insane this year `pillar:capabilities` `score:0.305`
 - [[why-texas-is-making-data-centers-wait.md]] Why Texas Is Making Data Centers Wait `pillar:capabilities` `score:0.255`
 - [[why-the-airbus-a321xlr-often-gets-stuck-climbing-for-first-few-hours-of-flight.md]] Why the Airbus A321XLR often gets stuck climbing for first few hours of flight `pillar:capabilities` `score:0.255`
 - [[why-the-first-gpu-financiers-are-turning-to-inference-chips-in-a-400-million-dea.md]] Why the first GPU financiers are turning to inference chips in a $400 million de `pillar:capabilities` `score:0.48`
@@ -3505,6 +3516,7 @@
 - [[ask-twice-bidirectional-cross-encoder-scoring-for-faithfulness-evaluation.md]] Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation `pillar:capabilities` `score:0.305`
 - [[associative-emotional-learning-in-convolutional-neural-networks.md]] Associative Emotional Learning in Convolutional Neural Networks `pillar:capabilities` `score:0.445`
 - [[asymmetric-capacity-allocation-in-self-refinement-pipelines.md]] Asymmetric Capacity Allocation in Self-Refinement Pipelines `pillar:capabilities` `score:0.255`
+- [[at-the-edge-of-medical-understanding-benchmark-for-prediction-and-insight-genera.md]] At the Edge of Medical Understanding: Benchmark for Prediction and Insight Gener `pillar:capabilities` `score:0.305`
 - [[atlas-active-theory-learning-for-automated-science.md]] ATLAS: Active Theory Learning for Automated Science `pillar:capabilities` `score:0.48`
 - [[atlas-agentic-or-latent-visual-reasoning-one-word-is-enough-for-both.md]] ATLAS: Agentic or Latent Visual Reasoning? One Word is Enough for Both `pillar:capabilities` `score:0.48`
 - [[atlas-persistent-spatial-memory-for-map-grounded-world-generation.md]] Atlas: Persistent Spatial Memory for Map-Grounded World Generation `pillar:capabilities` `score:0.305`
@@ -4078,6 +4090,7 @@
 - [[learning-to-reason-by-analogy-via-retrieval-augmented-reinforcement-fine-tuning.md]] Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning `pillar:capabilities` `score:0.515`
 - [[learning-to-stop-without-learning-to-stop-self-supervised-confidence-training-im.md]] Learning to Stop without Learning to Stop: Self-Supervised Confidence Training I `pillar:capabilities` `score:0.255`
 - [[learning-to-trace-seiberg-dualities.md]] Learning to Trace Seiberg Dualities `pillar:capabilities` `score:0.34`
+- [[learning-to-trade-efficiently-with-financial-world-models.md]] Learning to Trade Efficiently with Financial World Models `pillar:capabilities` `score:0.305`
 - [[learning-with-covariance-matrices-principal-component-analysis-meets-learning-wi.md]] Learning with Covariance Matrices: Principal Component Analysis Meets Learning w `pillar:capabilities` `score:0.305`
 - [[learning-without-looking-back-spherical-prototype-routing-and-chebyshev-adaptati.md]] Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptat `pillar:capabilities` `score:0.305`
 - [[learning-without-relearning-physical-symmetry-an-so3-equivariant-convolutional-n.md]] Learning without relearning physical symmetry: an SO(3)-equivariant convolutiona `pillar:capabilities` `score:0.255`
@@ -4111,6 +4124,7 @@
 - [[longtracerl-learning-long-context-reasoning-from-search-agent-trajectories-with.md]] LongTraceRL: Learning Long-Context Reasoning from Search Agent Trajectories with `pillar:capabilities` `score:0.43`
 - [[longzero-enhancing-long-context-reasoning-in-llms-from-zero-data.md]] LongZero: Enhancing Long-Context Reasoning in LLMs from Zero Data `pillar:capabilities` `score:0.305`
 - [[looped-diffusion-language-models.md]] Looped Diffusion Language Models `pillar:capabilities` `score:0.445`
+- [[looped-weight-space-programming-llm-written-transformers-for-long-algorithmic-re.md]] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic R `pillar:capabilities` `score:0.305`
 - [[looped-world-models.md]] Looped World Models `pillar:capabilities` `score:0.48`
 - [[lora-based-cascaded-multimodal-fusion-for-action-recognition-in-medical-training.md]] LoRA-Based Cascaded Multimodal Fusion for Action Recognition in Medical Training `pillar:capabilities` `score:0.445`
 - [[lora-generating-hypernetworks-for-efficient-on-device-llm-generative-personaliza.md]] LoRA-generating hypernetworks for efficient on-device LLM generative personaliza `pillar:capabilities` `score:0.305`
@@ -4154,6 +4168,7 @@
 - [[mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-co-design.md]] MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Desig `pillar:capabilities` `score:0.305`
 - [[mixture-of-loops-transformer.md]] Mixture-of-Loops Transformer `pillar:capabilities` `score:0.305`
 - [[mlexpert-towards-a-generalist-agentic-model-for-autonomous-machine-learning-engi.md]] MLExpert: Towards a Generalist Agentic Model for Autonomous Machine Learning Eng `pillar:capabilities` `score:0.305`
+- [[mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution.md]] MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution `pillar:capabilities` `score:0.305`
 - [[mobilemoe-scaling-on-device-mixture-of-experts.md]] MobileMoE: Scaling On-Device Mixture of Experts `pillar:capabilities` `score:0.305`
 - [[model-carving-training-transformers-that-optimize-their-own-topology.md]] Model Carving: Training Transformers That Optimize Their Own Topology `pillar:capabilities` `score:0.255`
 - [[model-forensics-investigating-whether-concerning-behavior-reflects-misalignment.md]] Model Forensics: Investigating Whether Concerning Behavior Reflects Misalignment `pillar:capabilities` `score:0.48`
@@ -4254,6 +4269,7 @@
 - [[optimal-autoregressive-chain-of-thought-learning-via-bagging.md]] Optimal Autoregressive Chain-of-Thought Learning via Bagging `pillar:capabilities` `score:0.305`
 - [[optimal-deterministic-multicalibration-and-omniprediction.md]] Optimal Deterministic Multicalibration and Omniprediction `pillar:capabilities` `score:0.48`
 - [[optimal-hidden-target-learning-for-online-inventory-optimization-on-general-conv.md]] Optimal Hidden-Target Learning for Online Inventory Optimization on General Conv `pillar:capabilities` `score:0.43`
+- [[optimal-last-iterate-rates-for-strongly-convex-stochastic-gradient-descent.md]] Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent `pillar:capabilities` `score:0.305`
 - [[optimal-linear-regression-without-a-variance.md]] Optimal Linear Regression Without a Variance `pillar:capabilities` `score:0.255`
 - [[optimal-scenario-design-for-climate-emulation.md]] Optimal scenario design for climate emulation `pillar:capabilities` `score:0.445`
 - [[optimal-sequential-calibration.md]] Optimal Sequential Calibration `pillar:capabilities` `score:0.255`
@@ -4451,6 +4467,7 @@
 - [[rredcot-segment-level-reward-redistribution-for-reasoning-models.md]] RREDCoT: Segment-Level Reward Redistribution for Reasoning Models `pillar:capabilities` `score:0.445`
 - [[rrsi-regularized-recursive-self-improvement-of-agent-harnesses.md]] RRSI: Regularized Recursive Self-Improvement of Agent Harnesses `pillar:capabilities` `score:0.305`
 - [[rsf-gllm-bridging-the-semantic-gap-in-multi-hop-knowledge-graph-qa-via-recurrent.md]] RSF-GLLM: Bridging the Semantic Gap in Multi-Hop Knowledge Graph QA via Recurren `pillar:capabilities` `score:0.48`
+- [[rua-r1-scaling-reinforcement-learning-across-heterogeneous-simulators-for-robot.md]] RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot `pillar:capabilities` `score:0.305`
 - [[rubric-grounded-rl-structured-judge-rewards-for-generalizab.md]] Rubric-Grounded RL: Structured Judge Rewards for Generalizable Reasoning `pillar:capabilities` `score:0.43`
 - [[sadl-on-the-demand-supply-geometry-of-representation-collapse.md]] SADL: On the Demand-Supply Geometry of Representation Collapse `pillar:capabilities` `score:0.305`
 - [[safe-deployment-time-learning-from-untrusted-users.md]] Safe Deployment-Time Learning from Untrusted Users `pillar:capabilities` `score:0.305`
@@ -4553,6 +4570,7 @@
 - [[stride-training-data-attribution-via-sparse-recovery-from-subset-perturbations.md]] STRIDE: Training Data Attribution via Sparse Recovery from Subset Perturbations `pillar:capabilities` `score:0.445`
 - [[stridekv-accelerating-batched-long-context-decoding-via-periodic-reuse-of-retrie.md]] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retri `pillar:capabilities` `score:0.305`
 - [[stringqft-a-multiuse-textbook-resource-for-ai-assisted-theoretical-physics.md]] StringQFT: A Multiuse Textbook Resource for AI-Assisted Theoretical Physics `pillar:capabilities` `score:0.305`
+- [[strongly-language-centric-causal-world-models.md]] Strongly Language-Centric Causal World Models `pillar:capabilities` `score:0.305`
 - [[structured-memory-for-edge-language-models-persistent-context-and-corpus-retriev.md]] Structured Memory for Edge Language Models: Persistent Context and Corpus Retrie `pillar:capabilities` `score:0.48`
 - [[structuring-and-tokenizing-distributed-user-interest-context-for-generative-reco.md]] Structuring and Tokenizing Distributed User Interest Context for Generative Reco `pillar:capabilities` `score:0.48`
 - [[suaf-spectral-universal-advantage-features-for-zero-shot-policy-improvement.md]] SUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement `pillar:capabilities` `score:0.255`
@@ -4723,6 +4741,7 @@
 - [[visual-contrastive-self-distillation.md]] Visual Contrastive Self-Distillation `pillar:capabilities` `score:0.41`
 - [[visual-verification-enables-inference-time-steering-and-autonomous-policy-improv.md]] Visual Verification Enables Inference-time Steering and Autonomous Policy Improv `pillar:capabilities` `score:0.48`
 - [[vprune-efficient-training-free-pre-llm-visual-token-pruning.md]] VPRune: Efficient Training-free Pre-LLM Visual Token Pruning `pillar:capabilities` `score:0.305`
+- [[wam-beats-vla-on-most-tasks-in-a-controlled-comparison.md]] WAM Beats VLA on Most Tasks in a Controlled Comparison `pillar:capabilities` `score:0.305`
 - [[warden-endangered-indigenous-language-transcription-and-translation-with-6-hours.md]] WARDEN: Endangered Indigenous Language Transcription and Translation with 6 Hour `pillar:capabilities` `score:0.445`
 - [[wasd-writing-agents-steer-dreams.md]] WASD: Writing Agents Steer Dreams `pillar:capabilities` `score:0.305`
 - [[wasserstein-error-bounds-for-gaussian-moment-closure-in-finite-stochastic-neural.md]] Wasserstein Error Bounds for Gaussian Moment Closure in Finite Stochastic Neural `pillar:capabilities` `score:0.305`
@@ -5011,6 +5030,7 @@
 - [[cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months.md]] Cognition acquires Zellic, its second cyber acquisition in as many months `pillar:patterns` `score:0.305`
 - [[cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad.md]] Cognition brings its AI coding agent Devin to iPhone and iPad `pillar:patterns` `score:0.305`
 - [[cognition8217s-scott-wu-says-ai-coding-agents-shouldn8217t-replace-humans.md]] Cognition&#8217;s Scott Wu says AI coding agents shouldn&#8217;t replace humans `pillar:patterns` `score:0.48`
+- [[community-sans-an-average-of-crowdsourced-handwriting.md]] Community Sans: an average of crowdsourced handwriting `pillar:patterns` `score:0.205`
 - [[composiohqcomposio.md]] ComposioHQ/composio `pillar:patterns` `score:0.615`
 - [[concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers.md]] Concept raises $18M to teach AI agents how to be good coworkers `pillar:patterns` `score:0.305`
 - [[congress8217-favorite-ai-tool-chatgpt.md]] Congress&#8217; favorite AI tool? ChatGPT `pillar:patterns` `score:0.305`
@@ -5190,6 +5210,7 @@
 - [[i-turned-jev-into-a-lousy-chatbot.md]] I turned Jev into a (lousy) chatbot `pillar:patterns` `score:0.255`
 - [[iceland-based-treble-raises-18-million-for-its-voice-simulation-platform.md]] Iceland-based Treble raises $18 million for its voice simulation platform `pillar:patterns` `score:0.305`
 - [[identity-management-for-agentic-ai-pdf-2025.md]] Identity Management for Agentic AI [pdf] (2025) `pillar:patterns` `score:0.205`
+- [[in-defense-of-openai8217s-anti-capitalist-poet-ai-agents.md]] In defense of OpenAI&#8217;s anti-capitalist poet AI agents `pillar:patterns` `score:0.305`
 - [[independent-assessment-of-anthropics-agent-control-and-monitoring-systems.md]] Independent Assessment of Anthropic’s Agent Control and Monitoring Systems `pillar:patterns` `score:0.255`
 - [[india-becomes-the-latest-country-to-report-rogue-ai-agent-activity.md]] India becomes the latest country to report rogue AI agent activity `pillar:patterns` `score:0.305`
 - [[india8217s-moengage-bets-that-the-future-of-marketing-is-millions-of-ai-agents.md]] India&#8217;s MoEngage bets that the future of marketing is millions of AI agent `pillar:patterns` `score:0.445`
@@ -5425,6 +5446,7 @@
 - [[pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-aut.md]] Pocket says it has sold 600K devices as it preps to launch an agent for work aut `pillar:patterns` `score:0.305`
 - [[ponytail-make-your-ai-agent-think-like-the-laziest-senior-dev-in-the-room.md]] Ponytail – make your AI agent think like the laziest senior dev in the room `pillar:patterns` `score:0.33`
 - [[poppy-debuts-a-proactive-ai-assistant-to-help-orga.md]] Poppy debuts a proactive AI assistant to help organize your digital life `pillar:patterns` `score:0.305`
+- [[popular-to-do-app-things-now-works-with-chatgpt-and-claude.md]] Popular to-do app Things now works with ChatGPT and Claude `pillar:patterns` `score:0.305`
 - [[product-hunt-ai-topics.md]] Product Hunt — AI Topics `pillar:patterns` `score:0.305`
 - [[protect-your-right-to-run-local-ai.md]] Protect your right to run local AI `pillar:patterns` `score:0.565`
 - [[protestware-for-coding-agents.md]] Protestware for Coding Agents `pillar:patterns` `score:0.345`
@@ -5922,6 +5944,7 @@
 - [[evolvenav-proactive-preflection-and-self-evolving-memory-for-zero-shot-object-go.md]] EvolveNav: Proactive Preflection and Self-Evolving Memory for Zero-Shot Object G `pillar:patterns` `score:0.445`
 - [[explainable-reinforcement-learning-for-assisting-air-traffic-controllers.md]] Explainable Reinforcement Learning for assisting Air Traffic Controllers `pillar:patterns` `score:0.255`
 - [[fase-fast-adaptive-semantic-entropy-for-code-quality.md]] FASE: Fast Adaptive Semantic Entropy for Code Quality `pillar:patterns` `score:0.445`
+- [[finite-groups-have-no-nontrivial-periodic-automorphism-towers.md]] Finite Groups have no Nontrivial Periodic Automorphism Towers `pillar:patterns` `score:0.305`
 - [[flood-and-harvest-the-provable-necessity-of-trivia-for-generating-valuable-mathe.md]] Flood and Harvest: The Provable Necessity of Trivia for Generating Valuable Math `pillar:patterns` `score:0.255`
 - [[fmrp-lean-a-hipaa-compliant-ai-augmented-lims-architecture-for-end-to-end-clinic.md]] FMRP-LEAN: A HIPAA-Compliant AI-Augmented LIMS Architecture for End-to-End Clini `pillar:patterns` `score:0.48`
 - [[freehand-the-bitter-lesson-comes-to-agent-harnesses.md]] Freehand: The Bitter Lesson Comes to Agent Harnesses `pillar:patterns` `score:0.305`
@@ -5954,6 +5977,7 @@
 - [[mana-dexterous-manipulation-of-articulated-tools.md]] Mana: Dexterous Manipulation of Articulated Tools `pillar:patterns` `score:0.305`
 - [[mas-promptbench-when-does-prompt-optimization-improve-multi-agent-llm-systems.md]] MAS-PromptBench: When Does Prompt Optimization Improve Multi-Agent LLM Systems? `pillar:patterns` `score:0.305`
 - [[measuring-how-ai-agents-persuade-and-negotiate-outcome-grounded-process-evaluati.md]] Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluat `pillar:patterns` `score:0.305`
+- [[memory-in-the-last-place-stored-records-for-coding-agents-with-a-bounded-net-los.md]] Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Lo `pillar:patterns` `score:0.305`
 - [[mlevolve-a-self-evolving-framework-for-automated-machine-learning-algorithm-disc.md]] MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Dis `pillar:patterns` `score:0.48`
 - [[moss-self-evolution-through-source-level-rewriting-in-autonomous-agent-systems.md]] MOSS: Self-Evolution through Source-Level Rewriting in Autonomous Agent Systems `pillar:patterns` `score:0.48`
 - [[on-the-science-of-autonomous-research-and-discovery-i.md]] On the science of autonomous research and discovery I `pillar:patterns` `score:0.305`
@@ -5967,6 +5991,7 @@
 - [[prime-agent-a-self-improving-rlm-harness.md]] Prime Agent: A Self-Improving RLM Harness `pillar:patterns` `score:0.305`
 - [[proof-or-hack-hacks-are-contagious-intelligence-is-less-so.md]] Proof or Hack? Hacks are Contagious, Intelligence is Less So `pillar:patterns` `score:0.305`
 - [[quantifying-overclaiming-propensity-in-frontier-llm-agents.md]] Quantifying Overclaiming Propensity in Frontier LLM Agents `pillar:patterns` `score:0.305`
+- [[ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure.md]] Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure `pillar:patterns` `score:0.305`
 - [[rare-relevant-and-still-wrong-how-memory-fails-llm-group-decisions.md]] Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions `pillar:patterns` `score:0.305`
 - [[reading-uncertainty-from-frozen-world-models-for-visual-planning.md]] Reading Uncertainty from Frozen World Models for Visual Planning `pillar:patterns` `score:0.305`
 - [[recursive-experiential-working-memory-evolution-for-long-horizon-agent-harnesses.md]] Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses `pillar:patterns` `score:0.305`
@@ -6810,6 +6835,7 @@
 - [[win-by-silence-deletion-non-monotonicity-autonomous-exploitation-and-typed-state.md]] Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-St `pillar:ecosystem` `score:0.48`
 - [[words-speak-louder-than-code-investigating-cognitive-heuristics-in-llm-based-cod.md]] Words Speak Louder Than Code: Investigating Cognitive Heuristics in LLM-Based Co `pillar:ecosystem` `score:0.305`
 - [[work-agents-systems-capabilities-and-optimization.md]] Work Agents: Systems, Capabilities, and Optimization `pillar:ecosystem` `score:0.305`
+- [[worldshop-training-free-scene-editing-for-interactive-world-models.md]] WorldShop: Training-Free Scene Editing for Interactive World Models `pillar:ecosystem` `score:0.305`
 - [[xstack-a-benchmark-for-ml-repo-migration.md]] XStack: A Benchmark for ML Repo Migration `pillar:ecosystem` `score:0.305`
 - [[your-privacy-my-cloak-backdoor-attacks-on-differentially-private-federated-learn.md]] Your Privacy My Cloak: Backdoor Attacks on Differentially Private Federated Lear `pillar:ecosystem` `score:0.515`
 - [[zero-touch-predictive-orchestration-automating-time-series-models-for-the-cloud.md]] Zero Touch Predictive Orchestration: Automating Time-Series Models for the Cloud `pillar:ecosystem` `score:0.48`

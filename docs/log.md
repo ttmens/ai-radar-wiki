@@ -7685,3 +7685,26 @@
 
 ## [2026-12-24 18:02] sync v3 | 2 new | pillars: {'capabilities': 2}
 - create: i-won-fabraixs-playground-challenge-then-they-asked-for-my-id.md
+
+## [2026-12-25 16:04] sync v3 | 23 new | pillars: {'ecosystem': 1, 'capabilities': 17, 'patterns': 5}
+- create: worldshop-training-free-scene-editing-for-interactive-world-models.md
+- create: wam-beats-vla-on-most-tasks-in-a-controlled-comparison.md
+- create: strongly-language-centric-causal-world-models.md
+- create: rua-r1-scaling-reinforcement-learning-across-heterogeneous-simulators-for-robot.md
+- create: ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure.md
+- create: looped-weight-space-programming-llm-written-transformers-for-long-algorithmic-re.md
+- create: mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution.md
+- create: at-the-edge-of-medical-understanding-benchmark-for-prediction-and-insight-genera.md
+- create: learning-to-trade-efficiently-with-financial-world-models.md
+- create: optimal-last-iterate-rates-for-strongly-convex-stochastic-gradient-descent.md
+- create: finite-groups-have-no-nontrivial-periodic-automorphism-towers.md
+- create: memory-in-the-last-place-stored-records-for-coding-agents-with-a-bounded-net-los.md
+- create: open-source-ai-backers-are-organizing-for-a-washington-fight.md
+- create: getting-started-with-open-models.md
+- create: a-full-0-click-airdrop-chain-from-a-tls-bug.md
+- create: the-ibm-mainframe-how-it-runs-and-why-it-survives-2023.md
+- create: local-daily-drivers-qwen-4-35b-a3b-and-muse-glimmer-15.md
+- create: white-tailed-deer-glow-under-uv-light-generating-photoluminescence.md
+- create: in-defense-of-openai8217s-anti-capitalist-poet-ai-agents.md
+- create: why-tech-made-us-feel-insane-this-year.md
+- create: show-hn-a-115-mb-prompt-injection-model-in-typescript-that-runs-in-015ms.md

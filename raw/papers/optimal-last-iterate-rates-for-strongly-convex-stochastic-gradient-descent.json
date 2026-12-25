@@ -1,0 +1,19 @@
+{
+  "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+  "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+  "url": "http://arxiv.org/abs/2612.41420v1",
+  "authors": [
+    "Filippo de Feo"
+  ],
+  "published": "2026-12-24T18:52:35Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "gradient"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

@@ -1,0 +1,187 @@
+{
+  "daily_summary": {
+    "date": "2026-12-25",
+    "headline": "今日 AI 情报 · 2026-12-25",
+    "overview": "AI Agent 工具链与协作流程快速成熟",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向的核心信号集中在安全/漏洞。",
+        "evidence": [
+          {
+            "id": "jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company",
+            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51036170",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "AI Agent 工具链与协作流程快速成熟。该方向的具体信号：AI Agent。",
+        "evidence": [
+          {
+            "id": "in-defense-of-openai8217s-anti-capitalist-poet-ai-agents",
+            "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure",
+            "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea ",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.41435v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          },
+          {
+            "id": "memory-in-the-last-place-stored-records-for-coding-agents-with-a-bounded-net-los",
+            "title": "Memory in the Last Place: Stored Records for Coding Agents with a Boun",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.41406v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "worldshop-training-free-scene-editing-for-interactive-world-models",
+            "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.41455v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [
+      {
+        "title": "AI Agent 工具链与协作流程快速成熟",
+        "body": "今日2条情报涉及AI Agent及相关工具生态。典型项目包括：In defense of OpenAI&#8217;s anti-capita, Ramulus: A Multi-Agent System for Sustai。具体信号：AI Agent。这表明Agent开发工具和协作流程正在快速成熟，PM应关注Agent工程化的基础设施需求。",
+        "type": "paradigm_shift",
+        "action": "建议：安排一次团队讨论，评估此趋势对产品交互范式的影响。重点关注权限模型和用户体验边界的变化。"
+      }
+    ],
+    "stats": "🤖 技术能力: 19 | 📱 产品模式: 6 | 🔧 工具生态: 1",
+    "total_items": 26,
+    "high_value_count": 22,
+    "all_today_ids": [
+      {
+        "id": "jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company",
+        "label": "Jensen Huang says Nvidia will now be a frontier AI model company"
+      },
+      {
+        "id": "open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "label": "Open-source AI backers are organizing for a Washington fight"
+      },
+      {
+        "id": "getting-started-with-open-models",
+        "label": "Getting Started with Open Models"
+      },
+      {
+        "id": "a-full-0-click-airdrop-chain-from-a-tls-bug",
+        "label": "A full 0-click AirDrop chain from a TLS bug"
+      },
+      {
+        "id": "openai-has-banned-composing-music-in-codex",
+        "label": "OpenAI has banned composing music in Codex"
+      },
+      {
+        "id": "a-former-student-tricked-me-for-a-nyt-story-about-ai-he-missed-the-point",
+        "label": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
+      },
+      {
+        "id": "the-ibm-mainframe-how-it-runs-and-why-it-survives-2023",
+        "label": "The IBM mainframe: How it runs and why it survives (2023)"
+      },
+      {
+        "id": "popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+        "label": "Popular to-do app Things now works with ChatGPT and Claude"
+      },
+      {
+        "id": "why-tech-made-us-feel-insane-this-year",
+        "label": "Why tech made us feel insane this year"
+      },
+      {
+        "id": "in-defense-of-openai8217s-anti-capitalist-poet-ai-agents",
+        "label": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents"
+      },
+      {
+        "id": "ramulus-a-multi-agent-system-for-sustained-research-from-first-idea-to-closure",
+        "label": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
+      },
+      {
+        "id": "at-the-edge-of-medical-understanding-benchmark-for-prediction-and-insight-genera",
+        "label": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Gener"
+      },
+      {
+        "id": "looped-weight-space-programming-llm-written-transformers-for-long-algorithmic-re",
+        "label": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic R"
+      },
+      {
+        "id": "learning-to-trade-efficiently-with-financial-world-models",
+        "label": "Learning to Trade Efficiently with Financial World Models"
+      },
+      {
+        "id": "optimal-last-iterate-rates-for-strongly-convex-stochastic-gradient-descent",
+        "label": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent"
+      },
+      {
+        "id": "worldshop-training-free-scene-editing-for-interactive-world-models",
+        "label": "WorldShop: Training-Free Scene Editing for Interactive World Models"
+      },
+      {
+        "id": "mo-gepa-pareto-aware-multi-objective-search-in-reflective-text-evolution",
+        "label": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
+      },
+      {
+        "id": "finite-groups-have-no-nontrivial-periodic-automorphism-towers",
+        "label": "Finite Groups have no Nontrivial Periodic Automorphism Towers"
+      },
+      {
+        "id": "rua-r1-scaling-reinforcement-learning-across-heterogeneous-simulators-for-robot",
+        "label": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot"
+      },
+      {
+        "id": "wam-beats-vla-on-most-tasks-in-a-controlled-comparison",
+        "label": "WAM Beats VLA on Most Tasks in a Controlled Comparison"
+      },
+      {
+        "id": "strongly-language-centric-causal-world-models",
+        "label": "Strongly Language-Centric Causal World Models"
+      },
+      {
+        "id": "memory-in-the-last-place-stored-records-for-coding-agents-with-a-bounded-net-los",
+        "label": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Lo"
+      },
+      {
+        "id": "white-tailed-deer-glow-under-uv-light-generating-photoluminescence",
+        "label": "White-tailed deer glow under UV light, generating photoluminescence"
+      },
+      {
+        "id": "community-sans-an-average-of-crowdsourced-handwriting",
+        "label": "Community Sans: an average of crowdsourced handwriting"
+      },
+      {
+        "id": "show-hn-a-115-mb-prompt-injection-model-in-typescript-that-runs-in-015ms",
+        "label": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms"
+      },
+      {
+        "id": "local-daily-drivers-qwen-4-35b-a3b-and-muse-glimmer-15",
+        "label": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5"
+      }
+    ],
+    "date_bj": "2026-12-25 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-25 16:04:14"
+  }
+}
