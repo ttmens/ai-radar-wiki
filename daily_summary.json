@@ -2,7 +2,7 @@
   "daily_summary": {
     "date": "2026-12-26",
     "headline": "今日 AI 情报 · 2026-12-26",
-    "overview": "今日共采集 14 条情报",
+    "overview": "今日共采集 16 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -51,8 +51,8 @@
       }
     ],
     "narratives": [],
-    "stats": "🤖 技术能力: 11 | 📱 产品模式: 2 | 🔧 工具生态: 1",
-    "total_items": 14,
+    "stats": "🤖 技术能力: 13 | 📱 产品模式: 2 | 🔧 工具生态: 1",
+    "total_items": 16,
     "high_value_count": 10,
     "all_today_ids": [
       {
@@ -100,6 +100,14 @@
         "label": "How Google builds a data center supply chain AI platform with ADK and MCP"
       },
       {
+        "id": "abandonment-of-safe-medical-advice-by-llms-under-patient-resistance",
+        "label": "Abandonment of safe medical advice by LLMs under patient resistance"
+      },
+      {
+        "id": "hardening-neural-networks-for-space",
+        "label": "Hardening Neural Networks for Space"
+      },
+      {
         "id": "astronauts-conduct-christmas-eve-spacewalk-to-repair-iss",
         "label": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
       },
@@ -113,6 +121,6 @@
       }
     ],
     "date_bj": "2026-12-26 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-26 12:02:12"
+    "generated_at_bj": "2026-12-26 18:02:12"
   }
 }

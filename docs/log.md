@@ -7726,3 +7726,7 @@
 - create: how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp.md
 - create: bash-is-the-only-tool-a-coding-agent-needs.md
 - create: 2026-was-the-year-ai-pace-quitting-became-a-thing.md
+
+## [2026-12-26 18:02] sync v3 | 2 new | pillars: {'capabilities': 2}
+- create: abandonment-of-safe-medical-advice-by-llms-under-patient-resistance.md
+- create: hardening-neural-networks-for-space.md

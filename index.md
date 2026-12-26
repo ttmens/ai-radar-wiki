@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-26 | Total pages: 7437
+> Last updated: 2026-12-26 | Total pages: 7439
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -112,6 +112,7 @@
 - [[a16z-star-martin-casado-on-why-we-shouldn8217t-fear-an-ai-security-apocalypse.md]] a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse `pillar:capabilities` `score:0.305`
 - [[a16z8217s-martin-casado-has-been-so-successful-in-ai-he8217s-building-his-own-we.md]] a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his `pillar:capabilities` `score:0.305`
 - [[abandoned-and-little-known-airfields.md]] Abandoned and Little-Known Airfields `pillar:capabilities` `score:0.255`
+- [[abandonment-of-safe-medical-advice-by-llms-under-patient-resistance.md]] Abandonment of safe medical advice by LLMs under patient resistance `pillar:capabilities` `score:0.205`
 - [[abliterationai-is-making-a-business-out-of-removing-ai-guardrails.md]] Abliteration.ai is making a business out of removing AI guardrails `pillar:capabilities` `score:0.305`
 - [[academic-research-skills-for-claude-code.md]] Academic Research Skills for Claude Code `pillar:capabilities` `score:0.395`
 - [[access-to-frontier-ai-will-soon-be-limited-by-economic-and-security-constraints.md]] Access to frontier AI will soon be limited by economic and security constraints `pillar:capabilities` `score:0.33`
@@ -1265,6 +1266,7 @@
 - [[halfspace-experimental-ide-for-solid-modeling-with-distance-fields.md]] Halfspace experimental IDE for solid modeling with distance fields `pillar:capabilities` `score:0.155`
 - [[handmade-hawaiian-islands-map.md]] Handmade Hawaiian Islands Map `pillar:capabilities` `score:0.26`
 - [[hands-on-with-the-amd-ryzen-ai-halo.md]] Hands-On with the AMD Ryzen AI Halo `pillar:capabilities` `score:0.38`
+- [[hardening-neural-networks-for-space.md]] Hardening Neural Networks for Space `pillar:capabilities` `score:0.155`
 - [[hark-raises-700m-series-a-for-its-secretive-8220universal8221-ai-interface.md]] Hark raises $700M Series A for its secretive &#8220;universal&#8221; AI interfac `pillar:capabilities` `score:0.515`
 - [[harmony-explained-progress-towards-a-scientific-theory-of-music-2012.md]] Harmony Explained: Progress Towards a Scientific Theory of Music (2012) `pillar:capabilities` `score:0.375`
 - [[harnessing-the-universal-geometry-of-embeddings.md]] Harnessing the Universal Geometry of Embeddings `pillar:capabilities` `score:0.255`
