@@ -5,13 +5,37 @@
     <link>https://ttmens.github.io/ai-radar-wiki/graph.html</link>
     <description>AI 产品设计雷达 - 自动化追踪 AI 领域最新技术、产品、商业动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:00:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 04:00:48 +0000</lastBuildDate>
     <atom:link href="https://ttmens.github.io/ai-radar-wiki/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
       <url>https://ttmens.github.io/ai-radar-wiki/og-image.png</url>
       <title>AI Radar - 每日情报摘要</title>
       <link>https://ttmens.github.io/ai-radar-wiki/graph.html</link>
     </image>
+    <item>
+      <title>The Grug Brained Developer (2022)</title>
+      <link>https://news.ycombinator.com/item?id=51049398</link>
+      <guid isPermaLink="false">the-grug-brained-developer-2022</guid>
+      <pubDate>2026-12-26T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.5/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
+      <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
+      <link>https://news.ycombinator.com/item?id=51050528</link>
+      <guid isPermaLink="false">ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments</guid>
+      <pubDate>2026-12-26T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.4/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
+      <title>Inference Cooperative</title>
+      <link>https://news.ycombinator.com/item?id=51050669</link>
+      <guid isPermaLink="false">inference-cooperative</guid>
+      <pubDate>2026-12-26T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.4/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
     <item>
       <title>The Grug Brained Developer</title>
       <link>https://news.ycombinator.com/item?id=51049398</link>
@@ -21,9 +45,33 @@
       <category>🤖 技术能力</category>
     </item>
     <item>
+      <title>Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
+      <link>https://news.ycombinator.com/item?id=51053188</link>
+      <guid isPermaLink="false">anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails</guid>
+      <pubDate>2026-12-26T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
+      <title>Astronauts conduct Christmas Eve spacewalk to repair ISS</title>
+      <link>https://news.ycombinator.com/item?id=51052363</link>
+      <guid isPermaLink="false">astronauts-conduct-christmas-eve-spacewalk-to-repair-iss</guid>
+      <pubDate>2026-12-26T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
       <title>Series of failures caused measles epidemic, killed more than 1400 in Bangladesh</title>
       <link>https://news.ycombinator.com/item?id=51048870</link>
       <guid isPermaLink="false">series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh</guid>
+      <pubDate>2026-12-26T00:00:00+00:00</pubDate>
+      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
+      <category>🤖 技术能力</category>
+    </item>
+    <item>
+      <title>Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
+      <link>https://news.ycombinator.com/item?id=51051890</link>
+      <guid isPermaLink="false">show-hn-rogue-edit-open-weight-language-models-without-using-a-refusal-vector</guid>
       <pubDate>2026-12-26T00:00:00+00:00</pubDate>
       <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.2/10</p><p><strong>类型:</strong> hn</p><hr/><p>暂无中文摘要</p></description>
       <category>🤖 技术能力</category>
@@ -362,54 +410,6 @@
       <guid isPermaLink="false">busy-agents-act-like-humans-embedding-psychology-experiments-in-ordinary-work</guid>
       <pubDate>2026-12-24T00:00:00+00:00</pubDate>
       <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> papers</p><hr/><p>Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>A harness for evaluating coding agents that build surrogate models</title>
-      <link>http://arxiv.org/abs/2612.39727v1</link>
-      <guid isPermaLink="false">a-harness-for-evaluating-coding-agents-that-build-surrogate-models</guid>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> papers</p><hr/><p>Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts</title>
-      <link>http://arxiv.org/abs/2612.39741v1</link>
-      <guid isPermaLink="false">desa-delivered-energy-spectral-allocation-for-merging-reinforced-experts</guid>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> papers</p><hr/><p>Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>Axisymmetry-informed Neural Operators</title>
-      <link>http://arxiv.org/abs/2612.39725v1</link>
-      <guid isPermaLink="false">axisymmetry-informed-neural-operators</guid>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> papers</p><hr/><p>Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a co</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbita</title>
-      <link>http://arxiv.org/abs/2612.39749v1</link>
-      <guid isPermaLink="false">new-record-variational-energy-certificate-for-femoco-via-an-ai-discovered-orbita</guid>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> papers</p><hr/><p>We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for c</p></description>
-      <category>🤖 技术能力</category>
-    </item>
-    <item>
-      <title>MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model</title>
-      <link>http://arxiv.org/abs/2612.39768v1</link>
-      <guid isPermaLink="false">mimicnow-full-coverage-large-scale-motion-tracking-in-minutes-via-world-model-cu</guid>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🔧 工具生态</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> papers</p><hr/><p>We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur</p></description>
-      <category>🔧 工具生态</category>
-    </item>
-    <item>
-      <title>Marlin: Recurrent KV Memory for Looped Language Models</title>
-      <link>http://arxiv.org/abs/2612.39723v1</link>
-      <guid isPermaLink="false">marlin-recurrent-kv-memory-for-looped-language-models</guid>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
-      <description><p><strong>分类:</strong> 🤖 技术能力</p><p><strong>PM Score:</strong> 0.3/10</p><p><strong>类型:</strong> papers</p><hr/><p>Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updat</p></description>
       <category>🤖 技术能力</category>
     </item>
   </channel>

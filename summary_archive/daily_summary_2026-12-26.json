@@ -2,7 +2,7 @@
   "daily_summary": {
     "date": "2026-12-26",
     "headline": "今日 AI 情报 · 2026-12-26",
-    "overview": "今日共采集 8 条情报",
+    "overview": "今日共采集 14 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -18,12 +18,42 @@
           }
         ],
         "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
+            "title": "2026 was the year AI pace-quitting became a thing",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+            "title": "How Google builds a data center supply chain AI platform with ADK and ",
+            "score": 0.2,
+            "url": "https://news.ycombinator.com/item?id=51051727",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
       }
     ],
     "narratives": [],
-    "stats": "🤖 技术能力: 8",
-    "total_items": 8,
-    "high_value_count": 5,
+    "stats": "🤖 技术能力: 11 | 📱 产品模式: 2 | 🔧 工具生态: 1",
+    "total_items": 14,
+    "high_value_count": 10,
     "all_today_ids": [
       {
         "id": "the-grug-brained-developer-2022",
@@ -42,8 +72,32 @@
         "label": "The Grug Brained Developer"
       },
       {
+        "id": "daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows",
+        "label": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+      },
+      {
+        "id": "evil-attractor-states-in-llms",
+        "label": "Evil Attractor States in LLMs"
+      },
+      {
+        "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
+        "label": "2026 was the year AI pace-quitting became a thing"
+      },
+      {
+        "id": "claude-opus-56-takes-the-1-spot-on-the-artificial-analysis-intelligence-index",
+        "label": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
+      },
+      {
         "id": "anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails",
         "label": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+      },
+      {
+        "id": "bash-is-the-only-tool-a-coding-agent-needs",
+        "label": "Bash is the only tool a coding agent needs"
+      },
+      {
+        "id": "how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+        "label": "How Google builds a data center supply chain AI platform with ADK and MCP"
       },
       {
         "id": "astronauts-conduct-christmas-eve-spacewalk-to-repair-iss",
@@ -59,6 +113,6 @@
       }
     ],
     "date_bj": "2026-12-26 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-26 06:02:07"
+    "generated_at_bj": "2026-12-26 12:02:12"
   }
 }

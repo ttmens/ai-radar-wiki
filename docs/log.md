@@ -7718,3 +7718,11 @@
 - create: the-grug-brained-developer-2022.md
 - create: ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments.md
 - create: anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails.md
+
+## [2026-12-26 12:02] sync v3 | 6 new | pillars: {'capabilities': 3, 'ecosystem': 1, 'patterns': 2}
+- create: evil-attractor-states-in-llms.md
+- create: daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows.md
+- create: claude-opus-56-takes-the-1-spot-on-the-artificial-analysis-intelligence-index.md
+- create: how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp.md
+- create: bash-is-the-only-tool-a-coding-agent-needs.md
+- create: 2026-was-the-year-ai-pace-quitting-became-a-thing.md

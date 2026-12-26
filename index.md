@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-26 | Total pages: 7431
+> Last updated: 2026-12-26 | Total pages: 7437
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -683,6 +683,7 @@
 - [[claude-opus-5.md]] Claude Opus 5 `pillar:capabilities` `score:0.645`
 - [[claude-opus-55-intelligence-performance-and-price-analysis-max.md]] Claude Opus 5.5 Intelligence, Performance and Price Analysis (Max) `pillar:capabilities` `score:0.305`
 - [[claude-opus-55.md]] Claude Opus 5.5 `pillar:capabilities` `score:0.505`
+- [[claude-opus-56-takes-the-1-spot-on-the-artificial-analysis-intelligence-index.md]] Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index `pillar:capabilities` `score:0.305`
 - [[claude-real-video-any-llm-can-watch-a-video.md]] Claude-real-video － any LLM can watch a video `pillar:capabilities` `score:0.33`
 - [[claude-refuses-to-share-information-on-dario-amodeis-wife.md]] Claude refuses to share information on Dario Amodei's wife `pillar:capabilities` `score:0.255`
 - [[claude-reveals-ecdsa-curve-origins.md]] Claude reveals ECDSA curve origins `pillar:capabilities` `score:0.505`
@@ -771,6 +772,7 @@
 - [[cybersecurity-researchers-aren8217t-happy-about-the-guardrails-on-anthropic8217s.md]] Cybersecurity researchers aren&#8217;t happy about the guardrails on Anthropic&# `pillar:capabilities` `score:0.48`
 - [[cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable.md]] Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable `pillar:capabilities` `score:0.63`
 - [[cybersecurity-vets-protest-8216dangerous8217-us-government-ban-on-anthropic8217s.md]] Cybersecurity vets protest &#8216;dangerous&#8217; US government ban on Anthropi `pillar:capabilities` `score:0.445`
+- [[daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows.md]] Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows `pillar:capabilities` `score:0.355`
 - [[daemonlessio-over-160-native-freebsd-oci-containers.md]] Daemonless.io: Over 160 native FreeBSD OCI containers `pillar:capabilities` `score:0.155`
 - [[daily-pill-can-double-survival-time-for-deadliest-cancer-trial-shows.md]] Daily pill can double survival time for deadliest cancer, trial shows `pillar:capabilities` `score:0.305`
 - [[daisugi-the-japanese-technique-of-growing-trees-out-of-other-trees-2020.md]] Daisugi, the Japanese technique of growing trees out of other trees (2020) `pillar:capabilities` `score:0.43`
@@ -927,6 +929,7 @@
 - [[everyone-is-building-llm-routers-we-deprecated-ours.md]] Everyone is building LLM routers, we deprecated ours `pillar:capabilities` `score:0.255`
 - [[everyone-should-slow-down-ai-development-except-for-me.md]] Everyone should slow down AI development except for me `pillar:capabilities` `score:0.425`
 - [[everything-apple-announced-at-its-fall-iphone-event-from-the-foldable-iphone-duo.md]] Everything Apple announced at its fall iPhone event, from the foldable iPhone Du `pillar:capabilities` `score:0.305`
+- [[evil-attractor-states-in-llms.md]] Evil Attractor States in LLMs `pillar:capabilities` `score:0.355`
 - [[evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning.md]] Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning `pillar:capabilities` `score:0.305`
 - [[evolving-programming-languages-in-the-ai-era.md]] Evolving programming languages in the AI era `pillar:capabilities` `score:0.305`
 - [[ex-ftc-boss-khan-break-out-the-handcuffs-for-ai-ceos-citing-1934-precedent.md]] Ex-FTC boss Khan: break out the handcuffs for AI CEOs, citing 1934 precedent `pillar:capabilities` `score:0.255`
@@ -4828,6 +4831,7 @@
 - [[1jehuangjcode.md]] 1jehuang/jcode `pillar:patterns` `score:0.405`
 - [[1panel-devmaxkb.md]] 1Panel-dev/MaxKB `pillar:patterns` `score:0.405`
 - [[1password-launches-a-way-for-ai-agents-to-log-in-on-your-behalf-without-seeing-y.md]] 1Password launches a way for AI agents to log in on your behalf without seeing y `pillar:patterns` `score:0.305`
+- [[2026-was-the-year-ai-pace-quitting-became-a-thing.md]] 2026 was the year AI pace-quitting became a thing `pillar:patterns` `score:0.305`
 - [[4-hour-battery-storage-is-cheaper-to-install-than-gas-turbines-all-across-globe.md]] 4-hour battery storage is cheaper to install than gas turbines all across globe `pillar:patterns` `score:0.355`
 - [[4k-malicious-agent-skills-on-skillssh-deliver-a-windows-infostealer.md]] 4k malicious agent skills on skills.sh deliver a Windows infostealer `pillar:patterns` `score:0.405`
 - [[6-days-to-techcrunch-disrupt-2026-save-on-your-pass-before-doors-open.md]] 6 days to TechCrunch Disrupt 2026: Save on your pass before doors open `pillar:patterns` `score:0.305`
@@ -4975,6 +4979,7 @@
 - [[ax-googles-open-agentic-orchestrator.md]] AX – Google’s Open Agentic Orchestrator `pillar:patterns` `score:0.505`
 - [[axiom-math-wants-to-keep-ai-slop-out-of-mathematics.md]] Axiom Math wants to keep AI slop out of mathematics `pillar:patterns` `score:0.305`
 - [[bank-of-america-kindly-asks-that-you-don8217t-share-your-banking-password-with-y.md]] Bank of America kindly asks that you don&#8217;t share your banking password wit `pillar:patterns` `score:0.305`
+- [[bash-is-the-only-tool-a-coding-agent-needs.md]] Bash is the only tool a coding agent needs `pillar:patterns` `score:0.305`
 - [[basically-no-one-is-using-ai-agents-for-their-doordash-orders.md]] Basically no one is using AI agents for their DoorDash orders `pillar:patterns` `score:0.405`
 - [[be-skeptical-of-openais-rogue-hacker-agent-story.md]] Be skeptical of OpenAI's rogue hacker agent story `pillar:patterns` `score:0.6`
 - [[best-brain-for-agents-is-just-versioned-folders-of-markdown-files.md]] Best "Brain" for Agents Is Just Versioned Folders of Markdown Files `pillar:patterns` `score:0.365`
@@ -6251,6 +6256,7 @@
 - [[hesreallyhimawesome-claude-code.md]] hesreallyhim/awesome-claude-code `pillar:ecosystem` `score:0.58`
 - [[how-backlash-and-red-tape-continue-to-slow-data-centers-post-blue-wave.md]] How backlash and red tape continue to slow data centers post-Blue Wave `pillar:ecosystem` `score:0.305`
 - [[how-did-the-government-decide-openai8217s-frontier-model-was-safe-to-release.md]] How did the government decide OpenAI&#8217;s frontier model was safe to release? `pillar:ecosystem` `score:0.445`
+- [[how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp.md]] How Google builds a data center supply chain AI platform with ADK and MCP `pillar:ecosystem` `score:0.205`
 - [[how-higgsfield-built-a-fast-growing-business-around-ai-video.md]] How Higgsfield built a fast-growing business around AI video `pillar:ecosystem` `score:0.305`
 - [[how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo.md]] How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IP `pillar:ecosystem` `score:0.305`
 - [[how-openais-human-mistake-led-to-the-ai-powered-hack-on-hugging-face.md]] How OpenAI’s human mistake led to the AI-powered hack on Hugging Face `pillar:ecosystem` `score:0.445`

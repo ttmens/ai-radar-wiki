@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:02:40.332061+08:00",
-  "item_count": 5,
+  "generated_at": "2026-12-26T12:02:46.590668+08:00",
+  "item_count": 10,
   "items": [
     {
       "id": "the-grug-brained-developer-2022",
@@ -48,6 +48,50 @@
       "date": "2026-12-26"
     },
     {
+      "id": "daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows",
+      "label": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51053511",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "evil-attractor-states-in-llms",
+      "label": "Evil Attractor States in LLMs",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51054983",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "label": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "claude-opus-56-takes-the-1-spot-on-the-artificial-analysis-intelligence-index",
+      "label": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51056347",
+      "date": "2026-12-26"
+    },
+    {
       "id": "anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails",
       "label": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "summary": "暂无中文摘要",
@@ -57,10 +101,21 @@
       "source_type": "hn",
       "url": "https://news.ycombinator.com/item?id=51053188",
       "date": "2026-12-26"
+    },
+    {
+      "id": "bash-is-the-only-tool-a-coding-agent-needs",
+      "label": "Bash is the only tool a coding agent needs",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "patterns",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51055600",
+      "date": "2026-12-26"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11844,
-    "edges": 13387
+    "real_nodes": 11850,
+    "edges": 13393
   }
 }
