@@ -1,0 +1,111 @@
+{
+  "daily_summary": {
+    "date": "2026-12-27",
+    "headline": "今日 AI 情报 · 2026-12-27",
+    "overview": "今日共采集 16 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向的核心信号集中在模型能力。",
+        "evidence": [
+          {
+            "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
+            "title": "Frontier AI arrives in laptop-sized open models approximately 11 month",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51062875",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "walidboulanouarfreefall",
+            "title": "walidboulanouar/freefall",
+            "score": 0.51,
+            "url": "https://github.com/walidboulanouar/freefall",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "📱 产品模式: 3 | 🤖 技术能力: 13",
+    "total_items": 16,
+    "high_value_count": 11,
+    "all_today_ids": [
+      {
+        "id": "walidboulanouarfreefall",
+        "label": "walidboulanouar/freefall"
+      },
+      {
+        "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
+        "label": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+      },
+      {
+        "id": "ask-hn-how-are-you-hoping-to-build-a-business-in-the-ai-era",
+        "label": "Ask HN: How are you hoping to build a business in the AI era?"
+      },
+      {
+        "id": "pebble-mosaic-found-at-the-school-where-aristotle-taught-alexander-the-great",
+        "label": "Pebble mosaic found at the school where Aristotle taught Alexander the Great"
+      },
+      {
+        "id": "lost-our-home-in-georgia-to-eminent-domain-for-a-data-center",
+        "label": "Lost our home in Georgia to eminent domain for a data center"
+      },
+      {
+        "id": "proxmox-ve-flaw-lets-container-console-users-run-commands-as-root-on-the-host",
+        "label": "Proxmox VE flaw lets container console users run commands as root on the host"
+      },
+      {
+        "id": "ask-hn-how-would-ai-smell",
+        "label": "Ask HN: How Would AI Smell?"
+      },
+      {
+        "id": "cosyai-cooperative-self-hosting",
+        "label": "CosyAI: Cooperative Self-Hosting"
+      },
+      {
+        "id": "osai-defense",
+        "label": "OSAI Defense"
+      },
+      {
+        "id": "study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+        "label": "Study finds AI chatbots abandon safe medical advice when users push back"
+      },
+      {
+        "id": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "label": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+      },
+      {
+        "id": "turns-out-openais-agents-going-rogue-and-creating-a-daughter-was-bologna",
+        "label": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna"
+      },
+      {
+        "id": "new-model-decay",
+        "label": "New Model Decay"
+      },
+      {
+        "id": "show-hn-wholechip-swift-metal-41-fp8-training-2124-mlx-m6-probes",
+        "label": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
+      },
+      {
+        "id": "worldflow-large-scale-text-to-video-generation-in-representation-space",
+        "label": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space"
+      },
+      {
+        "id": "superintelligence-1-729m-sota-frontier-reasoning-language-model",
+        "label": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+      }
+    ],
+    "date_bj": "2026-12-27 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-27 16:03:17"
+  }
+}

@@ -1,20 +1,20 @@
 {
   "daily_summary": {
-    "date": "2026-12-26",
-    "headline": "今日 AI 情报 · 2026-12-26",
+    "date": "2026-12-27",
+    "headline": "今日 AI 情报 · 2026-12-27",
     "overview": "今日共采集 16 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "今日🤖 技术能力方向的核心信号集中在模型能力。",
         "evidence": [
           {
-            "id": "the-grug-brained-developer-2022",
-            "title": "The Grug Brained Developer (2022)",
-            "score": 0.47,
-            "url": "https://news.ycombinator.com/item?id=51049398",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
+            "title": "Frontier AI arrives in laptop-sized open models approximately 11 month",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51062875",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
@@ -25,102 +25,87 @@
         "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
-            "title": "2026 was the year AI pace-quitting became a thing",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "🔧 工具生态",
-        "pillar_key": "ecosystem",
-        "insight": "今日🔧 工具生态方向有新的动态。",
-        "evidence": [
-          {
-            "id": "how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-            "title": "How Google builds a data center supply chain AI platform with ADK and ",
-            "score": 0.2,
-            "url": "https://news.ycombinator.com/item?id=51051727",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "walidboulanouarfreefall",
+            "title": "walidboulanouar/freefall",
+            "score": 0.51,
+            "url": "https://github.com/walidboulanouar/freefall",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
       }
     ],
     "narratives": [],
-    "stats": "🤖 技术能力: 13 | 📱 产品模式: 2 | 🔧 工具生态: 1",
+    "stats": "📱 产品模式: 3 | 🤖 技术能力: 13",
     "total_items": 16,
-    "high_value_count": 10,
+    "high_value_count": 11,
     "all_today_ids": [
       {
-        "id": "the-grug-brained-developer-2022",
-        "label": "The Grug Brained Developer (2022)"
+        "id": "walidboulanouarfreefall",
+        "label": "walidboulanouar/freefall"
       },
       {
-        "id": "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments",
-        "label": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+        "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
+        "label": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
       },
       {
-        "id": "inference-cooperative",
-        "label": "Inference Cooperative"
+        "id": "ask-hn-how-are-you-hoping-to-build-a-business-in-the-ai-era",
+        "label": "Ask HN: How are you hoping to build a business in the AI era?"
       },
       {
-        "id": "the-grug-brained-developer",
-        "label": "The Grug Brained Developer"
+        "id": "pebble-mosaic-found-at-the-school-where-aristotle-taught-alexander-the-great",
+        "label": "Pebble mosaic found at the school where Aristotle taught Alexander the Great"
       },
       {
-        "id": "daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows",
-        "label": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+        "id": "lost-our-home-in-georgia-to-eminent-domain-for-a-data-center",
+        "label": "Lost our home in Georgia to eminent domain for a data center"
       },
       {
-        "id": "evil-attractor-states-in-llms",
-        "label": "Evil Attractor States in LLMs"
+        "id": "proxmox-ve-flaw-lets-container-console-users-run-commands-as-root-on-the-host",
+        "label": "Proxmox VE flaw lets container console users run commands as root on the host"
       },
       {
-        "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
-        "label": "2026 was the year AI pace-quitting became a thing"
+        "id": "ask-hn-how-would-ai-smell",
+        "label": "Ask HN: How Would AI Smell?"
       },
       {
-        "id": "claude-opus-56-takes-the-1-spot-on-the-artificial-analysis-intelligence-index",
-        "label": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
+        "id": "cosyai-cooperative-self-hosting",
+        "label": "CosyAI: Cooperative Self-Hosting"
       },
       {
-        "id": "anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails",
-        "label": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+        "id": "osai-defense",
+        "label": "OSAI Defense"
       },
       {
-        "id": "bash-is-the-only-tool-a-coding-agent-needs",
-        "label": "Bash is the only tool a coding agent needs"
+        "id": "study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+        "label": "Study finds AI chatbots abandon safe medical advice when users push back"
       },
       {
-        "id": "how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-        "label": "How Google builds a data center supply chain AI platform with ADK and MCP"
+        "id": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "label": "North Korean crypto hacks are reportedly powered by AI and social engineering"
       },
       {
-        "id": "abandonment-of-safe-medical-advice-by-llms-under-patient-resistance",
-        "label": "Abandonment of safe medical advice by LLMs under patient resistance"
+        "id": "turns-out-openais-agents-going-rogue-and-creating-a-daughter-was-bologna",
+        "label": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna"
       },
       {
-        "id": "hardening-neural-networks-for-space",
-        "label": "Hardening Neural Networks for Space"
+        "id": "new-model-decay",
+        "label": "New Model Decay"
       },
       {
-        "id": "astronauts-conduct-christmas-eve-spacewalk-to-repair-iss",
-        "label": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+        "id": "show-hn-wholechip-swift-metal-41-fp8-training-2124-mlx-m6-probes",
+        "label": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
       },
       {
-        "id": "series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh",
-        "label": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh"
+        "id": "worldflow-large-scale-text-to-video-generation-in-representation-space",
+        "label": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space"
       },
       {
-        "id": "show-hn-rogue-edit-open-weight-language-models-without-using-a-refusal-vector",
-        "label": "Show HN: Rogue – Edit open-weight language models without using a refusal vector"
+        "id": "superintelligence-1-729m-sota-frontier-reasoning-language-model",
+        "label": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
       }
     ],
-    "date_bj": "2026-12-26 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-26 18:02:12"
+    "date_bj": "2026-12-27 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-27 16:03:17"
   }
 }

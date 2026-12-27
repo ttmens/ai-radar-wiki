@@ -7730,3 +7730,17 @@
 ## [2026-12-26 18:02] sync v3 | 2 new | pillars: {'capabilities': 2}
 - create: abandonment-of-safe-medical-advice-by-llms-under-patient-resistance.md
 - create: hardening-neural-networks-for-space.md
+
+## [2026-12-27 16:03] sync v3 | 13 new | pillars: {'ecosystem': 1, 'capabilities': 11, 'patterns': 1}
+- create: frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later.md
+- create: worldflow-large-scale-text-to-video-generation-in-representation-space.md
+- create: osai-defense.md
+- create: pebble-mosaic-found-at-the-school-where-aristotle-taught-alexander-the-great.md
+- create: new-model-decay.md
+- create: proxmox-ve-flaw-lets-container-console-users-run-commands-as-root-on-the-host.md
+- create: ask-hn-how-would-ai-smell.md
+- create: cosyai-cooperative-self-hosting.md
+- create: ask-hn-how-are-you-hoping-to-build-a-business-in-the-ai-era.md
+- create: north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering.md
+- create: study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back.md
+- create: show-hn-wholechip-swift-metal-41-fp8-training-2124-mlx-m6-probes.md

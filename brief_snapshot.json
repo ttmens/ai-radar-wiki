@@ -1,121 +1,132 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T18:02:45.042948+08:00",
-  "item_count": 10,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T16:03:50.969206+08:00",
+  "item_count": 11,
   "items": [
     {
-      "id": "the-grug-brained-developer-2022",
-      "label": "The Grug Brained Developer (2022)",
+      "id": "walidboulanouarfreefall",
+      "label": "walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "pm_score": 0.505,
+      "pillar": "patterns",
+      "type": "github",
+      "source_type": "github",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
+      "label": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "summary": "暂无中文摘要",
-      "pm_score": 0.475,
+      "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51049398",
-      "date": "2026-12-26"
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "date": "2026-12-27"
     },
     {
-      "id": "ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-environments",
-      "label": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.425,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "date": "2026-12-26"
-    },
-    {
-      "id": "inference-cooperative",
-      "label": "Inference Cooperative",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.405,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51050669",
-      "date": "2026-12-26"
-    },
-    {
-      "id": "the-grug-brained-developer",
-      "label": "The Grug Brained Developer",
+      "id": "ask-hn-how-are-you-hoping-to-build-a-business-in-the-ai-era",
+      "label": "Ask HN: How are you hoping to build a business in the AI era?",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51049398",
-      "date": "2026-12-26"
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "date": "2026-12-27"
     },
     {
-      "id": "daedlockhyperbox-hyper-fast-email-client-linux-macos-and-windows",
-      "label": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "id": "pebble-mosaic-found-at-the-school-where-aristotle-taught-alexander-the-great",
+      "label": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51057952",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "lost-our-home-in-georgia-to-eminent-domain-for-a-data-center",
+      "label": "Lost our home in Georgia to eminent domain for a data center",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.375,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51060623",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "proxmox-ve-flaw-lets-container-console-users-run-commands-as-root-on-the-host",
+      "label": "Proxmox VE flaw lets container console users run commands as root on the host",
       "summary": "暂无中文摘要",
       "pm_score": 0.355,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51053511",
-      "date": "2026-12-26"
+      "url": "https://news.ycombinator.com/item?id=51063954",
+      "date": "2026-12-27"
     },
     {
-      "id": "evil-attractor-states-in-llms",
-      "label": "Evil Attractor States in LLMs",
+      "id": "ask-hn-how-would-ai-smell",
+      "label": "Ask HN: How Would AI Smell?",
       "summary": "暂无中文摘要",
-      "pm_score": 0.355,
+      "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51054983",
-      "date": "2026-12-26"
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "date": "2026-12-27"
     },
     {
-      "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "label": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "id": "cosyai-cooperative-self-hosting",
+      "label": "CosyAI: Cooperative Self-Hosting",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51052870",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "osai-defense",
+      "label": "OSAI Defense",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51070257",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "label": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "pm_score": 0.305,
       "pillar": "patterns",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "date": "2026-12-26"
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "date": "2026-12-27"
     },
     {
-      "id": "claude-opus-56-takes-the-1-spot-on-the-artificial-analysis-intelligence-index",
-      "label": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "summary": "暂无中文摘要",
+      "id": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "label": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "pm_score": 0.305,
       "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51056347",
-      "date": "2026-12-26"
-    },
-    {
-      "id": "anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails",
-      "label": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51053188",
-      "date": "2026-12-26"
-    },
-    {
-      "id": "bash-is-the-only-tool-a-coding-agent-needs",
-      "label": "Bash is the only tool a coding agent needs",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51055600",
-      "date": "2026-12-26"
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "date": "2026-12-27"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11852,
-    "edges": 13395
+    "real_nodes": 11868,
+    "edges": 13411
   }
 }
