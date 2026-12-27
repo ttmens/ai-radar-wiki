@@ -2,7 +2,7 @@
   "daily_summary": {
     "date": "2026-12-27",
     "headline": "今日 AI 情报 · 2026-12-27",
-    "overview": "今日共采集 16 条情报",
+    "overview": "今日共采集 17 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
@@ -36,8 +36,8 @@
       }
     ],
     "narratives": [],
-    "stats": "📱 产品模式: 3 | 🤖 技术能力: 13",
-    "total_items": 16,
+    "stats": "📱 产品模式: 3 | 🤖 技术能力: 14",
+    "total_items": 17,
     "high_value_count": 11,
     "all_today_ids": [
       {
@@ -103,9 +103,13 @@
       {
         "id": "superintelligence-1-729m-sota-frontier-reasoning-language-model",
         "label": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
+      },
+      {
+        "id": "intel-gpu-d270-software-ready-for-evolving-ai-models",
+        "label": "Intel GPU D270: Software Ready for Evolving AI Models"
       }
     ],
     "date_bj": "2026-12-27 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-27 16:03:17"
+    "generated_at_bj": "2026-12-27 18:02:13"
   }
 }

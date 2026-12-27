@@ -7744,3 +7744,6 @@
 - create: north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering.md
 - create: study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back.md
 - create: show-hn-wholechip-swift-metal-41-fp8-training-2124-mlx-m6-probes.md
+
+## [2026-12-27 18:02] sync v3 | 1 new | pillars: {'capabilities': 1}
+- create: intel-gpu-d270-software-ready-for-evolving-ai-models.md

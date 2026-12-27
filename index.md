@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-27 | Total pages: 7455
+> Last updated: 2026-12-27 | Total pages: 7456
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -1486,6 +1486,7 @@
 - [[insurers-claim-ai-is-already-increasing-healthcare-costs.md]] Insurers claim AI is already increasing healthcare costs `pillar:capabilities` `score:0.305`
 - [[insurtech-outmarket-raises-345m-just-months-after-prior-round.md]] Insurtech Outmarket raises $34.5M just months after prior round `pillar:capabilities` `score:0.305`
 - [[intel-d270-gpu-ai-acceleratorup-to-480-gb-lpddr5x.md]] Intel D270 GPU AI Accelerator–Up to 480 GB LPDDR5X `pillar:capabilities` `score:0.305`
+- [[intel-gpu-d270-software-ready-for-evolving-ai-models.md]] Intel GPU D270: Software Ready for Evolving AI Models `pillar:capabilities` `score:0.155`
 - [[intellectual-debt-after-generative-ai.md]] Intellectual Debt After Generative AI `pillar:capabilities` `score:0.375`
 - [[intelligence-per-watt-measuring-intelligence-efficiency-of-local-ai.md]] Intelligence per Watt: Measuring Intelligence Efficiency of Local AI `pillar:capabilities` `score:0.305`
 - [[interesting-fact-nvidia-took-enron8217s-place-on-the-s038p-500.md]] Interesting fact: Nvidia took Enron&#8217;s place on the S&#038;P 500 `pillar:capabilities` `score:0.305`
