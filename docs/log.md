@@ -7761,3 +7761,5 @@
 - create: trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit.md
 - create: google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography.md
 - create: asia-pacific-ends-2026-on-high-cyber-alert.md
+
+## [2026-12-28 18:01] sync v3 | 0 new | pillars: {}
