@@ -1,115 +1,111 @@
 {
   "daily_summary": {
-    "date": "2026-12-27",
-    "headline": "今日 AI 情报 · 2026-12-27",
-    "overview": "今日共采集 17 条情报",
+    "date": "2026-12-28",
+    "headline": "今日 AI 情报 · 2026-12-28",
+    "overview": "今日共采集 16 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向的核心信号集中在模型能力。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
-            "title": "Frontier AI arrives in laptop-sized open models approximately 11 month",
+            "id": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
+            "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=51062875",
+            "url": "https://news.ycombinator.com/item?id=51080837",
             "reason": "高价值信号"
           }
         ],
         "trend": "new"
       },
       {
-        "pillar": "📱 产品模式",
-        "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向有新的动态。",
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
         "evidence": [
           {
-            "id": "walidboulanouarfreefall",
-            "title": "walidboulanouar/freefall",
-            "score": 0.51,
-            "url": "https://github.com/walidboulanouar/freefall",
-            "reason": "高价值信号"
+            "id": "asia-pacific-ends-2026-on-high-cyber-alert",
+            "title": "Asia-Pacific ends 2026 on high cyber alert",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
     "narratives": [],
-    "stats": "📱 产品模式: 3 | 🤖 技术能力: 14",
-    "total_items": 17,
-    "high_value_count": 11,
+    "stats": "🤖 技术能力: 15 | 💰 商业趋势: 1",
+    "total_items": 16,
+    "high_value_count": 10,
     "all_today_ids": [
       {
-        "id": "walidboulanouarfreefall",
-        "label": "walidboulanouar/freefall"
+        "id": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
+        "label": "Anthropic engineer confirms putting a trojan in Claude Desktop"
       },
       {
-        "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximately-11-months-later",
-        "label": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+        "id": "anthropic-engineer-claude-should-be-allowed-to-kill-in-some-circumstances",
+        "label": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
       },
       {
-        "id": "ask-hn-how-are-you-hoping-to-build-a-business-in-the-ai-era",
-        "label": "Ask HN: How are you hoping to build a business in the AI era?"
+        "id": "ai-debt-insurance-cost-surges-to-record-level",
+        "label": "AI debt insurance cost surges to record level"
       },
       {
-        "id": "pebble-mosaic-found-at-the-school-where-aristotle-taught-alexander-the-great",
-        "label": "Pebble mosaic found at the school where Aristotle taught Alexander the Great"
+        "id": "model_citizens-40th-chaos-communication-congress",
+        "label": "Model_Citizens: 40th Chaos Communication Congress"
       },
       {
-        "id": "lost-our-home-in-georgia-to-eminent-domain-for-a-data-center",
-        "label": "Lost our home in Georgia to eminent domain for a data center"
+        "id": "japans-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai",
+        "label": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
       },
       {
-        "id": "proxmox-ve-flaw-lets-container-console-users-run-commands-as-root-on-the-host",
-        "label": "Proxmox VE flaw lets container console users run commands as root on the host"
+        "id": "ai-in-2050-three-obsessions-and-a-utopia",
+        "label": "AI in 2050: Three obsessions and a utopia"
       },
       {
-        "id": "ask-hn-how-would-ai-smell",
-        "label": "Ask HN: How Would AI Smell?"
+        "id": "google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "label": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
       },
       {
-        "id": "cosyai-cooperative-self-hosting",
-        "label": "CosyAI: Cooperative Self-Hosting"
+        "id": "dedicated-cryptanalysis-safeguards-for-gemini",
+        "label": "Dedicated Cryptanalysis Safeguards for Gemini"
       },
       {
-        "id": "osai-defense",
-        "label": "OSAI Defense"
+        "id": "asia-pacific-ends-2026-on-high-cyber-alert",
+        "label": "Asia-Pacific ends 2026 on high cyber alert"
       },
       {
-        "id": "study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-        "label": "Study finds AI chatbots abandon safe medical advice when users push back"
+        "id": "trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit",
+        "label": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevi"
       },
       {
-        "id": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-        "label": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+        "id": "nvidias-ai-chips-use-69-of-world-euv-capacity-up-from-1-in-2023",
+        "label": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
       },
       {
-        "id": "turns-out-openais-agents-going-rogue-and-creating-a-daughter-was-bologna",
-        "label": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna"
+        "id": "running-neural-nets-in-super-mario-bros-via-arbitrary-code-execution",
+        "label": "Running neural nets in Super Mario Bros. via arbitrary code execution"
       },
       {
-        "id": "new-model-decay",
-        "label": "New Model Decay"
+        "id": "optimizing-deepseek-v41-flash-1214-inference-on-a-single-gb10",
+        "label": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10"
       },
       {
-        "id": "show-hn-wholechip-swift-metal-41-fp8-training-2124-mlx-m6-probes",
-        "label": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
+        "id": "trump-says-us-has-launched-precision-strike-against-cuba",
+        "label": "Trump says US has launched 'precision strike' against Cuba"
       },
       {
-        "id": "worldflow-large-scale-text-to-video-generation-in-representation-space",
-        "label": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space"
+        "id": "time-for-anthropic-to-build-the-tower",
+        "label": "Time for Anthropic to Build the Tower"
       },
       {
-        "id": "superintelligence-1-729m-sota-frontier-reasoning-language-model",
-        "label": "Superintelligence 1: 72.9M SOTA frontier reasoning language model"
-      },
-      {
-        "id": "intel-gpu-d270-software-ready-for-evolving-ai-models",
-        "label": "Intel GPU D270: Software Ready for Evolving AI Models"
+        "id": "tailremote-a-webrtc-desktop-streaming-that-fits-on-a-floppy",
+        "label": "Tailremote, a WebRTC desktop streaming that fits on a floppy"
       }
     ],
-    "date_bj": "2026-12-27 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-27 18:02:13"
+    "date_bj": "2026-12-28 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-28 16:03:19"
   }
 }

@@ -7747,3 +7747,17 @@
 
 ## [2026-12-27 18:02] sync v3 | 1 new | pillars: {'capabilities': 1}
 - create: intel-gpu-d270-software-ready-for-evolving-ai-models.md
+
+## [2026-12-28 16:03] sync v3 | 14 new | pillars: {'capabilities': 13, 'business': 1}
+- create: anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop.md
+- create: ai-in-2050-three-obsessions-and-a-utopia.md
+- create: time-for-anthropic-to-build-the-tower.md
+- create: running-neural-nets-in-super-mario-bros-via-arbitrary-code-execution.md
+- create: model_citizens-40th-chaos-communication-congress.md
+- create: anthropic-engineer-claude-should-be-allowed-to-kill-in-some-circumstances.md
+- create: optimizing-deepseek-v41-flash-1214-inference-on-a-single-gb10.md
+- create: trump-says-us-has-launched-precision-strike-against-cuba.md
+- create: ai-debt-insurance-cost-surges-to-record-level.md
+- create: trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit.md
+- create: google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography.md
+- create: asia-pacific-ends-2026-on-high-cyber-alert.md

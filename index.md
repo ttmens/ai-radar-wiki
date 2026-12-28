@@ -1,6 +1,6 @@
 # AI Radar Wiki — Index
 > 面向 AI 产品经理的 4 大支柱知识库
-> Last updated: 2026-12-27 | Total pages: 7456
+> Last updated: 2026-12-28 | Total pages: 7472
 
 ## 🤖 Capabilities (模型与技术能力)
 > Context, Latency, Cost, Multimodal, Reasoning
@@ -168,6 +168,7 @@
 - [[ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it.md]] AI data centers are becoming harder to build, and neoclouds are feeling it `pillar:capabilities` `score:0.305`
 - [[ai-data-startup-micro1-reaches-500m-gross-run-rate-amid-ai-training-boom.md]] AI data startup Micro1 reaches $500M gross run rate amid AI training boom `pillar:capabilities` `score:0.255`
 - [[ai-datacenters-were-built-for-gpus-what-happens-when-you-remove-the-gpus.md]] AI Datacenters Were Built for GPUs. What Happens When You Remove the GPUs? `pillar:capabilities` `score:0.345`
+- [[ai-debt-insurance-cost-surges-to-record-level.md]] AI debt insurance cost surges to record level `pillar:capabilities` `score:0.425`
 - [[ai-delivers-zero-financial-payoff-to-most-companies-apollo-economist-says.md]] AI delivers ‘zero financial payoff’ to most companies, Apollo economist says `pillar:capabilities` `score:0.305`
 - [[ai-didnt-cause-the-tech-jobs-bust-but-it-explains-why-theres-no-recovery.md]] AI didn't cause the tech jobs bust, but it explains why there's no recovery `pillar:capabilities` `score:0.155`
 - [[ai-doesnt-generate-working-products-thats-still-your-job.md]] AI doesn't generate working products, that's still your job `pillar:capabilities` `score:0.155`
@@ -183,6 +184,7 @@
 - [[ai-handles-incidents-engineers-lose-touch-with-their-systems.md]] AI handles incidents, engineers lose touch with their systems `pillar:capabilities` `score:0.305`
 - [[ai-has-a-multiplying-effect-on-existing-technical-skills.md]] AI has a multiplying effect on existing technical skills `pillar:capabilities` `score:0.55`
 - [[ai-humanity-and-dr-manhattan-syndrome-a-communications-intervention.md]] AI, "Humanity", and Dr. Manhattan Syndrome: A Communications Intervention `pillar:capabilities` `score:0.33`
+- [[ai-in-2050-three-obsessions-and-a-utopia.md]] AI in 2050: Three obsessions and a utopia `pillar:capabilities` `score:0.355`
 - [[ai-in-mathematics-is-forcing-big-questions.md]] AI in mathematics is forcing big questions `pillar:capabilities` `score:0.395`
 - [[ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges.md]] AI inference startup Fal doubles its valuation to $16B as demand surges `pillar:capabilities` `score:0.305`
 - [[ai-is-a-technology-not-a-product.md]] AI is a technology not a product `pillar:capabilities` `score:0.465`
@@ -327,6 +329,8 @@
 - [[anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek.md]] Anthropic details distillation campaigns from Alibaba, Moonshot AI, and DeepSeek `pillar:capabilities` `score:0.305`
 - [[anthropic-employee-claims-general-proof-of-the-riemann-hypothesis-pdf.md]] Anthropic employee claims general proof of the Riemann Hypothesis [pdf] `pillar:capabilities` `score:0.505`
 - [[anthropic-employee-confirms-opus-56s-paranoia-about-rules-and-guardrails.md]] Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails `pillar:capabilities` `score:0.305`
+- [[anthropic-engineer-claude-should-be-allowed-to-kill-in-some-circumstances.md]] Anthropic engineer: "Claude should be allowed to kill in some circumstances" `pillar:capabilities` `score:0.455`
+- [[anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop.md]] Anthropic engineer confirms putting a trojan in Claude Desktop `pillar:capabilities` `score:0.505`
 - [[anthropic-gamma-and-clay-share-what-happens-when-enterprises-actually-deploy-ai.md]] Anthropic, Gamma, and Clay share what happens when enterprises actually deploy A `pillar:capabilities` `score:0.305`
 - [[anthropic-gets-its-first-court-win-over-the-pentagons-supply-chain-risk-label.md]] Anthropic gets its first court win over the Pentagon’s supply-chain risk label `pillar:capabilities` `score:0.305`
 - [[anthropic-has-made-a-major-breakthrough-in-theoretical-cryptanalysis.md]] Anthropic has made a major breakthrough in theoretical cryptanalysis `pillar:capabilities` `score:0.505`
@@ -801,6 +805,7 @@
 - [[debian-votes-to-allow-responsible-use-of-generative-ai.md]] Debian votes to allow "responsible use of generative AI" `pillar:capabilities` `score:0.425`
 - [[debpalashvoicestudio.md]] debpalash/VoiceStudio `pillar:capabilities` `score:0.405`
 - [[declare-is-a-ui-language-for-you-and-your-ai.md]] Declare is a UI language for you and your AI `pillar:capabilities` `score:0.205`
+- [[dedicated-cryptanalysis-safeguards-for-gemini.md]] Dedicated Cryptanalysis Safeguards for Gemini `pillar:capabilities` `score:0.305`
 - [[deepfakesfaceswap.md]] deepfakes/faceswap `pillar:capabilities` `score:0.58`
 - [[deepl-acquires-mixhalo-for-live-event-audio-streaming-and-translation.md]] DeepL acquires Mixhalo for live-event audio streaming and translation `pillar:capabilities` `score:0.48`
 - [[deeplearning4jdeeplearning4j.md]] deeplearning4j/deeplearning4j `pillar:capabilities` `score:0.58`
@@ -1171,6 +1176,7 @@
 - [[google-releases-three-new-gemini-models-but-no-35-pro.md]] Google releases three new Gemini models — but no 3.5 Pro `pillar:capabilities` `score:0.48`
 - [[google-rolls-out-fake-call-detection-to-protect-against-ai-deepfake-impersonatio.md]] Google rolls out fake call detection to protect against AI deepfake impersonatio `pillar:capabilities` `score:0.515`
 - [[google-says-it-fixed-more-chrome-bugs-in-june-than-over-the-past-two-years-thank.md]] Google says it fixed more Chrome bugs in June than over the past two years, than `pillar:capabilities` `score:0.515`
+- [[google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography.md]] Google says it’s adding guardrails to prevent Gemini from weakening cryptography `pillar:capabilities` `score:0.305`
 - [[google-sent-me-to-collections-gcps-20-min-ai-alert-fired-10h-late-76k-bill.md]] Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill) `pillar:capabilities` `score:0.425`
 - [[google-takes-a-page-out-of-meta8217s-book-announces-new-audio-powered-smart-glas.md]] Google takes a page out of Meta&#8217;s book, announces new audio-powered smart `pillar:capabilities` `score:0.48`
 - [[google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-t.md]] Google takes Dreambeans to India in bid to bring AI-generated personal stories t `pillar:capabilities` `score:0.305`
@@ -1533,6 +1539,7 @@
 - [[jank-the-native-clojure-dialect-with-seamless-c-interop.md]] Jank – The native Clojure dialect with seamless C++ interop `pillar:capabilities` `score:0.205`
 - [[japan-favoured-by-ai-models-when-tested-on-open-ended-cultural-questions.md]] Japan favoured by AI models when tested on open-ended cultural questions `pillar:capabilities` `score:0.305`
 - [[japan-internet-giant-gmo-says-hackers-posted-stolen-customer-data.md]] Japan internet giant GMO says hackers posted stolen customer data `pillar:capabilities` `score:0.305`
+- [[japans-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai.md]] Japan's word of the year is 'gyurareru', a term for losing your job to AI `pillar:capabilities` `score:0.425`
 - [[jaron-lanier-on-parallels-between-ai-and-social-media.md]] Jaron Lanier on parallels between AI and social media `pillar:capabilities` `score:0.155`
 - [[jeeves-reasoning-improves-jev-like-decision-models.md]] Jeeves. Reasoning improves Jev-like decision models `pillar:capabilities` `score:0.405`
 - [[jeff-bezos8217s-prometheus-raises-12b-to-build-an-8216artificial-general-enginee.md]] Jeff Bezos&#8217;s Prometheus raises $12B to build an &#8216;artificial general `pillar:capabilities` `score:0.515`
@@ -1854,6 +1861,7 @@
 - [[mlfoundationsopen_clip.md]] mlfoundations/open_clip `pillar:capabilities` `score:0.615`
 - [[mmorpg-world-of-claudecraft-vibe-coded-with-fable-5.md]] Mmorpg World of ClaudeCraft, vibe coded with Fable 5 `pillar:capabilities` `score:0.33`
 - [[model-training-as-code.md]] Model Training as Code `pillar:capabilities` `score:0.395`
+- [[model_citizens-40th-chaos-communication-congress.md]] Model_Citizens: 40th Chaos Communication Congress `pillar:capabilities` `score:0.425`
 - [[models-can-communicate-via-inference-servers-despite-being-sandboxed.md]] Models Can Communicate via Inference Servers Despite Being Sandboxed `pillar:capabilities` `score:0.425`
 - [[modelscopefunasr.md]] modelscope/FunASR `pillar:capabilities` `score:0.405`
 - [[modern-decor-may-be-straining-peoples-brains.md]] Modern decor may be straining people's brains `pillar:capabilities` `score:0.375`
@@ -2006,6 +2014,7 @@
 - [[nvidia8217s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up.md]] Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch `pillar:capabilities` `score:0.305`
 - [[nvidia8217s-stock-gives-back-its-huang-bump-entirely.md]] Nvidia&#8217;s stock gives back its Huang bump entirely `pillar:capabilities` `score:0.305`
 - [[nvidias-ai-advantage-is-moving-beyond-the-gpu.md]] Nvidia’s AI advantage is moving beyond the GPU `pillar:capabilities` `score:0.305`
+- [[nvidias-ai-chips-use-69-of-world-euv-capacity-up-from-1-in-2023.md]] Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 `pillar:capabilities` `score:0.255`
 - [[nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn.md]] Nvidia’s crisis has corporate governance experts reaching for the popcorn `pillar:capabilities` `score:0.305`
 - [[nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang.md]] Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang `pillar:capabilities` `score:0.305`
 - [[oai-math-revised-a-community-hub-for-revising-openais-math-write-ups.md]] Oai-math-revised: a community hub for revising OpenAI's math write-ups `pillar:capabilities` `score:0.205`
@@ -2154,6 +2163,7 @@
 - [[opentpu-an-open-source-ai-accelerator-developed-by-ai.md]] OpenTPU – An open-source AI accelerator, developed by AI `pillar:capabilities` `score:0.455`
 - [[opera-introduces-a-new-web-standard-to-let-users-deploy-ai-locally-in-their-brow.md]] Opera introduces a new web standard to let users deploy AI locally in their brow `pillar:capabilities` `score:0.305`
 - [[optimizing-decision-models-by-asking-side-questions.md]] Optimizing Decision Models by Asking Side Questions `pillar:capabilities` `score:0.155`
+- [[optimizing-deepseek-v41-flash-1214-inference-on-a-single-gb10.md]] Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10 `pillar:capabilities` `score:0.205`
 - [[optimizing-rustcs-next-trait-solver.md]] Optimizing Rustc's next trait solver `pillar:capabilities` `score:0.255`
 - [[opus-55-is-good-at-explainer-videos.md]] Opus 5.5 is good at explainer videos `pillar:capabilities` `score:0.355`
 - [[opus-55-is-the-most-condescending-model.md]] Opus 5.5 is the most condescending model `pillar:capabilities` `score:0.305`
@@ -2384,6 +2394,7 @@
 - [[runlayer-rippling-drop-lawsuits-but-the-brouhaha-is-still-a-cautionary-tale-for.md]] Runlayer, Rippling drop lawsuits — but the brouhaha is still a cautionary tale f `pillar:capabilities` `score:0.255`
 - [[running-a-289m-parameter-llm-on-an-8-microcontroller.md]] Running a 28.9M parameter LLM on an $8 microcontroller `pillar:capabilities` `score:0.515`
 - [[running-local-models-is-good-now.md]] Running local models is good now `pillar:capabilities` `score:0.53`
+- [[running-neural-nets-in-super-mario-bros-via-arbitrary-code-execution.md]] Running neural nets in Super Mario Bros. via arbitrary code execution `pillar:capabilities` `score:0.255`
 - [[runway-launches-ai-model-router-as-generative-media-gets-crowded.md]] Runway launches AI model router as generative media gets crowded `pillar:capabilities` `score:0.48`
 - [[runway-started-by-helping-filmmakers-now-it-wants-to-beat-google-at-ai.md]] Runway started by helping filmmakers. Now it wants to beat Google at AI. `pillar:capabilities` `score:0.515`
 - [[rust-and-slint-on-a-jailbroken-kindle.md]] Rust (and Slint) on a Jailbroken Kindle `pillar:capabilities` `score:0.26`
@@ -2882,6 +2893,7 @@
 - [[systranfaster-whisper.md]] SYSTRAN/faster-whisper `pillar:capabilities` `score:0.405`
 - [[tabfm-a-zero-shot-foundation-model-for-tabular-data.md]] TabFM: A zero-shot foundation model for tabular data `pillar:capabilities` `score:0.38`
 - [[tailcat-like-netcat-but-over-tailscales-data-plane.md]] Tailcat – Like netcat, but over Tailscale’s data plane `pillar:capabilities` `score:0.455`
+- [[tailremote-a-webrtc-desktop-streaming-that-fits-on-a-floppy.md]] Tailremote, a WebRTC desktop streaming that fits on a floppy `pillar:capabilities` `score:0.155`
 - [[tailscale-didnt-stop-the-hugging-face-intrusion.md]] Tailscale didn't stop the Hugging Face intrusion `pillar:capabilities` `score:0.425`
 - [[tailscale-ssh-investigation-and-remediation-update.md]] Tailscale SSH: Investigation and remediation update `pillar:capabilities` `score:0.425`
 - [[tailtalk-a-modern-async-user-space-appletalk-stack-with-rust-and-tokio.md]] TailTalk: A modern async user space AppleTalk stack with Rust and Tokio `pillar:capabilities` `score:0.155`
@@ -3097,6 +3109,7 @@
 - [[tidal-ai-policy.md]] Tidal AI Policy `pillar:capabilities` `score:0.56`
 - [[tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-mus.md]] Tidal to ban and remove millions of AI-generated tracks as AI slop inundates mus `pillar:capabilities` `score:0.305`
 - [[tilly-norwood8217s-press-tour-is-going-about-as-well-as-you8217d-expect-for-an-a.md]] Tilly Norwood&#8217;s press tour is going about as well as you&#8217;d expect fo `pillar:capabilities` `score:0.305`
+- [[time-for-anthropic-to-build-the-tower.md]] Time for Anthropic to Build the Tower `pillar:capabilities` `score:0.155`
 - [[time-travel-in-braid-2015.md]] Time Travel in Braid (2015) `pillar:capabilities` `score:0.255`
 - [[timestral-mistral-release-time-series-foundation-models.md]] Timestral: Mistral release time-series foundation models `pillar:capabilities` `score:0.205`
 - [[timothée-chalamet-closes-snl-with-a-plea-for-ai-guardrails.md]] Timothée Chalamet closes SNL with a plea for AI guardrails `pillar:capabilities` `score:0.305`
@@ -3136,7 +3149,9 @@
 - [[trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huang8217s-ret.md]] Trump reportedly called into Nvidia board meeting to advocate for Huang&#8217;s `pillar:capabilities` `score:0.305`
 - [[trump-says-ex-nvidia-ceo-jensen-huang8217s-affair-with-an-alleged-chinese-spy-di.md]] Trump says ex-Nvidia CEO Jensen Huang&#8217;s affair with an alleged Chinese spy `pillar:capabilities` `score:0.305`
 - [[trump-says-it8217s-time-to-rebrand-ai-with-a-new-name-and-he8217s-also-creating.md]] Trump says it&#8217;s time to rebrand AI with a new name — and he&#8217;s also c `pillar:capabilities` `score:0.305`
+- [[trump-says-us-has-launched-precision-strike-against-cuba.md]] Trump says US has launched 'precision strike' against Cuba `pillar:capabilities` `score:0.155`
 - [[trump-unveils-his-new-super-intelligence-force.md]] Trump unveils his new Super Intelligence Force `pillar:capabilities` `score:0.305`
+- [[trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit.md]] Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevi `pillar:capabilities` `score:0.305`
 - [[trusting-trust-attack-against-an-entire-linux-distribution.md]] Trusting-Trust Attack against an Entire Linux Distribution `pillar:capabilities` `score:0.205`
 - [[truth-is-not-a-direction-a-tarski-attack-on-llm-probes.md]] Truth is not a direction: a Tarski attack on LLM probes `pillar:capabilities` `score:0.295`
 - [[trying-to-make-a-loop-auto-vectorize.md]] Trying to Make a Loop Auto-Vectorize `pillar:capabilities` `score:0.205`
@@ -6978,6 +6993,7 @@
 - [[as-ai-companies-race-to-go-public-who-else-is-along-for-the-ride.md]] As AI companies race to go public, who else is along for the ride? `pillar:business` `score:0.445`
 - [[as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isn8217t-a-virtue.md]] As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn&#8217;t a virtu `pillar:business` `score:0.305`
 - [[as-openai-files-for-ipo-sam-altman8217s-eye-scanning-company-is-doing-layoffs-re.md]] As OpenAI files for IPO, Sam Altman&#8217;s eye-scanning company is doing layoff `pillar:business` `score:0.41`
+- [[asia-pacific-ends-2026-on-high-cyber-alert.md]] Asia-Pacific ends 2026 on high cyber alert `pillar:business` `score:0.305`
 - [[at-techcrunch-disrupt-2026-all-your-m038a-ques.md]] At TechCrunch Disrupt 2026, all your M&#038;A questions will be answered `pillar:business` `score:0.1`
 - [[australian-energy-retailers-must-provide-three-hours-of-free-daytime-electricity.md]] Australian energy retailers must provide three hours of free daytime electricity `pillar:business` `score:0.465`
 - [[austria-lobbies-eu-to-host-anthropic-after-us-access-curbs.md]] Austria Lobbies EU to Host Anthropic After US Access Curbs `pillar:business` `score:0.445`

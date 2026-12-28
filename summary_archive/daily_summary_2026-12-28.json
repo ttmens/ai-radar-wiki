@@ -1,0 +1,111 @@
+{
+  "daily_summary": {
+    "date": "2026-12-28",
+    "headline": "今日 AI 情报 · 2026-12-28",
+    "overview": "今日共采集 16 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
+            "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51080837",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "💰 商业趋势",
+        "pillar_key": "business",
+        "insight": "今日💰 商业趋势方向有新的动态。",
+        "evidence": [
+          {
+            "id": "asia-pacific-ends-2026-on-high-cyber-alert",
+            "title": "Asia-Pacific ends 2026 on high cyber alert",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 15 | 💰 商业趋势: 1",
+    "total_items": 16,
+    "high_value_count": 10,
+    "all_today_ids": [
+      {
+        "id": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
+        "label": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+      },
+      {
+        "id": "anthropic-engineer-claude-should-be-allowed-to-kill-in-some-circumstances",
+        "label": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
+      },
+      {
+        "id": "ai-debt-insurance-cost-surges-to-record-level",
+        "label": "AI debt insurance cost surges to record level"
+      },
+      {
+        "id": "model_citizens-40th-chaos-communication-congress",
+        "label": "Model_Citizens: 40th Chaos Communication Congress"
+      },
+      {
+        "id": "japans-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai",
+        "label": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
+      },
+      {
+        "id": "ai-in-2050-three-obsessions-and-a-utopia",
+        "label": "AI in 2050: Three obsessions and a utopia"
+      },
+      {
+        "id": "google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "label": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+      },
+      {
+        "id": "dedicated-cryptanalysis-safeguards-for-gemini",
+        "label": "Dedicated Cryptanalysis Safeguards for Gemini"
+      },
+      {
+        "id": "asia-pacific-ends-2026-on-high-cyber-alert",
+        "label": "Asia-Pacific ends 2026 on high cyber alert"
+      },
+      {
+        "id": "trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit",
+        "label": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevi"
+      },
+      {
+        "id": "nvidias-ai-chips-use-69-of-world-euv-capacity-up-from-1-in-2023",
+        "label": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+      },
+      {
+        "id": "running-neural-nets-in-super-mario-bros-via-arbitrary-code-execution",
+        "label": "Running neural nets in Super Mario Bros. via arbitrary code execution"
+      },
+      {
+        "id": "optimizing-deepseek-v41-flash-1214-inference-on-a-single-gb10",
+        "label": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10"
+      },
+      {
+        "id": "trump-says-us-has-launched-precision-strike-against-cuba",
+        "label": "Trump says US has launched 'precision strike' against Cuba"
+      },
+      {
+        "id": "time-for-anthropic-to-build-the-tower",
+        "label": "Time for Anthropic to Build the Tower"
+      },
+      {
+        "id": "tailremote-a-webrtc-desktop-streaming-that-fits-on-a-floppy",
+        "label": "Tailremote, a WebRTC desktop streaming that fits on a floppy"
+      }
+    ],
+    "date_bj": "2026-12-28 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-28 16:03:19"
+  }
+}
