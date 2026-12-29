@@ -1,0 +1,26 @@
+{
+  "title": "Compute-Efficient Continual Adaptation of Elastic RAN Neural Networks via Physical Measurements",
+  "summary": "Deploying neural networks (NNs) in radio access networks (RANs) requires continual adaptation to evolving wireless environments while supporting inference under varying computational budgets. However, existing adaptation methods often incur substantial update computation or rely on architecture-dependent representations, limiting their applicability to elastic NNs. This paper proposes PhyLiteAdapt, a compute-efficient continual adaptation framework that exploits wireless physical measurements to establish a common adaptation space across elastic subnetworks. To accommodate heterogeneous subnetwork adaptation requirements, PhyLiteAdapt augments a frozen elastic backbone with a parameterized shared analytic adaptation branch, which is incrementally updated through sufficient statistics without historical training-data replay or backpropagation. Under common quadratic fitting conditions, we prove that the optimal shared readout equals the mean of independently optimized readouts and characterize the excess fitting loss induced by sharing. The affine structure of the optimal readout further separates high-dimensional readout learning from residualization selection. To determine effective adaptation configurations, we derive a heterogeneity-aware analytical reference for residualization and calibrate fusion coefficients under native task metrics. Experiments on wireless localization, beam selection, and OFDM channel estimation show that PhyLiteAdapt reduces cumulative update FLOPs by 24.3%--36.9% compared with RanPAC, while reducing the family-mean localization error by 43.5%, RSS loss by 0.330 dB, and NMSE by 0.141 dB, respectively.",
+  "url": "http://arxiv.org/abs/2612.44120v1",
+  "authors": [
+    "Kuiyuan Ding",
+    "Caili Guo",
+    "Yang Yang",
+    "Jiangbo Dong",
+    "Dong Wei"
+  ],
+  "published": "2026-12-28T02:22:51Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "inference",
+    "training",
+    "neural network",
+    "parameter"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

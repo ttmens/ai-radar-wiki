@@ -1,121 +1,352 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T18:01:52.764075+08:00",
-  "item_count": 10,
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:05:15.734547+08:00",
+  "item_count": 31,
   "items": [
     {
-      "id": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
-      "label": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "id": "linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding",
+      "label": "Linux man-pages are no longer maintained due to lack of funding",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "business",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51093501",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "us-launches-airstrikes-on-cuba",
+      "label": "US launches airstrikes on Cuba",
       "summary": "暂无中文摘要",
       "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51080837",
-      "date": "2026-12-28"
+      "url": "https://news.ycombinator.com/item?id=51083354",
+      "date": "2026-12-29"
     },
     {
-      "id": "anthropic-engineer-claude-should-be-allowed-to-kill-in-some-circumstances",
-      "label": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "id": "check-if-claude-desktops-hidden-device-check-ran-on-your-computer",
+      "label": "Check if Claude Desktop's hidden device check ran on your computer",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51093851",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "time-to-declaude",
+      "label": "Time to DeClaude",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.505,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51093837",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "anthropic-is-stealing-researchers-work-worldwideand-banning-their-accounts",
+      "label": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.475,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51086611",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "removing-a-fraud-prevention-test-from-claude",
+      "label": "Removing a fraud prevention test from Claude",
       "summary": "暂无中文摘要",
       "pm_score": 0.455,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51079241",
-      "date": "2026-12-28"
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "date": "2026-12-29"
     },
     {
-      "id": "ai-debt-insurance-cost-surges-to-record-level",
-      "label": "AI debt insurance cost surges to record level",
+      "id": "every-rogue-ai-incident-was-prompted-to-go-rogue",
+      "label": "Every \"rogue AI\" incident was prompted to go rogue",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51077249",
-      "date": "2026-12-28"
+      "url": "https://news.ycombinator.com/item?id=51098769",
+      "date": "2026-12-29"
     },
     {
-      "id": "model_citizens-40th-chaos-communication-congress",
-      "label": "Model_Citizens: 40th Chaos Communication Congress",
+      "id": "somebodygpt-humans-replace-ai",
+      "label": "SomebodyGPT – Humans Replace AI",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51074580",
-      "date": "2026-12-28"
+      "url": "https://news.ycombinator.com/item?id=51086663",
+      "date": "2026-12-29"
     },
     {
-      "id": "japans-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai",
-      "label": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "id": "what-will-enter-the-public-domain-in-2027",
+      "label": "What will enter the public domain in 2027?",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51072023",
-      "date": "2026-12-28"
+      "url": "https://news.ycombinator.com/item?id=51092981",
+      "date": "2026-12-29"
     },
     {
-      "id": "ai-in-2050-three-obsessions-and-a-utopia",
-      "label": "AI in 2050: Three obsessions and a utopia",
+      "id": "fraude-anthropic-wall-of-shame",
+      "label": "Fraude – Anthropic Wall of Shame",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51093899",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "biology-wont-fall-to-ai-the-way-math-did",
+      "label": "Biology won't fall to AI the way math did",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.405,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51065739",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "hkudsvibe-trading",
+      "label": "HKUDS/Vibe-Trading",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "pm_score": 0.405,
+      "pillar": "patterns",
+      "type": "github",
+      "source_type": "github",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "ai-is-making-everything-sound-the-same",
+      "label": "AI is making everything sound the same",
       "summary": "暂无中文摘要",
       "pm_score": 0.355,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51079804",
-      "date": "2026-12-28"
+      "url": "https://news.ycombinator.com/item?id=51099528",
+      "date": "2026-12-29"
     },
     {
-      "id": "google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "label": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "id": "openrouter-for-uncensored-models",
+      "label": "OpenRouter for Uncensored Models",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.355,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51097527",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "label": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "techcrunch",
+      "source_type": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "can-a-word-guessing-game-keep-ai-under-control",
+      "label": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "date": "2026-12-28"
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-29"
     },
     {
-      "id": "dedicated-cryptanalysis-safeguards-for-gemini",
-      "label": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "id": "lockfree-programming-a-mental-model",
+      "label": "Lockfree Programming: A Mental Model",
       "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51074534",
-      "date": "2026-12-28"
+      "url": "https://news.ycombinator.com/item?id=51069475",
+      "date": "2026-12-29"
     },
     {
-      "id": "asia-pacific-ends-2026-on-high-cyber-alert",
-      "label": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "pm_score": 0.305,
-      "pillar": "business",
-      "type": "techcrunch",
-      "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "date": "2026-12-28"
-    },
-    {
-      "id": "trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit",
-      "label": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevi",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "id": "ai8217s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "label": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "date": "2026-12-28"
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "show-hn-stem-fission-a-new-music-source-separation-model",
+      "label": "Show HN: Stem Fission, a new music source separation model",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51094636",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "identical-mean-field-predictionsexponentially-different-width-requirements",
+      "label": "Identical Mean-Field Predictions,Exponentially Different Width Requirements",
+      "summary": "How wide must a network be to follow its infinite-width limit throughout training? The limiting predictions alone cannot tell us. We construct two initializations of one two-layer network whose limiting predictions agree at every time. To keep the mean prediction within $ε$ of this path, one needs w",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44103v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "slower-where-it-counts-layer-selective-flashattention-under-a-fixed-time-budget",
+      "label": "Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget",
+      "summary": "In bfloat16 training, FlashAttention processes more tokens per second than PyTorch's Math backend, but Math's gradients can align more closely with a full-precision (FP32) reference. Even when FlashAttention yields lower validation loss than Math in a fixed time, it need not be the best choice for e",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44163v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "unifying-seismic-measurements-reveals-computational-plasticity-in-a-large-langua",
+      "label": "Unifying seismic measurements reveals computational plasticity in a large langua",
+      "summary": "A central goal of scientific machine learning is to translate complex observations into quantitative descriptions of the physical world. Here we pursue this goal in seismology with SeisAct, a single model that unifies diverse seismic measurements. SeisAct combines high-resolution waveform features w",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44155v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "can-personalized-agents-really-forget-a-multi-scenario-benchmark-for-selective-f",
+      "label": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective",
+      "summary": "Long-term memory enables personalized language agents to accumulate user knowledge through ongoing interactions. Reliable memory management also requires selective forgetting: suppressing information and its subsequent influence according to user intent, temporal validity, and long-term value, while",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44150v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "what-does-a-fixed-probe-measure-embedding-scale-and-class-counts-in-few-shot-eva",
+      "label": "What Does a Fixed Probe Measure? Embedding Scale and Class Counts in Few-Shot Ev",
+      "summary": "Text benchmarks often compare encoders by fitting a classifier to each encoder's output. On a task about proposed bills, 19 of 24 encoders tie at 70.4% accuracy because the classifier always predicts the more frequent answer. We derive a sufficient condition under which the vectors vary too little t",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44156v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "large-scale-circulation-precursor-pathways-for-the-prediction-of-the-us-springti",
+      "label": "Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Spring",
+      "summary": "Springtime mesoscale convective systems (MCSs) bring heavy rainfall and damaging winds to the central and eastern United States, yet their timing and location remain difficult to predict several days in advance. This study examines large-scale circulation precursors of MCSs and their dynamical origi",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44136v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "the-malice-floor-robots-do-not-need-to-be-cheaper-than-you",
+      "label": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You",
+      "summary": "Standard automation models compare machine prices with posted wages, yet certified human output also incurs undetected adversarial losses and ongoing verification overhead. We formalize the Malice Floor ($M_{\\min} > 0$), a strictly positive lower bound on effective human unit cost caused by self-int",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44159v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "egotui-egocentric-tactile-universal-interface-from-human-to-humanoid",
+      "label": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
+      "summary": "Egocentric human video scales dexterous manipulation data collection yet lacks the high-dimensional tactile sensing needed for contact-rich tasks. Parallel-jaw grippers and bulky visuotactile sensors make data collection with bare hands unfeasible, whereas tactile gloves and exoskeletons provide onl",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44148v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "oracle-efficient-first-order-regret-bounds-for-general-agnostic-contextual-bandi",
+      "label": "Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandi",
+      "summary": "We resolve the COLT 2017 open problem of Agarwal et al. 2017 on oracle-efficient first-order regret bounds for i.i.d. agnostic contextual bandits with $K \\ge 2$ actions and a finite policy class $Π$. Without knowing the horizon $T$ or the optimal policy's cumulative expected loss $L^*$, our algorith",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44162v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "latent-hermite-interpolation-for-ais-trajectory-reconstruction-with-kinematic-co",
+      "label": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Co",
+      "summary": "While deep learning has significantly advanced maritime route optimization and safety, frequent signal interruptions in Automatic Identification System (AIS) data degrade the performance of trajectory-dependent tasks. Existing imputation approaches face a fundamental trade-off: conventional interpol",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44115v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "compute-efficient-continual-adaptation-of-elastic-ran-neural-networks-via-physic",
+      "label": "Compute-Efficient Continual Adaptation of Elastic RAN Neural Networks via Physic",
+      "summary": "Deploying neural networks (NNs) in radio access networks (RANs) requires continual adaptation to evolving wireless environments while supporting inference under varying computational budgets. However, existing adaptation methods often incur substantial update computation or rely on architecture-depe",
+      "pm_score": 0.305,
+      "pillar": "capabilities",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44120v1",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "universal-designs-optimal-algorithms-for-online-d-optimal-design-of-experiments",
+      "label": "Universal designs: Optimal algorithms for online D-optimal design of experiments",
+      "summary": "We study the fully adversarial online D-optimal experimental design problem. In each round, the learner reallocates the experimental budget over $n$ experiments before observing the $r$-dimensional information vectors, and suffers the negative log-determinant of the resulting information matrix. The",
+      "pm_score": 0.305,
+      "pillar": "ecosystem",
+      "type": "papers",
+      "source_type": "papers",
+      "url": "http://arxiv.org/abs/2612.44108v1",
+      "date": "2026-12-29"
     }
   ],
   "graph_totals": {
-    "real_nodes": 11885,
-    "edges": 13428
+    "real_nodes": 11917,
+    "edges": 13464
   }
 }

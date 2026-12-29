@@ -7763,3 +7763,35 @@
 - create: asia-pacific-ends-2026-on-high-cyber-alert.md
 
 ## [2026-12-28 18:01] sync v3 | 0 new | pillars: {}
+
+## [2026-12-29 16:05] sync v3 | 31 new | pillars: {'patterns': 1, 'capabilities': 26, 'ecosystem': 3, 'business': 1}
+- create: hkudsvibe-trading.md
+- create: slower-where-it-counts-layer-selective-flashattention-under-a-fixed-time-budget.md
+- create: oracle-efficient-first-order-regret-bounds-for-general-agnostic-contextual-bandi.md
+- create: the-malice-floor-robots-do-not-need-to-be-cheaper-than-you.md
+- create: what-does-a-fixed-probe-measure-embedding-scale-and-class-counts-in-few-shot-eva.md
+- create: unifying-seismic-measurements-reveals-computational-plasticity-in-a-large-langua.md
+- create: can-personalized-agents-really-forget-a-multi-scenario-benchmark-for-selective-f.md
+- create: egotui-egocentric-tactile-universal-interface-from-human-to-humanoid.md
+- create: large-scale-circulation-precursor-pathways-for-the-prediction-of-the-us-springti.md
+- create: compute-efficient-continual-adaptation-of-elastic-ran-neural-networks-via-physic.md
+- create: latent-hermite-interpolation-for-ais-trajectory-reconstruction-with-kinematic-co.md
+- create: universal-designs-optimal-algorithms-for-online-d-optimal-design-of-experiments.md
+- create: identical-mean-field-predictionsexponentially-different-width-requirements.md
+- create: removing-a-fraud-prevention-test-from-claude.md
+- create: openrouter-for-uncensored-models.md
+- create: what-will-enter-the-public-domain-in-2027.md
+- create: time-to-declaude.md
+- create: check-if-claude-desktops-hidden-device-check-ran-on-your-computer.md
+- create: linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding.md
+- create: lockfree-programming-a-mental-model.md
+- create: every-rogue-ai-incident-was-prompted-to-go-rogue.md
+- create: show-hn-stem-fission-a-new-music-source-separation-model.md
+- create: us-launches-airstrikes-on-cuba.md
+- create: ai-is-making-everything-sound-the-same.md
+- create: fraude-anthropic-wall-of-shame.md
+- create: biology-wont-fall-to-ai-the-way-math-did.md
+- create: ai8217s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch.md
+- create: can-a-word-guessing-game-keep-ai-under-control.md
+- create: when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027.md
+- create: show-hn-kalino-a-10-mb-open-source-alternative-to-openai-skydive.md

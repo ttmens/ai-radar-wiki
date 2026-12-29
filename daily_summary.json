@@ -1,20 +1,50 @@
 {
   "daily_summary": {
-    "date": "2026-12-28",
-    "headline": "今日 AI 情报 · 2026-12-28",
-    "overview": "今日共采集 16 条情报",
+    "date": "2026-12-29",
+    "headline": "今日 AI 情报 · 2026-12-29",
+    "overview": "AI安全与信任正成为规模化部署的关键挑战",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "AI安全与信任正成为规模化部署的关键挑战。该方向的具体信号：安全/漏洞。",
         "evidence": [
           {
-            "id": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
-            "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+            "id": "us-launches-airstrikes-on-cuba",
+            "title": "US launches airstrikes on Cuba",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=51080837",
+            "url": "https://news.ycombinator.com/item?id=51083354",
             "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "hkudsvibe-trading",
+            "title": "HKUDS/Vibe-Trading",
+            "score": 0.41,
+            "url": "https://github.com/HKUDS/Vibe-Trading",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向的核心信号集中在安全/漏洞。",
+        "evidence": [
+          {
+            "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+            "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+            "reason": "里程碑式进展"
           }
         ],
         "trend": "new"
@@ -25,87 +55,158 @@
         "insight": "今日💰 商业趋势方向有新的动态。",
         "evidence": [
           {
-            "id": "asia-pacific-ends-2026-on-high-cyber-alert",
-            "title": "Asia-Pacific ends 2026 on high cyber alert",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding",
+            "title": "Linux man-pages are no longer maintained due to lack of funding",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51093501",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [],
-    "stats": "🤖 技术能力: 15 | 💰 商业趋势: 1",
-    "total_items": 16,
-    "high_value_count": 10,
-    "all_today_ids": [
+    "narratives": [
       {
-        "id": "anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop",
-        "label": "Anthropic engineer confirms putting a trojan in Claude Desktop"
-      },
-      {
-        "id": "anthropic-engineer-claude-should-be-allowed-to-kill-in-some-circumstances",
-        "label": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
-      },
-      {
-        "id": "ai-debt-insurance-cost-surges-to-record-level",
-        "label": "AI debt insurance cost surges to record level"
-      },
-      {
-        "id": "model_citizens-40th-chaos-communication-congress",
-        "label": "Model_Citizens: 40th Chaos Communication Congress"
-      },
-      {
-        "id": "japans-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai",
-        "label": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
-      },
-      {
-        "id": "ai-in-2050-three-obsessions-and-a-utopia",
-        "label": "AI in 2050: Three obsessions and a utopia"
-      },
-      {
-        "id": "google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-        "label": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
-      },
-      {
-        "id": "dedicated-cryptanalysis-safeguards-for-gemini",
-        "label": "Dedicated Cryptanalysis Safeguards for Gemini"
-      },
-      {
-        "id": "asia-pacific-ends-2026-on-high-cyber-alert",
-        "label": "Asia-Pacific ends 2026 on high cyber alert"
-      },
-      {
-        "id": "trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit",
-        "label": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevi"
-      },
-      {
-        "id": "nvidias-ai-chips-use-69-of-world-euv-capacity-up-from-1-in-2023",
-        "label": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
-      },
-      {
-        "id": "running-neural-nets-in-super-mario-bros-via-arbitrary-code-execution",
-        "label": "Running neural nets in Super Mario Bros. via arbitrary code execution"
-      },
-      {
-        "id": "optimizing-deepseek-v41-flash-1214-inference-on-a-single-gb10",
-        "label": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10"
-      },
-      {
-        "id": "trump-says-us-has-launched-precision-strike-against-cuba",
-        "label": "Trump says US has launched 'precision strike' against Cuba"
-      },
-      {
-        "id": "time-for-anthropic-to-build-the-tower",
-        "label": "Time for Anthropic to Build the Tower"
-      },
-      {
-        "id": "tailremote-a-webrtc-desktop-streaming-that-fits-on-a-floppy",
-        "label": "Tailremote, a WebRTC desktop streaming that fits on a floppy"
+        "title": "AI安全与信任正成为规模化部署的关键挑战",
+        "body": "今日2条情报涉及AI安全与信任议题。关键事件包括：The Malice Floor: Robots Do Not Need to , Universal designs: Optimal algorithms fo。具体信号：安全漏洞。安全已从技术问题升级为企业级AI采购的核心决策因素。PM需要在产品设计中将安全/合规作为一等公民。",
+        "type": "bottleneck",
+        "action": "建议：审查当前产品的安全/信任/合规设计，是否需要升级。这是获取企业客户的关键竞争力。"
       }
     ],
-    "date_bj": "2026-12-28 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-28 18:01:20"
+    "stats": "💰 商业趋势: 1 | 🤖 技术能力: 27 | 📱 产品模式: 1 | 🔧 工具生态: 3",
+    "total_items": 32,
+    "high_value_count": 31,
+    "all_today_ids": [
+      {
+        "id": "linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding",
+        "label": "Linux man-pages are no longer maintained due to lack of funding"
+      },
+      {
+        "id": "us-launches-airstrikes-on-cuba",
+        "label": "US launches airstrikes on Cuba"
+      },
+      {
+        "id": "check-if-claude-desktops-hidden-device-check-ran-on-your-computer",
+        "label": "Check if Claude Desktop's hidden device check ran on your computer"
+      },
+      {
+        "id": "time-to-declaude",
+        "label": "Time to DeClaude"
+      },
+      {
+        "id": "anthropic-is-stealing-researchers-work-worldwideand-banning-their-accounts",
+        "label": "Anthropic is stealing researchers' work worldwide–and banning their accounts"
+      },
+      {
+        "id": "removing-a-fraud-prevention-test-from-claude",
+        "label": "Removing a fraud prevention test from Claude"
+      },
+      {
+        "id": "every-rogue-ai-incident-was-prompted-to-go-rogue",
+        "label": "Every \"rogue AI\" incident was prompted to go rogue"
+      },
+      {
+        "id": "somebodygpt-humans-replace-ai",
+        "label": "SomebodyGPT – Humans Replace AI"
+      },
+      {
+        "id": "what-will-enter-the-public-domain-in-2027",
+        "label": "What will enter the public domain in 2027?"
+      },
+      {
+        "id": "fraude-anthropic-wall-of-shame",
+        "label": "Fraude – Anthropic Wall of Shame"
+      },
+      {
+        "id": "biology-wont-fall-to-ai-the-way-math-did",
+        "label": "Biology won't fall to AI the way math did"
+      },
+      {
+        "id": "hkudsvibe-trading",
+        "label": "HKUDS/Vibe-Trading"
+      },
+      {
+        "id": "ai-is-making-everything-sound-the-same",
+        "label": "AI is making everything sound the same"
+      },
+      {
+        "id": "openrouter-for-uncensored-models",
+        "label": "OpenRouter for Uncensored Models"
+      },
+      {
+        "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+        "label": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+      },
+      {
+        "id": "can-a-word-guessing-game-keep-ai-under-control",
+        "label": "Can a word-guessing game keep AI under control?"
+      },
+      {
+        "id": "lockfree-programming-a-mental-model",
+        "label": "Lockfree Programming: A Mental Model"
+      },
+      {
+        "id": "ai8217s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+        "label": "AI&#8217;s gift to workers in 2027 could be more security holes to patch"
+      },
+      {
+        "id": "show-hn-stem-fission-a-new-music-source-separation-model",
+        "label": "Show HN: Stem Fission, a new music source separation model"
+      },
+      {
+        "id": "identical-mean-field-predictionsexponentially-different-width-requirements",
+        "label": "Identical Mean-Field Predictions,Exponentially Different Width Requirements"
+      },
+      {
+        "id": "slower-where-it-counts-layer-selective-flashattention-under-a-fixed-time-budget",
+        "label": "Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget"
+      },
+      {
+        "id": "unifying-seismic-measurements-reveals-computational-plasticity-in-a-large-langua",
+        "label": "Unifying seismic measurements reveals computational plasticity in a large langua"
+      },
+      {
+        "id": "can-personalized-agents-really-forget-a-multi-scenario-benchmark-for-selective-f",
+        "label": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective"
+      },
+      {
+        "id": "what-does-a-fixed-probe-measure-embedding-scale-and-class-counts-in-few-shot-eva",
+        "label": "What Does a Fixed Probe Measure? Embedding Scale and Class Counts in Few-Shot Ev"
+      },
+      {
+        "id": "large-scale-circulation-precursor-pathways-for-the-prediction-of-the-us-springti",
+        "label": "Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Spring"
+      },
+      {
+        "id": "the-malice-floor-robots-do-not-need-to-be-cheaper-than-you",
+        "label": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You"
+      },
+      {
+        "id": "egotui-egocentric-tactile-universal-interface-from-human-to-humanoid",
+        "label": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid"
+      },
+      {
+        "id": "oracle-efficient-first-order-regret-bounds-for-general-agnostic-contextual-bandi",
+        "label": "Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandi"
+      },
+      {
+        "id": "latent-hermite-interpolation-for-ais-trajectory-reconstruction-with-kinematic-co",
+        "label": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Co"
+      },
+      {
+        "id": "compute-efficient-continual-adaptation-of-elastic-ran-neural-networks-via-physic",
+        "label": "Compute-Efficient Continual Adaptation of Elastic RAN Neural Networks via Physic"
+      },
+      {
+        "id": "universal-designs-optimal-algorithms-for-online-d-optimal-design-of-experiments",
+        "label": "Universal designs: Optimal algorithms for online D-optimal design of experiments"
+      },
+      {
+        "id": "show-hn-kalino-a-10-mb-open-source-alternative-to-openai-skydive",
+        "label": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive"
+      }
+    ],
+    "date_bj": "2026-12-29 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-29 16:04:42"
   }
 }

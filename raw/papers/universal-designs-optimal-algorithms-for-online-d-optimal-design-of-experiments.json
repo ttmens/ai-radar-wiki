@@ -1,0 +1,20 @@
+{
+  "title": "Universal designs: Optimal algorithms for online D-optimal design of experiments",
+  "summary": "We study the fully adversarial online D-optimal experimental design problem. In each round, the learner reallocates the experimental budget over $n$ experiments before observing the $r$-dimensional information vectors, and suffers the negative log-determinant of the resulting information matrix. The competition is against the best fixed allocation in hindsight over $T$ rounds. When $r=1$, we recover classical online portfolio selection, with sharp regret bound $O((n-1)\\log T)$. In general, Minkowski's determinant inequality gives regret $O(r(n-1)\\log T)$ for a tempered Gibbsian predictor generalizing Cover's Universal Portfolios. This can be substantially improved near saturation ($n-r$ small): we find an algorithm with regret $O(\\min\\{r,n-r\\}(n-r)\\log(nT))$ for $1\\le r\\le n$, and show tightness up to a factor subpolynomial in $\\min\\{r,n-r\\}$. In particular, for $r=n-1$ the $(n-1)^2$ factor reduces to $1$. We also prove a matching excess risk guarantee for regularized empirical risk minimization in the i.i.d. setting, bypassing online-to-batch conversion. These improvements rely on several observations. First, in the complementary regime $n/2<r<n$, we strengthen $1/r$-mixability of the log-determinant loss to $1/(n-r)$-mixability, by replacing the posterior mean with a certain minimax predictor. Verifying complementary mixability reduces to a sharp inequality for random projectors of a given rank. Its generalization to arbitrary positive-semidefinite matrices extends the sharp lower bound on total variation distance via means and variances, proved by Nishiyama (arXiv:2212.05820, 2022); it also gives a stochastic improvement of the sharp Hadamard-product inequality due to Vybíral (Adv. Math., 2020) and Khare (Proc. Amer. Math. Soc., 2021). Improvement of $n-1$ to $n-r$ is due to a variance reduction technique, emulating the matching improvement in the i.i.d. setting.",
+  "url": "http://arxiv.org/abs/2612.44108v1",
+  "authors": [
+    "Ehsan Asadollahi",
+    "Dmitrii M. Ostrovskii"
+  ],
+  "published": "2026-12-28T02:09:41Z",
+  "tag": "Paper",
+  "pillar": "ecosystem",
+  "pillar_keywords": [
+    "serving"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

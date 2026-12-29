@@ -1,0 +1,21 @@
+{
+  "title": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You",
+  "summary": "Standard automation models compare machine prices with posted wages, yet certified human output also incurs undetected adversarial losses and ongoing verification overhead. We formalize the Malice Floor ($M_{\\min} > 0$), a strictly positive lower bound on effective human unit cost caused by self-interested worker gaming and persistent checking bills. At a fixed positive wage, those non-wage costs add a fraction $τ$ to payroll and advance replacement parity by $\\log_2(1+τ)$ halvings under exponential machine decline. When wages and monitoring designs adjust jointly, the Malice Floor is the infimum across all admissible contracts, below which even unpaid labor costs more than automation. We characterize when this floor remains strictly positive and show that a recurring human-review bill ($M_R = q_R u_R$ for review share $q_R$ and unit review cost $u_R$) stalls replacement once $M_R \\ge M_{\\min}$. Under independent majority voting near random guessing, how accuracy responds to pay determines whether total voting cost vanishes at zero wage. We calibrate this wedge across nine work categories; in our anonymous micro-task benchmark (USD 2/hr at 200 tasks/hr), one-second screening at USD 8/hr exceeds the wage once usable share drops below 22.22%. Because these thresholds price output under specified protocols, realized adoption also depends on task substitutability and rival employers' choices.",
+  "url": "http://arxiv.org/abs/2612.44159v1",
+  "authors": [
+    "Yixi Liu",
+    "Haoyu Gao"
+  ],
+  "published": "2026-12-28T03:05:28Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "benchmark",
+    "accuracy"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

@@ -1,0 +1,23 @@
+{
+  "title": "What Does a Fixed Probe Measure? Embedding Scale and Class Counts in Few-Shot Evaluation",
+  "summary": "Text benchmarks often compare encoders by fitting a classifier to each encoder's output. On a task about proposed bills, 19 of 24 encoders tie at 70.4% accuracy because the classifier always predicts the more frequent answer. We derive a sufficient condition under which the vectors vary too little to overcome the score advantage of a more frequent class. Across 16 datasets the classifier omits the class given two examples in 2,599 of 2,600 fits. The bound explains 1,900 omissions without test labels. After standardizing the vectors and balancing class weights, we correct for uncertainty in class centers by changing only the intercepts. Mean accuracy rises from 46.32% to 50.79%, while mean recall for the classes with the most examples falls by 10.99 percentage points.",
+  "url": "http://arxiv.org/abs/2612.44156v1",
+  "authors": [
+    "Xinyi Shi"
+  ],
+  "published": "2026-12-28T03:02:59Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "benchmark",
+    "embedding",
+    "accuracy",
+    "recall",
+    "dataset"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

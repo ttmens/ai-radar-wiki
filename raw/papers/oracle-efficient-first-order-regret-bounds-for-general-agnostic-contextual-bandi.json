@@ -1,0 +1,19 @@
+{
+  "title": "Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandits",
+  "summary": "We resolve the COLT 2017 open problem of Agarwal et al. 2017 on oracle-efficient first-order regret bounds for i.i.d. agnostic contextual bandits with $K \\ge 2$ actions and a finite policy class $Π$. Without knowing the horizon $T$ or the optimal policy's cumulative expected loss $L^*$, our algorithm achieves expected regret $O((\\ln(KT))^{3/2}\\sqrt{K(\\ln|Π| + \\ln T)\\, L^*} + K(\\ln|Π| + \\ln(KT))(\\ln(KT))^2)$ using a sublinear expected number of purely nonnegative weighted calls to an offline cost-sensitive classification oracle $O_{\\mathrm{CSC}}$. First, we prove an unconditional lower bound showing that every proper contextual bandit algorithm, even with unlimited computation, suffers $Ω(\\min\\{|Π|, \\sqrt{T}\\})$ regret when $L^* = 0$, establishing that an improper post-context playing rule downweighting small-probability actions is strictly necessary and ruling out standard inverse-propensity weighting for the expected loss. To overcome this obstruction, we minimize a convex potential defined directly in terms of the unobserved conditional expected losses. Pairing this loss-weighted potential with a smooth improper playing rule cancels unobservable losses in its gradient, yielding a bounded, nonnegative importance-weighted gradient estimator that we optimize via online Frank--Wolfe.",
+  "url": "http://arxiv.org/abs/2612.44162v1",
+  "authors": [
+    "Teodor V. Marinov"
+  ],
+  "published": "2026-12-28T03:08:11Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "gradient"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

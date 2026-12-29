@@ -1,0 +1,21 @@
+{
+  "title": "Identical Mean-Field Predictions,Exponentially Different Width Requirements",
+  "summary": "How wide must a network be to follow its infinite-width limit throughout training? The limiting predictions alone cannot tell us. We construct two initializations of one two-layer network whose limiting predictions agree at every time. To keep the mean prediction within $ε$ of this path, one needs width of order $ε^{-2}$, but the other needs width exponential in a power of $1/ε$. In the second network, a small sampling imbalance sets two groups of neurons in motion. Their linear effects cancel, but their quadratic effect grows as the training residual shrinks. When the two meet, the finite network fits \\emph{earlier} than its limit. For fixed data, bounded smooth features and limiting training loss $O(t^{-c})$, $0<c<2$, we prove the sharp worst-case bias rate $(\\log N)^{-c/(2-c)}$ in gradient flow and small-step gradient descent. In a tuned tanh network we predict individual training times from initial counts and determine when a spread in the weights erases the advantage.",
+  "url": "http://arxiv.org/abs/2612.44103v1",
+  "authors": [
+    "Yuyang Wang",
+    "Jirong Yang"
+  ],
+  "published": "2026-12-28T02:03:05Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "training",
+    "gradient"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

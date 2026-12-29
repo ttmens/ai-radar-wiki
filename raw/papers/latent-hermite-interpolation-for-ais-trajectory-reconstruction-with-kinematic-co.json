@@ -1,0 +1,22 @@
+{
+  "title": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Constraints",
+  "summary": "While deep learning has significantly advanced maritime route optimization and safety, frequent signal interruptions in Automatic Identification System (AIS) data degrade the performance of trajectory-dependent tasks. Existing imputation approaches face a fundamental trade-off: conventional interpolation methods fail to preserve geometric and kinematic constraints, whereas deep learning models capture complex patterns but often generate physically inconsistent trajectories. To address this limitation, we propose Latent Hermite Interpolation (LHI), a hybrid framework that explicitly enforces kinematic constraints while preserving data-driven flexibility. This design enables LHI to enforce explicit physical boundary conditions while maintaining the flexibility of data-driven modeling. Extensive experiments demonstrate that LHI accurately reconstructs complex vessel trajectories while strictly satisfying kinematic constraints. Moreover, the proposed method significantly reduces computational cost, particularly for long-sequence trajectory prediction tasks. These results highlight the effectiveness of LHI as a robust and efficient solution for AIS trajectory imputation.",
+  "url": "http://arxiv.org/abs/2612.44115v1",
+  "authors": [
+    "Gawon Lee",
+    "Hyerim Bae",
+    "Dohee Kim"
+  ],
+  "published": "2026-12-28T02:16:49Z",
+  "tag": "Paper",
+  "pillar": "ecosystem",
+  "pillar_keywords": [
+    "framework",
+    "serving"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}
