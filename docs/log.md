@@ -7795,3 +7795,31 @@
 - create: can-a-word-guessing-game-keep-ai-under-control.md
 - create: when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027.md
 - create: show-hn-kalino-a-10-mb-open-source-alternative-to-openai-skydive.md
+
+## [2026-12-30 08:05] sync v3 | 26 new | pillars: {'capabilities': 19, 'ecosystem': 3, 'patterns': 4}
+- create: reelvolve-recursively-self-evolving-code-video-agents.md
+- create: look-ahead-together-act-locally-learning-a-shared-predictive-brain-for-multi-rob.md
+- create: lexa-scaling-language-model-adaptation-beyond-gpu-memory.md
+- create: rl-can-be-unscrambled-llm-checkpoints-show-what-was-really-rewarded.md
+- create: trading-off-autonomy-and-learning-with-adaptive-llm-cascades.md
+- create: molecular-dynamics-with-universal-hamiltonian-flow-maps-across-chemical-space.md
+- create: a-predictive-framework-for-non-stationary-change-point-detection.md
+- create: risto-and-intraday-context-factored-order-book-tokenization-and-session-memory-f.md
+- create: dsparse-long-context-kv-retrieval-for-parallel-speculative-decoding.md
+- create: piece-by-piece-automatic-multimodal-registration-of-unplaced-image-tiles.md
+- create: swwc-bnf-a-computable-six-writings-formalism-for-chinese-word-level-morphology-f.md
+- create: constant-share-compute-optimal-recursive-self-improvement.md
+- create: marlin-4b-26-gb-model-beating-mistral-24b-and-gemma-12b-at-115ts.md
+- create: small-quirky-needy-building-language-models-from-scratch-video.md
+- create: show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-like-artex.md
+- create: show-hn-melbourne-in-3d-with-its-real-trams-trains-and-buses-moving-live.md
+- create: why-anthropic-is-a-bad-company.md
+- create: im-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude.md
+- create: medical-imaging-how-x-ray-ct-ultrasound-pet-and-mri-work.md
+- create: what-is-glistening-summit-evidence-of-more-fingerprinting-inside-claude.md
+- create: we-dug-we-pestered-we-published-our-favorite-scoops-of-2026.md
+- create: xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars.md
+- create: nvidia8217s-biggest-startup-bets-since-2023-from-ai-labs-to-robots.md
+- create: ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027.md
+- create: show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model.md
+- create: show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser.md

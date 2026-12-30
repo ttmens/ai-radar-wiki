@@ -1,0 +1,21 @@
+{
+  "title": "A predictive framework for non-stationary change-point detection",
+  "summary": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian posterior prediction. We use the supermartingale property of the predictive likelihood ratios under the no-change law to bound the average run length to false alarm from below. We then bound the worst-case detection delay in terms of cumulative prediction regret. When the time required to accumulate a given amount of information is asymptotically the same across change points, we derive a matching minimax lower bound. Under suitable regularity conditions, each procedure is first-order asymptotically optimal if the positive part of its cumulative prediction regret is negligible relative to the cumulative post-change Kullback--Leibler information. Numerical experiments illustrate how prediction error affects detection delay at targeted false-alarm rates.",
+  "url": "http://arxiv.org/abs/2612.45359v1",
+  "authors": [
+    "Alex Huang",
+    "Jonghyeok Lee",
+    "Yao Xie"
+  ],
+  "published": "2026-12-28T18:49:54Z",
+  "tag": "Paper",
+  "pillar": "patterns",
+  "pillar_keywords": [
+    "rag"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

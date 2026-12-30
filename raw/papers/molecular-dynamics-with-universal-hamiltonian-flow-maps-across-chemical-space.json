@@ -1,0 +1,26 @@
+{
+  "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+  "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectories. Our approach learns universal Hamiltonian flow maps (UHFMs) by combining instantaneous force matching with temporal self-consistency across integration timesteps. Trained on nearly four million static structures and quantum-mechanical force labels, a single UHFM generalizes across molecular systems, conformations and a continuous range of integration timesteps without per-system fine-tuning. At timesteps of 25fs, our model closely reproduces conformational populations and transition statistics of conventional MLFF simulations and achieves 27x higher throughput than a state-of-the-art MLFF for a system of 192,000 atoms. The same UHFM model captures complex biomolecular processes, including protein-ligand dissociation. By varying the timestep, simulations can automatically fast-forward through metastable states and slow down to resolve molecular events of interest in greater detail. Thus UHFMs enable learning of transferable finite-time dynamics. Our approach opens a scalable path to accelerating long-timescale molecular simulations.",
+  "url": "http://arxiv.org/abs/2612.45361v1",
+  "authors": [
+    "Winfried Ripken",
+    "Michael Plainer",
+    "Gregor Lied",
+    "J. Thorben Frank",
+    "Max Eissler"
+  ],
+  "published": "2026-12-28T18:50:34Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "fine-tuning",
+    "throughput",
+    "dataset",
+    "gan"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

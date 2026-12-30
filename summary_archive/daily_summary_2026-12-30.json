@@ -1,0 +1,166 @@
+{
+  "daily_summary": {
+    "date": "2026-12-30",
+    "headline": "今日 AI 情报 · 2026-12-30",
+    "overview": "今日共采集 26 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "im-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude",
+            "title": "I'm starting to feel like I need a lawyer present when talking to Clau",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51104148",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+            "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+            "title": "AI will get cheaper to use, and pricier to build, in 2027",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 19 | 📱 产品模式: 4 | 🔧 工具生态: 3",
+    "total_items": 26,
+    "high_value_count": 23,
+    "all_today_ids": [
+      {
+        "id": "im-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude",
+        "label": "I'm starting to feel like I need a lawyer present when talking to Claude"
+      },
+      {
+        "id": "why-anthropic-is-a-bad-company",
+        "label": "Why Anthropic is a bad company"
+      },
+      {
+        "id": "marlin-4b-26-gb-model-beating-mistral-24b-and-gemma-12b-at-115ts",
+        "label": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
+      },
+      {
+        "id": "show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model",
+        "label": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
+      },
+      {
+        "id": "small-quirky-needy-building-language-models-from-scratch-video",
+        "label": "Small, quirky, needy: building language models from scratch [video]"
+      },
+      {
+        "id": "medical-imaging-how-x-ray-ct-ultrasound-pet-and-mri-work",
+        "label": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work"
+      },
+      {
+        "id": "what-is-glistening-summit-evidence-of-more-fingerprinting-inside-claude",
+        "label": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?"
+      },
+      {
+        "id": "xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+        "label": "XPeng CEO says humanoid robots could become more profitable than its cars"
+      },
+      {
+        "id": "nvidia8217s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
+        "label": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots"
+      },
+      {
+        "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+        "label": "We dug, we pestered, we published: our favorite scoops of 2026"
+      },
+      {
+        "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+        "label": "AI will get cheaper to use, and pricier to build, in 2027"
+      },
+      {
+        "id": "constant-share-compute-optimal-recursive-self-improvement",
+        "label": "Constant Share: Compute-Optimal Recursive Self-Improvement"
+      },
+      {
+        "id": "trading-off-autonomy-and-learning-with-adaptive-llm-cascades",
+        "label": "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
+      },
+      {
+        "id": "look-ahead-together-act-locally-learning-a-shared-predictive-brain-for-multi-rob",
+        "label": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-R"
+      },
+      {
+        "id": "swwc-bnf-a-computable-six-writings-formalism-for-chinese-word-level-morphology-f",
+        "label": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology,"
+      },
+      {
+        "id": "rl-can-be-unscrambled-llm-checkpoints-show-what-was-really-rewarded",
+        "label": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded"
+      },
+      {
+        "id": "reelvolve-recursively-self-evolving-code-video-agents",
+        "label": "Reelvolve: Recursively Self-Evolving Code-Video Agents"
+      },
+      {
+        "id": "piece-by-piece-automatic-multimodal-registration-of-unplaced-image-tiles",
+        "label": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles"
+      },
+      {
+        "id": "molecular-dynamics-with-universal-hamiltonian-flow-maps-across-chemical-space",
+        "label": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space"
+      },
+      {
+        "id": "dsparse-long-context-kv-retrieval-for-parallel-speculative-decoding",
+        "label": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding"
+      },
+      {
+        "id": "lexa-scaling-language-model-adaptation-beyond-gpu-memory",
+        "label": "LexA: Scaling Language Model Adaptation Beyond GPU Memory"
+      },
+      {
+        "id": "a-predictive-framework-for-non-stationary-change-point-detection",
+        "label": "A predictive framework for non-stationary change-point detection"
+      },
+      {
+        "id": "risto-and-intraday-context-factored-order-book-tokenization-and-session-memory-f",
+        "label": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory"
+      },
+      {
+        "id": "show-hn-melbourne-in-3d-with-its-real-trams-trains-and-buses-moving-live",
+        "label": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live"
+      },
+      {
+        "id": "show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-like-artex",
+        "label": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
+      },
+      {
+        "id": "show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser",
+        "label": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser"
+      }
+    ],
+    "date_bj": "2026-12-30 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-30 08:04:36"
+  }
+}

@@ -1,19 +1,19 @@
 {
   "daily_summary": {
-    "date": "2026-12-29",
-    "headline": "今日 AI 情报 · 2026-12-29",
-    "overview": "AI安全与信任正成为规模化部署的关键挑战",
+    "date": "2026-12-30",
+    "headline": "今日 AI 情报 · 2026-12-30",
+    "overview": "今日共采集 26 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "AI安全与信任正成为规模化部署的关键挑战。该方向的具体信号：安全/漏洞。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "us-launches-airstrikes-on-cuba",
-            "title": "US launches airstrikes on Cuba",
+            "id": "im-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude",
+            "title": "I'm starting to feel like I need a lawyer present when talking to Clau",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=51083354",
+            "url": "https://news.ycombinator.com/item?id=51104148",
             "reason": "高价值信号"
           }
         ],
@@ -25,10 +25,10 @@
         "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "hkudsvibe-trading",
-            "title": "HKUDS/Vibe-Trading",
-            "score": 0.41,
-            "url": "https://github.com/HKUDS/Vibe-Trading",
+            "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+            "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+            "score": 0.3,
+            "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
@@ -37,176 +37,130 @@
       {
         "pillar": "🔧 工具生态",
         "pillar_key": "ecosystem",
-        "insight": "今日🔧 工具生态方向的核心信号集中在安全/漏洞。",
+        "insight": "今日🔧 工具生态方向有新的动态。",
         "evidence": [
           {
-            "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-            "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+            "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+            "title": "AI will get cheaper to use, and pricier to build, in 2027",
             "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-            "reason": "里程碑式进展"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "💰 商业趋势",
-        "pillar_key": "business",
-        "insight": "今日💰 商业趋势方向有新的动态。",
-        "evidence": [
-          {
-            "id": "linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding",
-            "title": "Linux man-pages are no longer maintained due to lack of funding",
-            "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=51093501",
-            "reason": "高价值信号"
+            "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [
-      {
-        "title": "AI安全与信任正成为规模化部署的关键挑战",
-        "body": "今日2条情报涉及AI安全与信任议题。关键事件包括：The Malice Floor: Robots Do Not Need to , Universal designs: Optimal algorithms fo。具体信号：安全漏洞。安全已从技术问题升级为企业级AI采购的核心决策因素。PM需要在产品设计中将安全/合规作为一等公民。",
-        "type": "bottleneck",
-        "action": "建议：审查当前产品的安全/信任/合规设计，是否需要升级。这是获取企业客户的关键竞争力。"
-      }
-    ],
-    "stats": "💰 商业趋势: 1 | 🤖 技术能力: 27 | 📱 产品模式: 1 | 🔧 工具生态: 3",
-    "total_items": 32,
-    "high_value_count": 31,
+    "narratives": [],
+    "stats": "🤖 技术能力: 19 | 📱 产品模式: 4 | 🔧 工具生态: 3",
+    "total_items": 26,
+    "high_value_count": 23,
     "all_today_ids": [
       {
-        "id": "linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding",
-        "label": "Linux man-pages are no longer maintained due to lack of funding"
+        "id": "im-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude",
+        "label": "I'm starting to feel like I need a lawyer present when talking to Claude"
       },
       {
-        "id": "us-launches-airstrikes-on-cuba",
-        "label": "US launches airstrikes on Cuba"
+        "id": "why-anthropic-is-a-bad-company",
+        "label": "Why Anthropic is a bad company"
       },
       {
-        "id": "check-if-claude-desktops-hidden-device-check-ran-on-your-computer",
-        "label": "Check if Claude Desktop's hidden device check ran on your computer"
+        "id": "marlin-4b-26-gb-model-beating-mistral-24b-and-gemma-12b-at-115ts",
+        "label": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
       },
       {
-        "id": "time-to-declaude",
-        "label": "Time to DeClaude"
+        "id": "show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model",
+        "label": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
       },
       {
-        "id": "anthropic-is-stealing-researchers-work-worldwideand-banning-their-accounts",
-        "label": "Anthropic is stealing researchers' work worldwide–and banning their accounts"
+        "id": "small-quirky-needy-building-language-models-from-scratch-video",
+        "label": "Small, quirky, needy: building language models from scratch [video]"
       },
       {
-        "id": "removing-a-fraud-prevention-test-from-claude",
-        "label": "Removing a fraud prevention test from Claude"
+        "id": "medical-imaging-how-x-ray-ct-ultrasound-pet-and-mri-work",
+        "label": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work"
       },
       {
-        "id": "every-rogue-ai-incident-was-prompted-to-go-rogue",
-        "label": "Every \"rogue AI\" incident was prompted to go rogue"
+        "id": "what-is-glistening-summit-evidence-of-more-fingerprinting-inside-claude",
+        "label": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?"
       },
       {
-        "id": "somebodygpt-humans-replace-ai",
-        "label": "SomebodyGPT – Humans Replace AI"
+        "id": "xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+        "label": "XPeng CEO says humanoid robots could become more profitable than its cars"
       },
       {
-        "id": "what-will-enter-the-public-domain-in-2027",
-        "label": "What will enter the public domain in 2027?"
+        "id": "nvidia8217s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
+        "label": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots"
       },
       {
-        "id": "fraude-anthropic-wall-of-shame",
-        "label": "Fraude – Anthropic Wall of Shame"
+        "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+        "label": "We dug, we pestered, we published: our favorite scoops of 2026"
       },
       {
-        "id": "biology-wont-fall-to-ai-the-way-math-did",
-        "label": "Biology won't fall to AI the way math did"
+        "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+        "label": "AI will get cheaper to use, and pricier to build, in 2027"
       },
       {
-        "id": "hkudsvibe-trading",
-        "label": "HKUDS/Vibe-Trading"
+        "id": "constant-share-compute-optimal-recursive-self-improvement",
+        "label": "Constant Share: Compute-Optimal Recursive Self-Improvement"
       },
       {
-        "id": "ai-is-making-everything-sound-the-same",
-        "label": "AI is making everything sound the same"
+        "id": "trading-off-autonomy-and-learning-with-adaptive-llm-cascades",
+        "label": "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
       },
       {
-        "id": "openrouter-for-uncensored-models",
-        "label": "OpenRouter for Uncensored Models"
+        "id": "look-ahead-together-act-locally-learning-a-shared-predictive-brain-for-multi-rob",
+        "label": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-R"
       },
       {
-        "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-        "label": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+        "id": "swwc-bnf-a-computable-six-writings-formalism-for-chinese-word-level-morphology-f",
+        "label": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology,"
       },
       {
-        "id": "can-a-word-guessing-game-keep-ai-under-control",
-        "label": "Can a word-guessing game keep AI under control?"
+        "id": "rl-can-be-unscrambled-llm-checkpoints-show-what-was-really-rewarded",
+        "label": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded"
       },
       {
-        "id": "lockfree-programming-a-mental-model",
-        "label": "Lockfree Programming: A Mental Model"
+        "id": "reelvolve-recursively-self-evolving-code-video-agents",
+        "label": "Reelvolve: Recursively Self-Evolving Code-Video Agents"
       },
       {
-        "id": "ai8217s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-        "label": "AI&#8217;s gift to workers in 2027 could be more security holes to patch"
+        "id": "piece-by-piece-automatic-multimodal-registration-of-unplaced-image-tiles",
+        "label": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles"
       },
       {
-        "id": "show-hn-stem-fission-a-new-music-source-separation-model",
-        "label": "Show HN: Stem Fission, a new music source separation model"
+        "id": "molecular-dynamics-with-universal-hamiltonian-flow-maps-across-chemical-space",
+        "label": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space"
       },
       {
-        "id": "identical-mean-field-predictionsexponentially-different-width-requirements",
-        "label": "Identical Mean-Field Predictions,Exponentially Different Width Requirements"
+        "id": "dsparse-long-context-kv-retrieval-for-parallel-speculative-decoding",
+        "label": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding"
       },
       {
-        "id": "slower-where-it-counts-layer-selective-flashattention-under-a-fixed-time-budget",
-        "label": "Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget"
+        "id": "lexa-scaling-language-model-adaptation-beyond-gpu-memory",
+        "label": "LexA: Scaling Language Model Adaptation Beyond GPU Memory"
       },
       {
-        "id": "unifying-seismic-measurements-reveals-computational-plasticity-in-a-large-langua",
-        "label": "Unifying seismic measurements reveals computational plasticity in a large langua"
+        "id": "a-predictive-framework-for-non-stationary-change-point-detection",
+        "label": "A predictive framework for non-stationary change-point detection"
       },
       {
-        "id": "can-personalized-agents-really-forget-a-multi-scenario-benchmark-for-selective-f",
-        "label": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective"
+        "id": "risto-and-intraday-context-factored-order-book-tokenization-and-session-memory-f",
+        "label": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory"
       },
       {
-        "id": "what-does-a-fixed-probe-measure-embedding-scale-and-class-counts-in-few-shot-eva",
-        "label": "What Does a Fixed Probe Measure? Embedding Scale and Class Counts in Few-Shot Ev"
+        "id": "show-hn-melbourne-in-3d-with-its-real-trams-trains-and-buses-moving-live",
+        "label": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live"
       },
       {
-        "id": "large-scale-circulation-precursor-pathways-for-the-prediction-of-the-us-springti",
-        "label": "Large-Scale Circulation Precursor Pathways for the Prediction of the U.S. Spring"
+        "id": "show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-like-artex",
+        "label": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
       },
       {
-        "id": "the-malice-floor-robots-do-not-need-to-be-cheaper-than-you",
-        "label": "The Malice Floor: Robots Do Not Need to Be Cheaper Than You"
-      },
-      {
-        "id": "egotui-egocentric-tactile-universal-interface-from-human-to-humanoid",
-        "label": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid"
-      },
-      {
-        "id": "oracle-efficient-first-order-regret-bounds-for-general-agnostic-contextual-bandi",
-        "label": "Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandi"
-      },
-      {
-        "id": "latent-hermite-interpolation-for-ais-trajectory-reconstruction-with-kinematic-co",
-        "label": "Latent Hermite Interpolation for AIS Trajectory Reconstruction with Kinematic Co"
-      },
-      {
-        "id": "compute-efficient-continual-adaptation-of-elastic-ran-neural-networks-via-physic",
-        "label": "Compute-Efficient Continual Adaptation of Elastic RAN Neural Networks via Physic"
-      },
-      {
-        "id": "universal-designs-optimal-algorithms-for-online-d-optimal-design-of-experiments",
-        "label": "Universal designs: Optimal algorithms for online D-optimal design of experiments"
-      },
-      {
-        "id": "show-hn-kalino-a-10-mb-open-source-alternative-to-openai-skydive",
-        "label": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive"
+        "id": "show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser",
+        "label": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser"
       }
     ],
-    "date_bj": "2026-12-29 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-29 16:04:42"
+    "date_bj": "2026-12-30 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-30 08:04:36"
   }
 }
