@@ -1,0 +1,24 @@
+{
+  "title": "Poisson Limits of Bernoulli Bandits",
+  "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in a continuous-time Poisson bandit. In the limiting model, cumulative reward is driven by Poisson processes associated with possible action and context pairs, each with an unknown success rate per unit of sampling effort. The approximation captures the essential dynamics---in the limit of small success probabilities, randomness from action selection and exogenous contexts averages out, leaving only randomness from success arrivals. Between success arrivals, the dynamics evolve predictably according to an ordinary differential equation, conditional on the sampling allocations and observed successes so far. The Poisson bandit thus provides a simpler description of the dynamics in the hard luck regime. This simpler description also supports efficient simulation-based offline tuning of parameterized policies via policy gradient optimization. Continuous-time policy gradient estimators for the Poisson bandit approximation can have two to three orders of magnitude lower variance and also require less computation time compared to their discrete-time counterparts for the Bernoulli bandit. Consequently, performing policy gradient-based parameter tuning using the corresponding Poisson bandit can be computationally much cheaper and yield improved policies with lower regret when applied to the original Bernoulli bandit.",
+  "url": "http://arxiv.org/abs/2612.47167v1",
+  "authors": [
+    "Wenjia Ba",
+    "Lin Fan",
+    "Peter W. Glynn",
+    "J. Michael Harrison"
+  ],
+  "published": "2026-12-29T18:52:23Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "parameter",
+    "gradient",
+    "optimization"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

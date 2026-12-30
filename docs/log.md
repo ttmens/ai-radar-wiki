@@ -7823,3 +7823,25 @@
 - create: ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027.md
 - create: show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model.md
 - create: show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser.md
+
+## [2026-12-31 00:04] sync v3 | 20 new | pillars: {'capabilities': 20}
+- create: bridging-perceptual-and-analytic-dynamics-via-function-alignment.md
+- create: toner-improving-muon-and-adamw-with-input-geometry.md
+- create: which-interventions-leave-the-training-set-guidance-and-composition-in-exact-con.md
+- create: selection-regret-validating-automatic-evaluators-for-robot-policies.md
+- create: towards-a-universal-sequence-embedding-a-multi-domain-multi-task-benchmark-for-s.md
+- create: poisson-limits-of-bernoulli-bandits.md
+- create: worv-0-native-robot-control-with-memory-and-reasoning-from-simulated-demonstrati.md
+- create: federated-multimodal-learning-for-multilabel-thoracic-disease-classification-wit.md
+- create: trojan-workers-in-decentralized-llm-inference.md
+- create: which-noise-levels-matter-in-diffusion-on-discrete-data-learning-and-sampling-vi.md
+- create: pixelworld-physically-consistent-video-generation-with-pixel-programming.md
+- create: ufedproto-unsupervised-prototype-based-federated-learning-for-non-iid-load-forec.md
+- create: a-rare-portrait-of-the-new-york-times-newsroom-on-the-night-the-titanic-sank.md
+- create: beating-neural-nets-with-code.md
+- create: claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments.md
+- create: claude-is-refusing-to-do-a-ton-of-math-now.md
+- create: an-image-diffusion-model-inside-a-font.md
+- create: how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away.md
+- create: meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer.md
+- create: show-hn-a-word-folding-puzzle-featuring-a-daily-fox-cartoon.md

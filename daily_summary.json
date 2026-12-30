@@ -1,166 +1,119 @@
 {
   "daily_summary": {
-    "date": "2026-12-30",
-    "headline": "今日 AI 情报 · 2026-12-30",
-    "overview": "今日共采集 26 条情报",
+    "date": "2026-12-31",
+    "headline": "今日 AI 情报 · 2026-12-31",
+    "overview": "AI安全与信任正成为规模化部署的关键挑战",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向有新的动态。",
+        "insight": "AI安全与信任正成为规模化部署的关键挑战。该方向的具体信号：安全/漏洞。",
         "evidence": [
           {
-            "id": "im-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude",
-            "title": "I'm starting to feel like I need a lawyer present when talking to Clau",
+            "id": "claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments",
+            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgme",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=51104148",
+            "url": "https://news.ycombinator.com/item?id=51114459",
             "reason": "高价值信号"
           }
         ],
         "trend": "new"
-      },
-      {
-        "pillar": "📱 产品模式",
-        "pillar_key": "patterns",
-        "insight": "今日📱 产品模式方向有新的动态。",
-        "evidence": [
-          {
-            "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-            "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "🔧 工具生态",
-        "pillar_key": "ecosystem",
-        "insight": "今日🔧 工具生态方向有新的动态。",
-        "evidence": [
-          {
-            "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-            "title": "AI will get cheaper to use, and pricier to build, in 2027",
-            "score": 0.3,
-            "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
       }
     ],
-    "narratives": [],
-    "stats": "🤖 技术能力: 19 | 📱 产品模式: 4 | 🔧 工具生态: 3",
-    "total_items": 26,
-    "high_value_count": 23,
+    "narratives": [
+      {
+        "title": "AI安全与信任正成为规模化部署的关键挑战",
+        "body": "今日2条情报涉及AI安全与信任议题。关键事件包括：Bridging Perceptual and Analytic Dynamic, Trojan Workers in Decentralized LLM Infe。具体信号：安全漏洞。安全已从技术问题升级为企业级AI采购的核心决策因素。PM需要在产品设计中将安全/合规作为一等公民。",
+        "type": "bottleneck",
+        "action": "建议：审查当前产品的安全/信任/合规设计，是否需要升级。这是获取企业客户的关键竞争力。"
+      }
+    ],
+    "stats": "🤖 技术能力: 20",
+    "total_items": 20,
+    "high_value_count": 16,
     "all_today_ids": [
       {
-        "id": "im-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude",
-        "label": "I'm starting to feel like I need a lawyer present when talking to Claude"
+        "id": "claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments",
+        "label": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"
       },
       {
-        "id": "why-anthropic-is-a-bad-company",
-        "label": "Why Anthropic is a bad company"
+        "id": "beating-neural-nets-with-code",
+        "label": "Beating Neural Nets with Code"
       },
       {
-        "id": "marlin-4b-26-gb-model-beating-mistral-24b-and-gemma-12b-at-115ts",
-        "label": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
+        "id": "meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer",
+        "label": "Meta has been selling a sunny story about AI, but in private, its chief AI offic"
       },
       {
-        "id": "show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model",
-        "label": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
+        "id": "how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away",
+        "label": "How to get the AI pop-ups in your Google Docs to go away"
       },
       {
-        "id": "small-quirky-needy-building-language-models-from-scratch-video",
-        "label": "Small, quirky, needy: building language models from scratch [video]"
+        "id": "toner-improving-muon-and-adamw-with-input-geometry",
+        "label": "Toner: Improving Muon and AdamW with Input Geometry"
       },
       {
-        "id": "medical-imaging-how-x-ray-ct-ultrasound-pet-and-mri-work",
-        "label": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work"
+        "id": "bridging-perceptual-and-analytic-dynamics-via-function-alignment",
+        "label": "Bridging Perceptual and Analytic Dynamics via Function Alignment"
       },
       {
-        "id": "what-is-glistening-summit-evidence-of-more-fingerprinting-inside-claude",
-        "label": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?"
+        "id": "worv-0-native-robot-control-with-memory-and-reasoning-from-simulated-demonstrati",
+        "label": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrat"
       },
       {
-        "id": "xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-        "label": "XPeng CEO says humanoid robots could become more profitable than its cars"
+        "id": "poisson-limits-of-bernoulli-bandits",
+        "label": "Poisson Limits of Bernoulli Bandits"
       },
       {
-        "id": "nvidia8217s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
-        "label": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots"
+        "id": "towards-a-universal-sequence-embedding-a-multi-domain-multi-task-benchmark-for-s",
+        "label": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for"
       },
       {
-        "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-        "label": "We dug, we pestered, we published: our favorite scoops of 2026"
+        "id": "selection-regret-validating-automatic-evaluators-for-robot-policies",
+        "label": "Selection Regret: Validating Automatic Evaluators for Robot Policies"
       },
       {
-        "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-        "label": "AI will get cheaper to use, and pricier to build, in 2027"
+        "id": "ufedproto-unsupervised-prototype-based-federated-learning-for-non-iid-load-forec",
+        "label": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Fore"
       },
       {
-        "id": "constant-share-compute-optimal-recursive-self-improvement",
-        "label": "Constant Share: Compute-Optimal Recursive Self-Improvement"
+        "id": "trojan-workers-in-decentralized-llm-inference",
+        "label": "Trojan Workers in Decentralized LLM Inference"
       },
       {
-        "id": "trading-off-autonomy-and-learning-with-adaptive-llm-cascades",
-        "label": "Trading Off Autonomy and Learning with Adaptive LLM Cascades"
+        "id": "which-noise-levels-matter-in-diffusion-on-discrete-data-learning-and-sampling-vi",
+        "label": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling v"
       },
       {
-        "id": "look-ahead-together-act-locally-learning-a-shared-predictive-brain-for-multi-rob",
-        "label": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-R"
+        "id": "federated-multimodal-learning-for-multilabel-thoracic-disease-classification-wit",
+        "label": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification wit"
       },
       {
-        "id": "swwc-bnf-a-computable-six-writings-formalism-for-chinese-word-level-morphology-f",
-        "label": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology,"
+        "id": "which-interventions-leave-the-training-set-guidance-and-composition-in-exact-con",
+        "label": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Co"
       },
       {
-        "id": "rl-can-be-unscrambled-llm-checkpoints-show-what-was-really-rewarded",
-        "label": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded"
+        "id": "pixelworld-physically-consistent-video-generation-with-pixel-programming",
+        "label": "PixelWorld: Physically Consistent Video Generation with Pixel Programming"
       },
       {
-        "id": "reelvolve-recursively-self-evolving-code-video-agents",
-        "label": "Reelvolve: Recursively Self-Evolving Code-Video Agents"
+        "id": "a-rare-portrait-of-the-new-york-times-newsroom-on-the-night-the-titanic-sank",
+        "label": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank"
       },
       {
-        "id": "piece-by-piece-automatic-multimodal-registration-of-unplaced-image-tiles",
-        "label": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles"
+        "id": "an-image-diffusion-model-inside-a-font",
+        "label": "An image diffusion model inside a font"
       },
       {
-        "id": "molecular-dynamics-with-universal-hamiltonian-flow-maps-across-chemical-space",
-        "label": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space"
+        "id": "show-hn-a-word-folding-puzzle-featuring-a-daily-fox-cartoon",
+        "label": "Show HN: A word folding puzzle featuring a daily fox cartoon"
       },
       {
-        "id": "dsparse-long-context-kv-retrieval-for-parallel-speculative-decoding",
-        "label": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding"
-      },
-      {
-        "id": "lexa-scaling-language-model-adaptation-beyond-gpu-memory",
-        "label": "LexA: Scaling Language Model Adaptation Beyond GPU Memory"
-      },
-      {
-        "id": "a-predictive-framework-for-non-stationary-change-point-detection",
-        "label": "A predictive framework for non-stationary change-point detection"
-      },
-      {
-        "id": "risto-and-intraday-context-factored-order-book-tokenization-and-session-memory-f",
-        "label": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory"
-      },
-      {
-        "id": "show-hn-melbourne-in-3d-with-its-real-trams-trains-and-buses-moving-live",
-        "label": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live"
-      },
-      {
-        "id": "show-hn-trapman-endless-honeypot-maze-for-ai-attack-agents-like-artex",
-        "label": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
-      },
-      {
-        "id": "show-hn-uncraq-put-humpty-dumpty-back-together-with-ai-in-the-browser",
-        "label": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser"
+        "id": "claude-is-refusing-to-do-a-ton-of-math-now",
+        "label": "Claude is refusing to do a ton of math now"
       }
     ],
-    "date_bj": "2026-12-30 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-30 08:04:36"
+    "date_bj": "2026-12-31 (北京时区 UTC+8)",
+    "generated_at_bj": "2026-12-31 00:03:45"
   }
 }
