@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:04:19.808990+08:00",
+  "generated_at": "2026-12-31T20:04:34.811011+08:00",
   "days_analyzed": 219,
   "pillar_trends": {
     "capabilities": {
@@ -10,18 +10,18 @@
       "has_data": true
     },
     "patterns": {
-      "trend": "data_missing",
-      "delta": -1,
-      "current": 0,
+      "trend": "stable",
+      "delta": 0,
+      "current": 1,
       "previous": 1,
-      "has_data": false
+      "has_data": true
     },
     "ecosystem": {
-      "trend": "data_missing",
-      "delta": -1,
-      "current": 0,
+      "trend": "stable",
+      "delta": 0,
+      "current": 1,
       "previous": 1,
-      "has_data": false
+      "has_data": true
     },
     "business": {
       "trend": "stable",
@@ -6076,10 +6076,10 @@
           "type": "bottleneck",
           "evidence": [
             {
-              "id": "claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments",
-              "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgme",
+              "id": "ladybird-is-now-available-for-windows",
+              "title": "Ladybird is now available for Windows",
               "score": 0.51,
-              "url": "https://news.ycombinator.com/item?id=51114459",
+              "url": "https://news.ycombinator.com/item?id=51120999",
               "reason": "高价值信号",
               "pillar": "capabilities"
             }
@@ -6332,5 +6332,5 @@
   ],
   "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-31**（219天），累计 **6373** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-31**（219天），累计 **6401** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
 }

@@ -1,0 +1,24 @@
+{
+  "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+  "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all places on the globe, and two convolutional blocks that refine the fine detail. It predicts 69 variables on a global 1.4° grid with only 9.9 million parameters. In controlled experiments, training the loop with a fixed number of passes gives 3 to 5% lower errors than drawing the number at random. At equal size, the looped model is about 2% more accurate than one without shared weights. Letting the loop also work at full grid resolution lowers the error by a further 6% without additional parameters. One small noise layer, with 0.7% of the parameters, acts in every pass and turns the deterministic forecast into an ensemble. On WeatherBench 2 for 2020, the 50-member ensemble has a lower CRPS than the operational IFS-ENS for 96% of the evaluated variables and lead times from day 1 to 10, and its CRPS is about 5% lower on average. The deterministic forecast has a lower RMSE than IFS-HRES for all of these variables and lead times. For the Atlantic hurricanes of 2020, the ensemble's track errors are 16 to 32% smaller than those of IFS-ENS during the first three days. Loocas lies on the Pareto frontier of size, speed and skill: every model in our comparison that is more accurate is also larger and slower. It computes 50 ten-day forecasts in 23 seconds on one Nvidia A100 GPU, or in 12 seconds with our custom inference engine. Project page: https://zhanxianghua.github.io/loocas/",
+  "url": "http://arxiv.org/abs/2612.49145v1",
+  "authors": [
+    "Zhanxiang Hua",
+    "Chengqian Ma"
+  ],
+  "published": "2026-12-30T18:57:17Z",
+  "tag": "Paper",
+  "pillar": "capabilities",
+  "pillar_keywords": [
+    "inference",
+    "training",
+    "neural network",
+    "transformer",
+    "parameter"
+  ],
+  "summary_cn": "",
+  "pm_relevance": 3,
+  "concepts": [],
+  "entities": [],
+  "patterns": []
+}

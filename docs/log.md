@@ -7845,3 +7845,35 @@
 - create: how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away.md
 - create: meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer.md
 - create: show-hn-a-word-folding-puzzle-featuring-a-daily-fox-cartoon.md
+
+## [2026-12-31 06:02] sync v3 | 8 new | pillars: {'capabilities': 7, 'patterns': 1}
+- create: ladybird-is-now-available-for-windows.md
+- create: how-llms-work-an-intuitive-and-visual-guide.md
+- create: shroomsmd-recreational-drugs-for-your-agent.md
+- create: nobody-asked-for-this-ai-future.md
+- create: show-hn-strict-peer-to-peer-mac-screen-sharing-powered-by-tailscale.md
+- create: spacex-used-anthropic-ai-to-train-grok.md
+- create: spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority.md
+- create: show-hn-hack-is-now-optimized-for-iphone-duo-plus-toggle-to-block-ai-posts.md
+
+## [2026-12-31 20:04] sync v3 | 20 new | pillars: {'capabilities': 15, 'ecosystem': 3, 'patterns': 2}
+- create: anthrovla-towards-human-like-whole-body-intelligence.md
+- create: in-context-calibration-enables-universal-motor-decoding-across-individuals-tasks.md
+- create: threat-protection-configuration-for-ai-assisted-programming.md
+- create: weight-space-3d-object-localization-on-real-world-nerfs.md
+- create: steering-and-certified-editing-with-nearest-prototypes.md
+- create: loocas-a-skillful-small-looped-neural-network-for-global-weather-forecasting.md
+- create: evaluating-compression-techniques-for-3d-gaussian-splatting-based-immersive-scen.md
+- create: focusbranch-2-fast-few-pixel-robustness-verification-on-gpus.md
+- create: optimizing-differentially-private-inference-for-heterogeneous-data-partitions.md
+- create: an-optimal-memory-lower-bound-for-learning-parity-with-noise.md
+- create: graphsim-a-library-for-gnn-based-rigid-body-physics-prediction.md
+- create: qmimic-simple-and-fast-humanoid-motion-tracking-with-model-free-off-policy-reinf.md
+- create: claude-sift-beacon-evidence.md
+- create: sri-lankan-academy-trains-hundreds-to-flood-britain-with-ai-generated-hate.md
+- create: california-outlaws-free-ai-tools-that-wont-tag-your-pictures.md
+- create: oooops-they-did-it-again-video.md
+- create: anthropic-replaced-the-spyware-umber-finch-with-another-glistening-summit.md
+- create: anthropic-claude-desktop-privacy-class-action.md
+- create: show-hn-16mb-speech-recognition-in-web-assembly.md
+- create: show-hn-i-indexed-200k-ui-components-so-claude-stops-building-its-own.md

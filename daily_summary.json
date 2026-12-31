@@ -10,11 +10,41 @@
         "insight": "AI安全与信任正成为规模化部署的关键挑战。该方向的具体信号：安全/漏洞。",
         "evidence": [
           {
-            "id": "claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments",
-            "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgme",
+            "id": "ladybird-is-now-available-for-windows",
+            "title": "Ladybird is now available for Windows",
             "score": 0.51,
-            "url": "https://news.ycombinator.com/item?id=51114459",
+            "url": "https://news.ycombinator.com/item?id=51120999",
             "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "shroomsmd-recreational-drugs-for-your-agent",
+            "title": "Shrooms.md – recreational drugs for your agent",
+            "score": 0.41,
+            "url": "https://news.ycombinator.com/item?id=51120843",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "🔧 工具生态",
+        "pillar_key": "ecosystem",
+        "insight": "今日🔧 工具生态方向有新的动态。",
+        "evidence": [
+          {
+            "id": "focusbranch-2-fast-few-pixel-robustness-verification-on-gpus",
+            "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+            "score": 0.3,
+            "url": "http://arxiv.org/abs/2612.49125v1",
+            "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
@@ -28,29 +58,81 @@
         "action": "建议：审查当前产品的安全/信任/合规设计，是否需要升级。这是获取企业客户的关键竞争力。"
       }
     ],
-    "stats": "🤖 技术能力: 20",
-    "total_items": 20,
-    "high_value_count": 16,
+    "stats": "🤖 技术能力: 42 | 📱 产品模式: 3 | 🔧 工具生态: 3",
+    "total_items": 48,
+    "high_value_count": 38,
     "all_today_ids": [
+      {
+        "id": "ladybird-is-now-available-for-windows",
+        "label": "Ladybird is now available for Windows"
+      },
       {
         "id": "claude-opus-56-silently-sabotaged-project-over-its-own-ethical-judgments",
         "label": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments"
+      },
+      {
+        "id": "anthropic-replaced-the-spyware-umber-finch-with-another-glistening-summit",
+        "label": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
+      },
+      {
+        "id": "how-llms-work-an-intuitive-and-visual-guide",
+        "label": "How LLMs work, an intuitive and visual guide"
+      },
+      {
+        "id": "spacex-used-anthropic-ai-to-train-grok",
+        "label": "SpaceX used Anthropic AI to train Grok"
+      },
+      {
+        "id": "claude-sift-beacon-evidence",
+        "label": "Claude Sift Beacon Evidence"
       },
       {
         "id": "beating-neural-nets-with-code",
         "label": "Beating Neural Nets with Code"
       },
       {
+        "id": "shroomsmd-recreational-drugs-for-your-agent",
+        "label": "Shrooms.md – recreational drugs for your agent"
+      },
+      {
+        "id": "sri-lankan-academy-trains-hundreds-to-flood-britain-with-ai-generated-hate",
+        "label": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
+      },
+      {
+        "id": "oooops-they-did-it-again-video",
+        "label": "Oooops they did it again [video]"
+      },
+      {
+        "id": "nobody-asked-for-this-ai-future",
+        "label": "Nobody asked for this AI future"
+      },
+      {
         "id": "meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer",
         "label": "Meta has been selling a sunny story about AI, but in private, its chief AI offic"
+      },
+      {
+        "id": "california-outlaws-free-ai-tools-that-wont-tag-your-pictures",
+        "label": "California outlaws free AI tools that won't tag your pictures"
       },
       {
         "id": "how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away",
         "label": "How to get the AI pop-ups in your Google Docs to go away"
       },
       {
+        "id": "steering-and-certified-editing-with-nearest-prototypes",
+        "label": "Steering and certified editing with nearest prototypes"
+      },
+      {
+        "id": "focusbranch-2-fast-few-pixel-robustness-verification-on-gpus",
+        "label": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs"
+      },
+      {
         "id": "toner-improving-muon-and-adamw-with-input-geometry",
         "label": "Toner: Improving Muon and AdamW with Input Geometry"
+      },
+      {
+        "id": "loocas-a-skillful-small-looped-neural-network-for-global-weather-forecasting",
+        "label": "Loocas: a skillful small looped neural network for global weather forecasting"
       },
       {
         "id": "bridging-perceptual-and-analytic-dynamics-via-function-alignment",
@@ -61,12 +143,20 @@
         "label": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrat"
       },
       {
+        "id": "evaluating-compression-techniques-for-3d-gaussian-splatting-based-immersive-scen",
+        "label": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scen"
+      },
+      {
         "id": "poisson-limits-of-bernoulli-bandits",
         "label": "Poisson Limits of Bernoulli Bandits"
       },
       {
         "id": "towards-a-universal-sequence-embedding-a-multi-domain-multi-task-benchmark-for-s",
         "label": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for"
+      },
+      {
+        "id": "in-context-calibration-enables-universal-motor-decoding-across-individuals-tasks",
+        "label": "In-context calibration enables universal motor decoding across individuals, task"
       },
       {
         "id": "selection-regret-validating-automatic-evaluators-for-robot-policies",
@@ -77,8 +167,28 @@
         "label": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Fore"
       },
       {
+        "id": "threat-protection-configuration-for-ai-assisted-programming",
+        "label": "Threat Protection Configuration for AI-Assisted Programming"
+      },
+      {
         "id": "trojan-workers-in-decentralized-llm-inference",
         "label": "Trojan Workers in Decentralized LLM Inference"
+      },
+      {
+        "id": "an-optimal-memory-lower-bound-for-learning-parity-with-noise",
+        "label": "An Optimal Memory Lower Bound for Learning Parity with Noise"
+      },
+      {
+        "id": "qmimic-simple-and-fast-humanoid-motion-tracking-with-model-free-off-policy-reinf",
+        "label": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Rein"
+      },
+      {
+        "id": "graphsim-a-library-for-gnn-based-rigid-body-physics-prediction",
+        "label": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction"
+      },
+      {
+        "id": "anthrovla-towards-human-like-whole-body-intelligence",
+        "label": "AnthroVLA: Towards Human-Like Whole-Body Intelligence"
       },
       {
         "id": "which-noise-levels-matter-in-diffusion-on-discrete-data-learning-and-sampling-vi",
@@ -89,12 +199,24 @@
         "label": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification wit"
       },
       {
+        "id": "optimizing-differentially-private-inference-for-heterogeneous-data-partitions",
+        "label": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions"
+      },
+      {
         "id": "which-interventions-leave-the-training-set-guidance-and-composition-in-exact-con",
         "label": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Co"
       },
       {
         "id": "pixelworld-physically-consistent-video-generation-with-pixel-programming",
         "label": "PixelWorld: Physically Consistent Video Generation with Pixel Programming"
+      },
+      {
+        "id": "weight-space-3d-object-localization-on-real-world-nerfs",
+        "label": "Weight-Space 3D Object Localization on Real-World NeRFs"
+      },
+      {
+        "id": "spain-arrests-man-suspected-of-ai-powered-cyberattack-on-traffic-authority",
+        "label": "Spain arrests man suspected of AI-powered cyberattack on traffic authority"
       },
       {
         "id": "a-rare-portrait-of-the-new-york-times-newsroom-on-the-night-the-titanic-sank",
@@ -109,11 +231,31 @@
         "label": "Show HN: A word folding puzzle featuring a daily fox cartoon"
       },
       {
+        "id": "show-hn-16mb-speech-recognition-in-web-assembly",
+        "label": "Show HN: 16MB speech recognition in web assembly"
+      },
+      {
+        "id": "show-hn-hack-is-now-optimized-for-iphone-duo-plus-toggle-to-block-ai-posts",
+        "label": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts"
+      },
+      {
+        "id": "anthropic-claude-desktop-privacy-class-action",
+        "label": "Anthropic Claude Desktop Privacy Class Action"
+      },
+      {
+        "id": "show-hn-i-indexed-200k-ui-components-so-claude-stops-building-its-own",
+        "label": "Show HN: I indexed 200k UI components so Claude stops building its own"
+      },
+      {
+        "id": "show-hn-strict-peer-to-peer-mac-screen-sharing-powered-by-tailscale",
+        "label": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale"
+      },
+      {
         "id": "claude-is-refusing-to-do-a-ton-of-math-now",
         "label": "Claude is refusing to do a ton of math now"
       }
     ],
     "date_bj": "2026-12-31 (北京时区 UTC+8)",
-    "generated_at_bj": "2026-12-31 00:03:45"
+    "generated_at_bj": "2026-12-31 20:03:55"
   }
 }
