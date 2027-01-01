@@ -7877,3 +7877,31 @@
 - create: anthropic-claude-desktop-privacy-class-action.md
 - create: show-hn-16mb-speech-recognition-in-web-assembly.md
 - create: show-hn-i-indexed-200k-ui-components-so-claude-stops-building-its-own.md
+
+## [2027-01-01 16:05] sync v3 | 30 new | pillars: {'patterns': 2, 'capabilities': 27, 'ecosystem': 1}
+- create: silent-influence-how-minimal-inter-agent-context-shapes-llm-behavior.md
+- create: high-dimensional-bayesian-inversion-with-black-box-simulators.md
+- create: supervised-extrapolation-of-quantum-many-body-eigenstates-with-neural-networks.md
+- create: sapience-a-hybrid-architecture-for-long-context-reasoning-and-continual-learning.md
+- create: lafree-world-model-label-free-pretraining-for-action-conditioned-jepa-world-mode.md
+- create: understanding-state-tracking-in-multimodal-llms-a-study-of-final-state-sufficien.md
+- create: modeling-longitudinal-patient-states-with-an-ehr-world-model.md
+- create: sign-symmetric-perturbation-credit-for-rlvr-reward-free-neutrality-and-conflict.md
+- create: forgetting-is-the-easy-part-what-continual-learning-actually-requires-from-corre.md
+- create: scaffolding-compression-not-latent-composition-controlled-grpo-token-squeezing-o.md
+- create: same-procedure-different-rules-continuous-error-driven-adaptation-across-context.md
+- create: understanding-the-principles-and-techniques-of-efficient-llm-inference.md
+- create: river-1-base-266t-parameter-open-weight-model.md
+- create: another-jaguar-spotted-in-arizona-raising-hope-for-species-in-us.md
+- create: brain-scans-show-children-with-adhd-fall-into-2-opposite-neurological-profiles.md
+- create: nice-plaintext-formats.md
+- create: the-25b-eigenvector-2006-pdf.md
+- create: humans-will-walk-on-the-moon-again-before-hs2-is-finished.md
+- create: honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-questions.md
+- create: ask-hn-good-alternatives-to-claude.md
+- create: claude-shannon-scientific-aspects-of-juggling-1993-pdf.md
+- create: changing-one-word-flips-ai-detector-pangrams-verdict-from-100-ai-to-human.md
+- create: open-game-master-self-hosted-dd-server-with-ai-dm.md
+- create: ai-is-coming-up-with-math-that-even-experts-find-strange.md
+- create: show-hn-adashape-04-a-3d-modeler-that-tries-to-be-uncomplicated.md
+- create: show-hn-convert-raster-images-to-editable-svgs-in-the-browser-vectorrabbit.md

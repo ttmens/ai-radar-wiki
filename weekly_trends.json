@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:04:34.811011+08:00",
-  "days_analyzed": 219,
+  "generated_at": "2027-01-01T16:05:23.052490+08:00",
+  "days_analyzed": 220,
   "pillar_trends": {
     "capabilities": {
       "trend": "stable",
@@ -3196,7 +3196,8 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-21"
+        "2026-12-21",
+        "2027-01-01"
       ],
       "instances": [
         {
@@ -4935,6 +4936,22 @@
               "pillar": "capabilities"
             }
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "title": "AI商业动态：资本与市场持续升温",
+          "body": "今日1条情报涉及AI商业动态。包括：Silent Influence: How Minimal Inter-Agen。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
+          "type": "validation",
+          "evidence": [
+            {
+              "id": "silent-influence-how-minimal-inter-agent-context-shapes-llm-behavior",
+              "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+              "score": 0.3,
+              "url": "http://arxiv.org/abs/2612.51184v1",
+              "reason": "基于新颖度、影响力、相关性综合评分",
+              "pillar": "patterns"
+            }
+          ]
         }
       ],
       "lifecycle": "declining"
@@ -6332,5 +6349,5 @@
   ],
   "contradictions": [],
   "emerging_tags": [],
-  "weekly_summary": "数据覆盖 **2026-05-08 至 2026-12-31**（219天），累计 **6401** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
+  "weekly_summary": "数据覆盖 **2026-05-08 至 2027-01-01**（220天），累计 **6432** 条情报。 焦点领域：**📱 产品模式**。 核心叙事：**AI Agent 工具链与协作流程快速成熟**。"
 }
