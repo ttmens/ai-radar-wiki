@@ -1,220 +1,121 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T18:01:12.680406+08:00",
-  "item_count": 19,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T16:03:26.069787+08:00",
+  "item_count": 10,
   "items": [
     {
-      "id": "river-1-base-266t-parameter-open-weight-model",
-      "label": "River-1-Base: 2.66T-parameter open-weight model",
+      "id": "ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers",
+      "label": "Ask HN: What career will you switch to when AI replaces developers?",
       "summary": "暂无中文摘要",
-      "pm_score": 0.475,
+      "pm_score": 0.505,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51136885",
-      "date": "2027-01-01"
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "date": "2027-01-02"
     },
     {
-      "id": "ask-hn-good-alternatives-to-claude",
-      "label": "Ask HN: Good alternatives to Claude?",
+      "id": "the-frustrations-of-show-hn-in-the-ai-age",
+      "label": "The frustrations of Show HN in the AI age",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.455,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51147905",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in",
+      "label": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.455,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "tell-hn-you-cant-ever-change-your-anthropic-email",
+      "label": "Tell HN: You can't ever change your Anthropic email",
       "summary": "暂无中文摘要",
       "pm_score": 0.425,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "date": "2027-01-01"
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "date": "2027-01-02"
     },
     {
-      "id": "chatgpt-desktop-uploads-local-code-with-training-and-analytics-off",
-      "label": "ChatGPT Desktop uploads local code with training and analytics off",
+      "id": "newer-claude-seems-more-willing-to-implement-user-tracking",
+      "label": "Newer Claude seems more willing to implement user tracking",
+      "summary": "暂无中文摘要",
+      "pm_score": 0.425,
+      "pillar": "capabilities",
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51148557",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "localhost-has-automatic-subdomains",
+      "label": "localhost has automatic subdomains",
       "summary": "暂无中文摘要",
       "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51133672",
-      "date": "2027-01-01"
+      "url": "https://news.ycombinator.com/item?id=51146184",
+      "date": "2027-01-02"
     },
     {
-      "id": "honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-questions",
-      "label": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "id": "2026-in-llms-the-year-of-tools-in-a-loop",
+      "label": "2026 in LLMs: The year of tools in a loop",
       "summary": "暂无中文摘要",
-      "pm_score": 0.375,
+      "pm_score": 0.405,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51139415",
-      "date": "2027-01-01"
+      "url": "https://news.ycombinator.com/item?id=51154827",
+      "date": "2027-01-02"
     },
     {
-      "id": "nice-plaintext-formats",
-      "label": "Nice Plaintext Formats",
+      "id": "detecting-speech-without-ai-in-just-18-kib-of-c",
+      "label": "Detecting speech without AI in just 18 KiB of C",
       "summary": "暂无中文摘要",
       "pm_score": 0.355,
       "pillar": "capabilities",
       "type": "hn",
       "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51104900",
-      "date": "2027-01-01"
+      "url": "https://news.ycombinator.com/item?id=51152038",
+      "date": "2027-01-02"
     },
     {
-      "id": "humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "label": "Humans will walk on the moon again before HS2 is finished",
-      "summary": "暂无中文摘要",
-      "pm_score": 0.325,
-      "pillar": "capabilities",
-      "type": "hn",
-      "source_type": "hn",
-      "url": "https://news.ycombinator.com/item?id=51137603",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "ai-is-coming-up-with-math-that-even-experts-find-strange",
-      "label": "AI is coming up with math that even experts find strange",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "id": "how-to-regain-control-of-your-feed-if-youre-sticking-with-social-media",
+      "label": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
       "pm_score": 0.305,
       "pillar": "capabilities",
       "type": "techcrunch",
       "source_type": "techcrunch",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "date": "2027-01-01"
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "date": "2027-01-02"
     },
     {
-      "id": "understanding-the-principles-and-techniques-of-efficient-llm-inference",
-      "label": "Understanding the Principles and Techniques of Efficient LLM Inference",
-      "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large languag",
+      "id": "public-domain-day-2027-in-literature",
+      "label": "Public Domain Day 2027 in Literature",
+      "summary": "暂无中文摘要",
       "pm_score": 0.305,
       "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51084v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "same-procedure-different-rules-continuous-error-driven-adaptation-across-context",
-      "label": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Conte",
-      "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correctio",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51092v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "forgetting-is-the-easy-part-what-continual-learning-actually-requires-from-corre",
-      "label": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Cor",
-      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, ret",
-      "pm_score": 0.305,
-      "pillar": "ecosystem",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51103v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "supervised-extrapolation-of-quantum-many-body-eigenstates-with-neural-networks",
-      "label": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
-      "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51148v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "scaffolding-compression-not-latent-composition-controlled-grpo-token-squeezing-o",
-      "label": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing",
-      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential r",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51096v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "high-dimensional-bayesian-inversion-with-black-box-simulators",
-      "label": "High-dimensional Bayesian Inversion with Black-box Simulators",
-      "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-ba",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51164v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "silent-influence-how-minimal-inter-agent-context-shapes-llm-behavior",
-      "label": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
-      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51184v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "lafree-world-model-label-free-pretraining-for-action-conditioned-jepa-world-mode",
-      "label": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Mod",
-      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two",
-      "pm_score": 0.305,
-      "pillar": "patterns",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51122v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "sapience-a-hybrid-architecture-for-long-context-reasoning-and-continual-learning",
-      "label": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learnin",
-      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable tra",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51130v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "understanding-state-tracking-in-multimodal-llms-a-study-of-final-state-sufficien",
-      "label": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficie",
-      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accurac",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51117v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "sign-symmetric-perturbation-credit-for-rlvr-reward-free-neutrality-and-conflict",
-      "label": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict",
-      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading ri",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51113v1",
-      "date": "2027-01-01"
-    },
-    {
-      "id": "modeling-longitudinal-patient-states-with-an-ehr-world-model",
-      "label": "Modeling Longitudinal Patient States with an EHR World Model",
-      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patien",
-      "pm_score": 0.305,
-      "pillar": "capabilities",
-      "type": "papers",
-      "source_type": "papers",
-      "url": "http://arxiv.org/abs/2612.51114v1",
-      "date": "2027-01-01"
+      "type": "hn",
+      "source_type": "hn",
+      "url": "https://news.ycombinator.com/item?id=51147592",
+      "date": "2027-01-02"
     }
   ],
   "graph_totals": {
-    "real_nodes": 12022,
-    "edges": 13631
+    "real_nodes": 12038,
+    "edges": 13647
   }
 }

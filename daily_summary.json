@@ -1,20 +1,20 @@
 {
   "daily_summary": {
-    "date": "2027-01-01",
-    "headline": "今日 AI 情报 · 2027-01-01",
-    "overview": "AI商业动态：资本与市场持续升温",
+    "date": "2027-01-02",
+    "headline": "今日 AI 情报 · 2027-01-02",
+    "overview": "今日共采集 16 条情报",
     "insights": [
       {
         "pillar": "🤖 技术能力",
         "pillar_key": "capabilities",
-        "insight": "今日🤖 技术能力方向的核心信号集中在模型能力。",
+        "insight": "今日🤖 技术能力方向有新的动态。",
         "evidence": [
           {
-            "id": "river-1-base-266t-parameter-open-weight-model",
-            "title": "River-1-Base: 2.66T-parameter open-weight model",
-            "score": 0.47,
-            "url": "https://news.ycombinator.com/item?id=51136885",
-            "reason": "基于新颖度、影响力、相关性综合评分"
+            "id": "ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers",
+            "title": "Ask HN: What career will you switch to when AI replaces developers?",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51146328",
+            "reason": "高价值信号"
           }
         ],
         "trend": "new"
@@ -22,172 +22,90 @@
       {
         "pillar": "📱 产品模式",
         "pillar_key": "patterns",
-        "insight": "AI商业动态：资本与市场持续升温。该方向的具体信号：融资/投资。",
+        "insight": "今日📱 产品模式方向有新的动态。",
         "evidence": [
           {
-            "id": "silent-influence-how-minimal-inter-agent-context-shapes-llm-behavior",
-            "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.51184v1",
-            "reason": "基于新颖度、影响力、相关性综合评分"
-          }
-        ],
-        "trend": "new"
-      },
-      {
-        "pillar": "🔧 工具生态",
-        "pillar_key": "ecosystem",
-        "insight": "今日🔧 工具生态方向有新的动态。",
-        "evidence": [
-          {
-            "id": "forgetting-is-the-easy-part-what-continual-learning-actually-requires-from-corre",
-            "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires",
-            "score": 0.3,
-            "url": "http://arxiv.org/abs/2612.51103v1",
+            "id": "show-hn-creating-lean-proofs-for-more-minor-theories-with-public-agents",
+            "title": "Show HN: Creating lean proofs for more minor theories with public agen",
+            "score": 0.15,
+            "url": "https://github.com/rubberduckmaths/octonary-cubic",
             "reason": "基于新颖度、影响力、相关性综合评分"
           }
         ],
         "trend": "new"
       }
     ],
-    "narratives": [
-      {
-        "title": "AI商业动态：资本与市场持续升温",
-        "body": "今日1条情报涉及AI商业动态。包括：Silent Influence: How Minimal Inter-Agen。资本市场持续加码AI应用层，PM应关注竞品融资动态和市場格局变化。",
-        "type": "validation",
-        "action": "建议：研究标杆案例，评估差异化空间和进入时机。有产业积累的团队获得青睐说明 Know-how 比纯算法更重要。"
-      }
-    ],
-    "stats": "🤖 技术能力: 27 | 🔧 工具生态: 2 | 📱 产品模式: 2",
-    "total_items": 31,
-    "high_value_count": 19,
+    "narratives": [],
+    "stats": "🤖 技术能力: 15 | 📱 产品模式: 1",
+    "total_items": 16,
+    "high_value_count": 10,
     "all_today_ids": [
       {
-        "id": "river-1-base-266t-parameter-open-weight-model",
-        "label": "River-1-Base: 2.66T-parameter open-weight model"
+        "id": "ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers",
+        "label": "Ask HN: What career will you switch to when AI replaces developers?"
       },
       {
-        "id": "ask-hn-good-alternatives-to-claude",
-        "label": "Ask HN: Good alternatives to Claude?"
+        "id": "the-frustrations-of-show-hn-in-the-ai-age",
+        "label": "The frustrations of Show HN in the AI age"
       },
       {
-        "id": "chatgpt-desktop-uploads-local-code-with-training-and-analytics-off",
-        "label": "ChatGPT Desktop uploads local code with training and analytics off"
+        "id": "ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in",
+        "label": "Ask HN: What tools are you using to avoid AI lock in?"
       },
       {
-        "id": "honest-errors-or-fraud-ai-audits-of-scientific-papers-raise-host-of-questions",
-        "label": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
+        "id": "tell-hn-you-cant-ever-change-your-anthropic-email",
+        "label": "Tell HN: You can't ever change your Anthropic email"
       },
       {
-        "id": "nice-plaintext-formats",
-        "label": "Nice Plaintext Formats"
+        "id": "newer-claude-seems-more-willing-to-implement-user-tracking",
+        "label": "Newer Claude seems more willing to implement user tracking"
       },
       {
-        "id": "humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-        "label": "Humans will walk on the moon again before HS2 is finished"
+        "id": "localhost-has-automatic-subdomains",
+        "label": "localhost has automatic subdomains"
       },
       {
-        "id": "ai-is-coming-up-with-math-that-even-experts-find-strange",
-        "label": "AI is coming up with math that even experts find strange"
+        "id": "2026-in-llms-the-year-of-tools-in-a-loop",
+        "label": "2026 in LLMs: The year of tools in a loop"
       },
       {
-        "id": "understanding-the-principles-and-techniques-of-efficient-llm-inference",
-        "label": "Understanding the Principles and Techniques of Efficient LLM Inference"
+        "id": "detecting-speech-without-ai-in-just-18-kib-of-c",
+        "label": "Detecting speech without AI in just 18 KiB of C"
       },
       {
-        "id": "same-procedure-different-rules-continuous-error-driven-adaptation-across-context",
-        "label": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Conte"
+        "id": "how-to-regain-control-of-your-feed-if-youre-sticking-with-social-media",
+        "label": "How to regain control of your feed if you’re sticking with social media"
       },
       {
-        "id": "forgetting-is-the-easy-part-what-continual-learning-actually-requires-from-corre",
-        "label": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Cor"
+        "id": "public-domain-day-2027-in-literature",
+        "label": "Public Domain Day 2027 in Literature"
       },
       {
-        "id": "supervised-extrapolation-of-quantum-many-body-eigenstates-with-neural-networks",
-        "label": "Supervised extrapolation of quantum many-body eigenstates with neural networks"
+        "id": "blood-language-more-sweat-and-tears-than-proper-benchmarking",
+        "label": "Blood language: More sweat and tears than proper benchmarking"
       },
       {
-        "id": "scaffolding-compression-not-latent-composition-controlled-grpo-token-squeezing-o",
-        "label": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing"
+        "id": "turn-your-mermaid-architecture-into-claymotion",
+        "label": "Turn your Mermaid architecture into claymotion"
       },
       {
-        "id": "high-dimensional-bayesian-inversion-with-black-box-simulators",
-        "label": "High-dimensional Bayesian Inversion with Black-box Simulators"
+        "id": "grok-tou-claims-irrevocable-right-to-use-reproduce-and-redistribute-your-work",
+        "label": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work"
       },
       {
-        "id": "silent-influence-how-minimal-inter-agent-context-shapes-llm-behavior",
-        "label": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
+        "id": "silicon-valleys-obsession-with-ai-looks-a-lot-like-religion-2024",
+        "label": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)"
       },
       {
-        "id": "lafree-world-model-label-free-pretraining-for-action-conditioned-jepa-world-mode",
-        "label": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Mod"
+        "id": "we-exposed-customer-account-details-on-december-30",
+        "label": "We exposed customer account details on December 30"
       },
       {
-        "id": "sapience-a-hybrid-architecture-for-long-context-reasoning-and-continual-learning",
-        "label": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learnin"
-      },
-      {
-        "id": "understanding-state-tracking-in-multimodal-llms-a-study-of-final-state-sufficien",
-        "label": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficie"
-      },
-      {
-        "id": "sign-symmetric-perturbation-credit-for-rlvr-reward-free-neutrality-and-conflict",
-        "label": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict"
-      },
-      {
-        "id": "modeling-longitudinal-patient-states-with-an-ehr-world-model",
-        "label": "Modeling Longitudinal Patient States with an EHR World Model"
-      },
-      {
-        "id": "brain-scans-show-children-with-adhd-fall-into-2-opposite-neurological-profiles",
-        "label": "Brain scans show children with ADHD fall into 2 opposite neurological profiles"
-      },
-      {
-        "id": "the-25b-eigenvector-2006-pdf",
-        "label": "The $25B Eigenvector (2006) [pdf]"
-      },
-      {
-        "id": "good-enough-local-inference-on-mac",
-        "label": "\"Good Enough\" Local Inference on Mac"
-      },
-      {
-        "id": "2027-inflation-comes-early-gemini-flash-api-prices-double-jan-1",
-        "label": "2027 inflation comes early: Gemini Flash API prices double Jan 1"
-      },
-      {
-        "id": "open-game-master-self-hosted-dd-server-with-ai-dm",
-        "label": "Open Game Master – Self Hosted D&D Server with AI DM"
-      },
-      {
-        "id": "jdcom-to-train-100k-engineers-to-run-robots-remotely",
-        "label": "JD.com to train 100k engineers to run robots remotely"
-      },
-      {
-        "id": "claude-shannon-scientific-aspects-of-juggling-1993-pdf",
-        "label": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]"
-      },
-      {
-        "id": "another-jaguar-spotted-in-arizona-raising-hope-for-species-in-us",
-        "label": "Another jaguar spotted in Arizona, raising hope for species in US"
-      },
-      {
-        "id": "dark-magic-with-matrix",
-        "label": "Dark Magic with Matrix"
-      },
-      {
-        "id": "show-hn-adashape-04-a-3d-modeler-that-tries-to-be-uncomplicated",
-        "label": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated"
-      },
-      {
-        "id": "changing-one-word-flips-ai-detector-pangrams-verdict-from-100-ai-to-human",
-        "label": "Changing one word flips AI detector Pangram's verdict from 100% AI to human"
-      },
-      {
-        "id": "show-hn-convert-raster-images-to-editable-svgs-in-the-browser-vectorrabbit",
-        "label": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit"
+        "id": "show-hn-creating-lean-proofs-for-more-minor-theories-with-public-agents",
+        "label": "Show HN: Creating lean proofs for more minor theories with public agents"
       }
     ],
-    "date_bj": "2027-01-01 (北京时区 UTC+8)",
-    "generated_at_bj": "2027-01-01 18:00:37"
+    "date_bj": "2027-01-02 (北京时区 UTC+8)",
+    "generated_at_bj": "2027-01-02 16:02:52"
   }
 }

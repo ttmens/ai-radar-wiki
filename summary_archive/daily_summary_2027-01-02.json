@@ -1,0 +1,111 @@
+{
+  "daily_summary": {
+    "date": "2027-01-02",
+    "headline": "今日 AI 情报 · 2027-01-02",
+    "overview": "今日共采集 16 条情报",
+    "insights": [
+      {
+        "pillar": "🤖 技术能力",
+        "pillar_key": "capabilities",
+        "insight": "今日🤖 技术能力方向有新的动态。",
+        "evidence": [
+          {
+            "id": "ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers",
+            "title": "Ask HN: What career will you switch to when AI replaces developers?",
+            "score": 0.51,
+            "url": "https://news.ycombinator.com/item?id=51146328",
+            "reason": "高价值信号"
+          }
+        ],
+        "trend": "new"
+      },
+      {
+        "pillar": "📱 产品模式",
+        "pillar_key": "patterns",
+        "insight": "今日📱 产品模式方向有新的动态。",
+        "evidence": [
+          {
+            "id": "show-hn-creating-lean-proofs-for-more-minor-theories-with-public-agents",
+            "title": "Show HN: Creating lean proofs for more minor theories with public agen",
+            "score": 0.15,
+            "url": "https://github.com/rubberduckmaths/octonary-cubic",
+            "reason": "基于新颖度、影响力、相关性综合评分"
+          }
+        ],
+        "trend": "new"
+      }
+    ],
+    "narratives": [],
+    "stats": "🤖 技术能力: 15 | 📱 产品模式: 1",
+    "total_items": 16,
+    "high_value_count": 10,
+    "all_today_ids": [
+      {
+        "id": "ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers",
+        "label": "Ask HN: What career will you switch to when AI replaces developers?"
+      },
+      {
+        "id": "the-frustrations-of-show-hn-in-the-ai-age",
+        "label": "The frustrations of Show HN in the AI age"
+      },
+      {
+        "id": "ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in",
+        "label": "Ask HN: What tools are you using to avoid AI lock in?"
+      },
+      {
+        "id": "tell-hn-you-cant-ever-change-your-anthropic-email",
+        "label": "Tell HN: You can't ever change your Anthropic email"
+      },
+      {
+        "id": "newer-claude-seems-more-willing-to-implement-user-tracking",
+        "label": "Newer Claude seems more willing to implement user tracking"
+      },
+      {
+        "id": "localhost-has-automatic-subdomains",
+        "label": "localhost has automatic subdomains"
+      },
+      {
+        "id": "2026-in-llms-the-year-of-tools-in-a-loop",
+        "label": "2026 in LLMs: The year of tools in a loop"
+      },
+      {
+        "id": "detecting-speech-without-ai-in-just-18-kib-of-c",
+        "label": "Detecting speech without AI in just 18 KiB of C"
+      },
+      {
+        "id": "how-to-regain-control-of-your-feed-if-youre-sticking-with-social-media",
+        "label": "How to regain control of your feed if you’re sticking with social media"
+      },
+      {
+        "id": "public-domain-day-2027-in-literature",
+        "label": "Public Domain Day 2027 in Literature"
+      },
+      {
+        "id": "blood-language-more-sweat-and-tears-than-proper-benchmarking",
+        "label": "Blood language: More sweat and tears than proper benchmarking"
+      },
+      {
+        "id": "turn-your-mermaid-architecture-into-claymotion",
+        "label": "Turn your Mermaid architecture into claymotion"
+      },
+      {
+        "id": "grok-tou-claims-irrevocable-right-to-use-reproduce-and-redistribute-your-work",
+        "label": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work"
+      },
+      {
+        "id": "silicon-valleys-obsession-with-ai-looks-a-lot-like-religion-2024",
+        "label": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)"
+      },
+      {
+        "id": "we-exposed-customer-account-details-on-december-30",
+        "label": "We exposed customer account details on December 30"
+      },
+      {
+        "id": "show-hn-creating-lean-proofs-for-more-minor-theories-with-public-agents",
+        "label": "Show HN: Creating lean proofs for more minor theories with public agents"
+      }
+    ],
+    "date_bj": "2027-01-02 (北京时区 UTC+8)",
+    "generated_at_bj": "2027-01-02 16:02:52"
+  }
+}

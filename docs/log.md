@@ -7907,3 +7907,17 @@
 - create: show-hn-convert-raster-images-to-editable-svgs-in-the-browser-vectorrabbit.md
 
 ## [2027-01-01 18:01] sync v3 | 0 new | pillars: {}
+
+## [2027-01-02 16:03] sync v3 | 13 new | pillars: {'capabilities': 12, 'patterns': 1}
+- create: ask-hn-what-tools-are-you-using-to-avoid-ai-lock-in.md
+- create: blood-language-more-sweat-and-tears-than-proper-benchmarking.md
+- create: 2026-in-llms-the-year-of-tools-in-a-loop.md
+- create: turn-your-mermaid-architecture-into-claymotion.md
+- create: detecting-speech-without-ai-in-just-18-kib-of-c.md
+- create: ask-hn-what-career-will-you-switch-to-when-ai-replaces-developers.md
+- create: the-frustrations-of-show-hn-in-the-ai-age.md
+- create: newer-claude-seems-more-willing-to-implement-user-tracking.md
+- create: grok-tou-claims-irrevocable-right-to-use-reproduce-and-redistribute-your-work.md
+- create: public-domain-day-2027-in-literature.md
+- create: how-to-regain-control-of-your-feed-if-youre-sticking-with-social-media.md
+- create: show-hn-creating-lean-proofs-for-more-minor-theories-with-public-agents.md
